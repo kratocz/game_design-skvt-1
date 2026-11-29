@@ -12,7 +12,7 @@ Jeden ze tří. Každý žánr se větví po svém:
 - **Intriky:** hráč volí, ke komu se přidá a komu co prozradí.
 - **Rodinné drama:** konflikt loajalit, kde žádný konec není čistě dobrý.
 
-Rozhodnutí:
+Rozhodnutí: zatím nerozhodnuto; autor se 2026-11-29 kloní k detektivnímu vyšetřování nebo k intrikám.
 
 ## 2. Prostředí
 
@@ -25,7 +25,7 @@ Jedno ze šesti; je to dvojice settingu (typ hry) a konkrétního místa, které
 - **Dieselpunk – přístaviště vzducholodí:** technika, dělníci, společnosti, pašování, odlety podle jízdního řádu (přirozený časový limit). Svět je nejméně známý, samostatná strana reálií se nejspíš vyplatí.
 - **Space cowboy sci-fi – vesmírná loď:** uzavřená posádka, kterou nejde opustit, napětí mezi lidmi na malém prostoru, zákon daleko. Hodí se na detektivku v uzavřeném prostoru i na rodinné drama posádky.
 
-Rozhodnutí:
+Rozhodnutí: zatím nerozhodnuto; autor se 2026-11-29 kloní ke space cowboy sci-fi (vesmírná loď).
 
 ## 3. Premisa a spouštěč
 
