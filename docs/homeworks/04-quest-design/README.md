@@ -52,6 +52,15 @@ Ukázka od kurzu (lokálně `docs.local/hw04-quest-design/DU4-priklad.pdf`) má 
 - **Dialog** má asi deset replik, gesta jsou v hvězdičkách a končí hákem do další části questu.
 - **Flow graph** ukázka neobsahuje, takže pro něj vzor od kurzu nemáme.
 
+## Nástroje
+
+Nainstalované 2026-11-29 a ověřené na testovacím questu (Twee → hratelné HTML → zpět do Twee beze ztráty pasáží, odkazů a pozic; graf z Graphvizu včetně diakritiky).
+
+- **Twine 2.12.1:** `brew install --cask twine-app`, aplikace v `/Applications/Twine.app`.
+- **Tweego 2.1.1** (nativně pro arm64): oficiální binárka pro macOS je jen pro Intel a `go install` na tagu `v2.1.1` selže na nesouladu cesty modulu s verzí. Proto klon `~/IdeaProjects/github.com/tmedwards/tweego` (`upstream` je původní repo, `origin` fork `kratocz/tweego`), v něm `go mod tidy` (repo nemá `go.sum`) a `go -C <klon> build -o <cíl>/tweego .`; binárka je v `~/.local/bin/tweego`. Od tagu se `main` liší jen soubory v `.github/`.
+- **Formáty příběhů pro Tweego** jsou vytažené z `app.asar` Twine 2.12.1 do `~/.storyformats` (Harlowe 3.3.9, SugarCube 2.37.3, Chapbook 2.3.1 a další), takže Tweego i Twine používají stejné verze. Tweego tam hledá samo; `tweego --list-formats` je vypíše. Po aktualizaci Twine je potřeba formáty vytáhnout znovu.
+- **Graphviz** (`dot`) byl nainstalovaný už dřív.
+
 ## Rozhodnutí
 
 - **Nástroj na flow graph (2026-11-29):** quest se píše jako textový soubor ve formátu Twee (Twine 2 ho umí importovat i exportovat) a leží v repu. Obrázek flow graphu do odevzdaného PDF se generuje z téhož souboru přes Graphviz, aby graf a quest vždycky odpovídaly. Twine (cask `twine-app`) slouží k prohlížení mapy a proklikání questu; hratelné HTML z Twine nebo Tweego jde přidat jako bonus. Postup se ověří na prvním kousku questu.
