@@ -53,6 +53,16 @@ Ukázka od kurzu (lokálně `docs.local/hw04-quest-design/DU4-priklad.pdf`) má 
 - **Dialog** má asi deset replik, gesta jsou v hvězdičkách a končí hákem do další části questu.
 - **Flow graph** ukázka neobsahuje, takže pro něj vzor od kurzu nemáme.
 
+## Zásada: originalita
+
+Rozhodl autor 2026-11-29: při celé tvorbě questu se průběžně hlídá originalita, ne až před odevzdáním. Inspirace jsou v pořádku a jsou sepsané v [`otazky.md`](otazky.md) (bod 3), kopie ne.
+
+- **Vlastní jména a pojmy:** postavy, rasy, lodě, organizace, technologie i názvy míst jsou vlastní. Nic z inspirací (Star Trek, Stargate Universe, Asimov, „Já, robot“) se nepřebírá ani v lehce pozměněné podobě, například pozitronický mozek nebo Asimovovy tři zákony robotiky doslova; vlastní varianta pravidel pro androidy ano.
+- **Vlastní zápletka:** když se premisa nebo obrat podobá konkrétnímu filmu, epizodě či povídce, zapíše se to a zápletka dostane vlastní odbočku. Typický případ: android podezřelý z vraždy je jádro filmu „Já, robot“.
+- **Postavy nejsou kopie:** postava inspirovaná někým (třeba intrikující vědec po vzoru Rushe) musí mít vlastní motivaci, minulost a vztahy, ne jen jiné jméno.
+- **Nápady jsou autorovy:** agent navrhuje varianty a upozorňuje na podobnosti, vybírá a rozhoduje autor. Kurz AI povoluje jako pomocníka, nápady ale mají být vlastní a do úkolu se uvádí, do jaké míry byla AI použitá (viz `AGENTS.md`).
+- **Kontrola:** u každé hotové části (anotace, reálie, flow graph, dialog) se projde seznam inspirací a hledá se převzaté jméno, pojem nebo zápletka; před odevzdáním proběhne kontrola celého dokumentu.
+
 ## Nástroje
 
 Nainstalované 2026-11-29 a ověřené na testovacím questu (Twee → hratelné HTML → zpět do Twee beze ztráty pasáží, odkazů a pozic; graf z Graphvizu včetně diakritiky; autor soubor Twee naimportoval do Twine a mapa ukázala pasáže, šipky i pozice ze souboru).

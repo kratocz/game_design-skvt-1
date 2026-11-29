@@ -36,6 +36,7 @@ Fork repozitáře kurzu [Game Design pro začátečníky](https://skvt.cz/course
 - Odstavec je jeden řádek, žádné pevné zalomení uprostřed věty.
 - Metadata na začátku dokumentu jako odrážkový seznam (`- **Klíč:** hodnota`).
 - Tvrzení o současném stavu existující hry, která nejsou ověřená ve hře, označit *ověřit*.
+- Vlastní tvorba (příběh, postavy, svět) se průběžně hlídá na originalitu: inspirace ano, převzatá jména, pojmy, postavy a zápletky ne. U DÚ č. 4 je zásada s kontrolami v `docs/homeworks/04-quest-design/README.md` (sekce Zásada: originalita).
 
 ## Veřejné repo
 
