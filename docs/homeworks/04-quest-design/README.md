@@ -60,7 +60,7 @@ Rozhodl autor 2026-11-29: při celé tvorbě questu se průběžně hlídá orig
 - **Vlastní jména a pojmy:** postavy, rasy, lodě, organizace, technologie i názvy míst jsou vlastní. Nic z inspirací (Star Trek, Stargate Universe, Asimov, „Já, robot“) se nepřebírá ani v lehce pozměněné podobě, například pozitronický mozek nebo Asimovovy tři zákony robotiky doslova; vlastní varianta pravidel pro androidy ano.
 - **Vlastní zápletka:** když se premisa nebo obrat podobá konkrétnímu filmu, epizodě či povídce, zapíše se to a zápletka dostane vlastní odbočku. Typický případ: android podezřelý z vraždy je jádro filmu „Já, robot“.
 - **Postavy nejsou kopie:** postava inspirovaná někým (třeba intrikující vědec po vzoru Rushe) musí mít vlastní motivaci, minulost a vztahy, ne jen jiné jméno.
-- **Nápady jsou autorovy:** agent navrhuje varianty a upozorňuje na podobnosti, vybírá a rozhoduje autor. Kurz AI povoluje jako pomocníka, nápady ale mají být vlastní a do úkolu se uvádí, do jaké míry byla AI použitá (viz `AGENTS.md`).
+- **Nápady jsou autorovy:** hlavní nápady a směrování příběhu má mít autor (potvrdil 2026-11-29). Agent se ptá, nabízí stavební kameny a rozbor možností (co z volby plyne pro větvení, rozsah, konce), upozorňuje na podobnosti s inspiracemi a na díry v logice, ale premisu, zápletku, postavy a konce za autora nevymýšlí; texty píše podle autorova směru a autor je upravuje. Kurz AI povoluje jako pomocníka, nápady ale mají být vlastní a do úkolu se uvádí, do jaké míry byla AI použitá (viz `AGENTS.md`).
 - **Kontrola:** u každé hotové části (anotace, reálie, flow graph, dialog) se projde seznam inspirací a hledá se převzaté jméno, pojem nebo zápletka; před odevzdáním proběhne kontrola celého dokumentu.
 
 ## Nástroje
