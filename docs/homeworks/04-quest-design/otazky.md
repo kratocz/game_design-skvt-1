@@ -31,6 +31,14 @@ Rozhodnutí: zatím nerozhodnuto; autor se 2026-11-29 kloní ke space cowboy sci
 
 Co quest rozjede, co hráčova postava chce a co je v sázce. Ukázka od kurzu začíná scénou, která hráče do questu vtáhne, aniž by o to stál (výzva na souboj na plese).
 
+Nápady (2026-11-29, nic nerozhodnuto):
+
+- **Detektivka, která odhalí intriku:** vyšetřování je kostra questu, intrika na palubě je to, co hráč postupně odkryje. Autor by to rád zkusil, netrvá na tom.
+- **Inspirace autora:** filmy Star Trek (hlavně „Nemesis“) a seriál „Star Trek: The Next Generation“, humanoidní androidi jako Data a roboti z Asimovovy sbírky „Já, robot“ a stejnojmenného filmu. Androidi jsou pro autora typičtí.
+- **Asimovovská zápletka:** Asimovovy robotí povídky bývají detektivní hádanky, ve kterých robot zdánlivě porušil své zákony a řešení se skrývá ve výkladu zákonů nebo v tom, kdo robota zmanipuloval. To přirozeně spojuje detektivku s intrikou. Pozor na originalitu: android podezřelý z vraždy je jádrem filmu „Já, robot“, zápletka proto potřebuje vlastní obrat.
+- **Napětí se zadaným žánrem:** Star Trek je flotila s pravidly a velením, kdežto space cowboy sci-fi je spíš okraj vesmíru, pašeráci a zákon daleko. Jde to spojit, třeba lodí na okraji území, kam flotila nedosáhne, ale vědomě, aby prostředí odpovídalo zadání.
+- **Vlastní svět:** jména, rasy, lodě a organizace vlastní, ne převzaté ze Star Treku; inspirace ano, kopie ne.
+
 Rozhodnutí:
 
 ## 4. Kdo je hráčova postava
