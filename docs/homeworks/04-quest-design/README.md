@@ -25,9 +25,10 @@ Navrhnout kratší quest pro jednu kombinaci žánru a prostředí z nabídky ku
 **Povinné části dokumentu:**
 
 1. **Anotace a popis postav** – premisa questu a postavy, které v něm vystupují, nejvýš jedna strana.
-2. **Reálie světa (volitelně)** – když je pro pochopení premisy potřeba svět dokreslit, patří to do samostatné části, taky nejvýš jedna strana.
-3. **Flow graph** – grafické znázornění průběhu questu a jeho větvení; nástroj Twine nebo jakýkoli jiný.
-4. **Příklad dialogu** – lineární dialog mezi postavami questu, nejvýš jedna strana. Má vykreslit atmosféru prostředí a vztahy mezi postavami; může obsahovat i gesta.
+2. **Flow graph** – grafické znázornění průběhu questu a jeho větvení; nástroj Twine nebo jakýkoli jiný.
+3. **Příklad dialogu** – lineární dialog mezi postavami questu, nejvýš jedna strana. Má vykreslit atmosféru prostředí a vztahy mezi postavami; může obsahovat i gesta.
+
+**Volitelná část – reálie světa:** když je pro pochopení premisy potřeba svět dokreslit, patří to do samostatné části, taky nejvýš jedna strana.
 
 **Odevzdání:** dokument jako příloha v Labaverse, nebo odkaz na něj v komentáři; u odkazu musí být nastavené, že ho kdokoli s odkazem může komentovat.
 
