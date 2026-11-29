@@ -68,7 +68,7 @@ Nainstalované 2026-11-29 a ověřené na testovacím questu (Twee → hratelné
 ## Další kroky
 
 - [x] Přečíst kanál úkolu na Discordu kurzu a přepis lekce z út 2026-11-24 (Plaud), jestli lektorka něco upřesnila (2026-11-29).
-- [ ] Vybrat žánr a prostředí.
+- [ ] Projít otázky k rozhodnutí v [`otazky.md`](otazky.md), počínaje žánrem a prostředím.
 - [x] Potvrdit interní cíl a zapsat ho do tabulky Termíny v `AGENTS.md` (2026-11-29).
 - [x] Vybrat nástroj na flow graph: Twee + Graphviz, Twine na prohlížení (2026-11-29).
 - [ ] Projít látku lekce o worldbuildingu z 2026-11-24 (nahrávka v Plaudu), kdyby quest potřeboval samostatnou stránku reálií světa.
