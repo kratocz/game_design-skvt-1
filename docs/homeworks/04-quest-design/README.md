@@ -2,9 +2,9 @@
 
 - **Zadání:** slajdy zadání a ukázková práce od kurzu, zadaný v úterý 2026-11-24; spolu s textem stránky úkolu v Labaverse uložené lokálně v `docs.local/hw04-quest-design/` mimo git (seznam v tamním `ZDROJE.md`). Doslovné znění sem nedáváme, repo je veřejné.
 - **Deadline:** úterý 2026-12-15 23:59 (stránka úkolu v Labaverse).
-- **Interní cíl (návrh, čeká na potvrzení autora):** hotovo do úterý 2026-12-08, odevzdat nejpozději v neděli 2026-12-13 (pravidlo: víceméně hotovo týden předem, odevzdat nejpozději dva dny předem).
+- **Interní cíl:** hotovo do úterý 2026-12-08, odevzdat nejpozději v neděli 2026-12-13 (potvrdil autor 2026-11-29; pravidlo: víceméně hotovo týden předem, odevzdat nejpozději dva dny předem).
 - **Hodnocení:** maximálně 20 bodů.
-- **Stav:** zadání zapsané 2026-11-29; žánr ani prostředí zatím nevybrané.
+- **Stav:** zadání, upřesnění z lekce a z Discordu kurzu zapsané 2026-11-29; žánr ani prostředí zatím nevybrané.
 - **Branch:** `student-krato-homeworks`
 
 ## Co zadání chce
@@ -31,6 +31,18 @@ Navrhnout kratší quest pro jednu kombinaci žánru a prostředí z nabídky ku
 
 **Odevzdání:** dokument jako příloha v Labaverse, nebo odkaz na něj v komentáři; u odkazu musí být nastavené, že ho kdokoli s odkazem může komentovat.
 
+## Upřesnění z lekce 2026-11-24 a z Discordu kurzu
+
+Z přepisu konce lekce o worldbuildingu (nahrávka autora v Plaudu, zhruba 92.–97. minuta, přečteno 2026-11-29) a z kanálu úkolu na Discordu (přečteno 2026-11-29).
+
+- **Papírový design:** nic se neimplementuje, jde o návrh questu na papíře.
+- **Větvení s jasným koncem:** flow graph má ukázat rozhodování (na co se hráč zeptá, co mu postava odpoví) a v ideálním případě vést k jednomu jasnému konci, nebo ke dvěma až třem; počet konců je na studentovi.
+- **Twine** lektorka doporučuje jako nejlepší nástroj na flow graph; v praxi ho běžně používají a studenti dřívějších běhů s ním neměli potíže.
+- **Žánr a prostředí jsou zadané schválně:** student si má zkusit situaci, kdy šéf přijde s žánrem, který si sám nevybral. Prostředí má dát questu atmosféru a prostor pro worldbuilding (téma lekce 2026-11-24).
+- **Místo je primární lokace questu:** na dotaz v kanálu úkolu lektorka potvrdila, že zvolené místo je hlavní místo, kde se quest odehrává; quest tedy může zavést i jinam, těžiště ale má mít tam.
+- **Hodnotí druhá lektorka kurzu,** která zná i kritéria hodnocení; podrobné dotazy patří na ni, obecné do kanálu úkolu na Discordu.
+- **Termín** platí do konce kurzu, 15. 12.; poslední lekce je podle lektorky zhruba v polovině prosince.
+
 ## Ukázková práce
 
 Ukázka od kurzu (lokálně `docs.local/hw04-quest-design/DU4-priklad.pdf`) má tři strany a jiné téma i prostředí, než nabízí zadání. Pro představu o rozsahu a tónu:
@@ -46,7 +58,8 @@ Zatím žádná.
 
 ## Další kroky
 
-- [ ] Přečíst kanál úkolu na Discordu kurzu a přepis lekce z út 2026-11-24 (Plaud), jestli lektorka něco upřesnila.
+- [x] Přečíst kanál úkolu na Discordu kurzu a přepis lekce z út 2026-11-24 (Plaud), jestli lektorka něco upřesnila (2026-11-29).
 - [ ] Vybrat žánr a prostředí.
-- [ ] Potvrdit interní cíl a zapsat ho do tabulky Termíny v `AGENTS.md`.
-- [ ] Vybrat nástroj na flow graph (Twine, nebo jiný).
+- [x] Potvrdit interní cíl a zapsat ho do tabulky Termíny v `AGENTS.md` (2026-11-29).
+- [ ] Vybrat nástroj na flow graph (lektorka doporučuje Twine).
+- [ ] Projít látku lekce o worldbuildingu z 2026-11-24 (nahrávka v Plaudu), kdyby quest potřeboval samostatnou stránku reálií světa.
