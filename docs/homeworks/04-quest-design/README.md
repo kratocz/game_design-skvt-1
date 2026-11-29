@@ -54,12 +54,12 @@ Ukázka od kurzu (lokálně `docs.local/hw04-quest-design/DU4-priklad.pdf`) má 
 
 ## Rozhodnutí
 
-Zatím žádná.
+- **Nástroj na flow graph (2026-11-29):** quest se píše jako textový soubor ve formátu Twee (Twine 2 ho umí importovat i exportovat) a leží v repu. Obrázek flow graphu do odevzdaného PDF se generuje z téhož souboru přes Graphviz, aby graf a quest vždycky odpovídaly. Twine (cask `twine-app`) slouží k prohlížení mapy a proklikání questu; hratelné HTML z Twine nebo Tweego jde přidat jako bonus. Postup se ověří na prvním kousku questu.
 
 ## Další kroky
 
 - [x] Přečíst kanál úkolu na Discordu kurzu a přepis lekce z út 2026-11-24 (Plaud), jestli lektorka něco upřesnila (2026-11-29).
 - [ ] Vybrat žánr a prostředí.
 - [x] Potvrdit interní cíl a zapsat ho do tabulky Termíny v `AGENTS.md` (2026-11-29).
-- [ ] Vybrat nástroj na flow graph (lektorka doporučuje Twine).
+- [x] Vybrat nástroj na flow graph: Twee + Graphviz, Twine na prohlížení (2026-11-29).
 - [ ] Projít látku lekce o worldbuildingu z 2026-11-24 (nahrávka v Plaudu), kdyby quest potřeboval samostatnou stránku reálií světa.
