@@ -2,9 +2,9 @@
 
 - **Zadání:** slajdy zadání a ukázková práce od kurzu, zadaný v úterý 2026-11-24; spolu s textem stránky úkolu v Labaverse uložené lokálně v `docs.local/hw04-quest-design/` mimo git (seznam v tamním `ZDROJE.md`). Doslovné znění sem nedáváme, repo je veřejné.
 - **Deadline:** úterý 2026-12-15 23:59 (stránka úkolu v Labaverse).
-- **Interní cíl:** hotovo do úterý 2026-12-08, odevzdat nejpozději v neděli 2026-12-13 (potvrdil autor 2026-11-29; pravidlo: víceméně hotovo týden předem, odevzdat nejpozději dva dny předem).
+- **Interní cíl:** hotovo do pátku 2026-12-11, odevzdat nejpozději v neděli 2026-12-13 (posunul autor 2026-12-07; původní cíl úterý 2026-12-08 propadl, protože námět vznikl až 2026-12-07). Plán: pondělí 12-07 a úterý 12-08 rozhodnutí o rozsahu a výslechy, středa 12-09 a čtvrtek 12-10 Twee a anotace, pátek 12-11 dialog a PDF, sobota 12-12 rezerva.
 - **Hodnocení:** maximálně 20 bodů.
-- **Stav:** zadání, upřesnění z lekce a z Discordu kurzu zapsané 2026-11-29; žánr ani prostředí zatím nevybrané.
+- **Stav:** zadání, upřesnění z lekce a z Discordu kurzu zapsané 2026-11-29; 2026-12-07 pracovní námět autora v [`navrh.md`](navrh.md), žánr, prostředí ani rozsah zatím nepotvrzené.
 - **Branch:** `student-krato-homeworks`
 
 ## Co zadání chce
