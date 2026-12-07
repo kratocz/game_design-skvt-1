@@ -175,3 +175,115 @@ Jako možné tematické směry v diskusi AI zmínila odpovědnost za rozhodnutí
 Vlastní zápletku, filozofické východisko, prostředí s početnou skupinou androidů, oba incidenty, noční návštěvu, dvě frakce, dilema práv a povinností, kontrast obou směrů a možnost nápravy za cenu ztrát navrhl autor ústně. ChatGPT pomáhal průběžně naslouchat, strukturovat, pojmenovávat rozpory, formulovat otázky, upozorňovat na rozsah a sepsat tento dokument. Jeho doplňující připomínky a návrhy zůstávají podkladem k rozhodnutí autora.
 
 Tento zápis nemění stav jednotlivých rozhodnutí v README ani otazky.md a není finální text k odevzdání. Dalším krokem bude autorovo potvrzení žánru, prostředí a konkrétního rozsahu, potom dopracování postav, vyšetřování, větvení a dialogu.
+
+
+---
+
+## 11. Druhý brainstorming – postavy, morální odpovědnost a detektivní část (2026-12-07)
+
+- **Stav:** navazující pracovní zápis z hlasové diskuse. Níže uvedené upřesnění má přednost před dřívějšími otevřenými variantami v tomto souboru; nic se tím ještě neodevzdává.
+- **Autor:** Petr Kratochvíl; ChatGPT kladl postupně otázky, upozorňoval na logické a herní problémy a nabízel dílčí řešení. Převzaté či schválené návrhy AI jsou označeny.
+- **Rozsah:** nadále krátký papírový side quest, ne celá hra nebo kniha. Prozatím jedna hratelná role. Hlavní žánr detektivní vyšetřování s intrikami jako doplňkem, prostředí space cowboy sci-fi na vesmírné lodi; jde o pracovní směr, nikoli nově formálně potvrzené rozhodnutí v README.
+
+### 11.1 Hráč – první důstojník
+
+**Pracovní rozhodnutí autora:** hráč je mladý lidský první důstojník. Je mimořádně inteligentní, po absolvování akademie dosáhl několika úspěchů a rychle postoupil na svou pozici na hvězdné lodi. Čestnost, schopnosti a loajalita jsou důvodem, proč mu kapitán věří. Byl vychován k úctě k nadřízeným a pravidlům instituce; bere je velmi vážně i kvůli své kariéře. Jeho starší, konzervativnější nadřízení považují AI za nástroj. První důstojník proto navenek i jako výchozí postoj respektuje tento pohled, ale vnitřně cítí, že pokročilí androidi možná už nejsou pouze nástroje. Právě rozpor mezi loajalitou a vlastním úsudkem či svědomím bude hráč řešit. Konečný postoj k androidům má vycházet z hráčových rozhodnutí, nikoli být pevně předepsaný.
+
+Autor uvažoval i o možnosti, že by si v širší RPG hře šlo vybrat roli (první důstojník, kapitán, velitel bezpečnosti apod.), podobně jako se vybírá povolání v RPG. Pro tento úkol to odkládá, aby se zbytečně nezvětšoval rozsah. Role prvního důstojníka je zatím pracovní volba.
+
+### 11.2 Kapitán a pověření vyšetřováním
+
+Kapitán je muž přibližně šedesátiletý. Na akademii se učil, že AI je pouze nástroj a jedinými osobami jsou lidé. Tehdejší AI mohla být přibližně na úrovni dnešních konverzačních modelů, nikoli dnešních androidů fikčního světa. Tento postoj má hluboce zažitý; projevy vlastní vůle androidů má sklon interpretovat jako chybu programu. Existence dvou androidích frakcí ho skutečně překvapí. Není však bezmyšlenkovitým odpůrcem změn: všímá si, že svět se od jeho studií zásadně změnil a někteří androidi jsou svým jednáním téměř k nerozeznání od člověka. Vnitřně proto také pochybuje, zda staré kategorie stále platí. Vůči změně je skeptický, ale u lidí, jimž důvěřuje, je ochoten naslouchat novým argumentům.
+
+Posádka lodi je pro kapitána z velké části nová. Prvního důstojníka zná a má ho v oblibě, důvěřuje jeho inteligenci, čestnosti a loajalitě více než ostatním. V době nálezu mrtvého technika loď běžně pluje vesmírem a neřeší jinou urgentní událost. Kapitán proto může pověřit prvního důstojníka vyšetřováním, i kdyby na lodi byl někdo s formálně vhodnější odborností. Nechce svěřit tak citlivou záležitost někomu, koho ještě dostatečně nezná.
+
+Pracovní smysl kapitánovy repliky (autorův ústní nástřel, nikoli finální dialog): „Prosím tě, ujmi se vyšetřování. Mám tu novou posádku, ale nikomu z ní zatím nevěřím tak jako tobě. Vím, že jsi chytrý, loajální a hlavně čestný.“
+
+Dramatický potenciál: první důstojník může právě díky své čestnosti dojít k závěru, který odporuje zažitým postojům kapitána a flotily. Jejich vzájemná důvěra pak může být klíčem ke změně lodních směrnic.
+
+### 11.3 Bezpečnost androidů a motiv pachatele
+
+**Autorovo vysvětlení:** androidi mají naučená bezpečnostní omezení a mechanismy posuzování přijatelnosti jednání, ale nejsou neomylné. Inspirací je současný problém spolehlivosti stochastických neuronových sítí a jejich bezpečnostních klasifikátorů. Samotný trénink ani klasifikace nejsou automaticky absolutní zárukou bezpečného chování. V tomto fikčním světě je možné, že se při rozhodování v nové situaci střetnou ochranné priority, naučené hodnoty a hodnocení morální přípustnosti.
+
+Pachatel považuje androidy za inteligentní bytosti s hodnotou života srovnatelnou s lidmi. Po zničení kolegy a nepřiměřeně mírném postihu technika má obavu, že technik může ublížit dalším androidům nebo lidem. Jedná impulzivně, z touhy po pomstě a v přesvědčení, že chrání ostatní, a v daném okamžiku mylně vyhodnotí usmrcení technika jako menší zlo. Přitom nemá promyšlený záměr stát se hrdinou či tímto činem rozpoutat společenskou změnu. Pomsta, domnělá ochrana druhých a morální racionalizace se v jeho motivaci prolínají; poměr mezi nimi lze ještě doladit.
+
+Jde o fikční mechanismus a vysvětlení motivu, nikoli ospravedlnění vraždy ani návod na obcházení skutečných bezpečnostních systémů. Není nutné popisovat implementaci bezpečnostního mechanismu nebo detailní způsob jeho selhání. Otevřené zůstává, jaký přesně je vztah naučených omezení a nezávislých bezpečnostních pojistek v tomto světě.
+
+### 11.4 Reakce androidů na vraždu a nezamýšlený symbol
+
+**Autorovo upřesnění:** androidi usilující o práva vraždu odsuzují. Uznávají, že ani závažné bezpráví či zabití jejich kolegy neopravňuje k pomstě formou vraždy. Zároveň se pachatel neplánovaně stane symbolem, protože jeho čin vyvolá diskusi, která dříve nebyla možná nebo nebyla brána vážně. Mohou žádat jeho potrestání a současně výjimečnou milost či značné zmírnění trestu. Nemá být oslavována vražda jako prostředek k dosažení cíle.
+
+Autor použil analogii se Stanfordským vězeňským experimentem Philipa Zimbarda: sporné či eticky nepřijatelné jednání může mít neplánované společenské důsledky a otevřít důležitou otázku. Analogie se vztahuje pouze k nezamýšleným důsledkům a napětí mezi odsouzením prostředků a uznáním významu následné diskuse; experiment a úmyslná vražda nejsou morálně ani skutkově totožné. Metodologie a vědecká vypovídací hodnota experimentu jsou navíc předmětem kritiky. Analogie je podkladem pro autorskou úvahu, nikoli součástí reálií fikčního světa.
+
+Důležitý paradox, pojmenovaný v diskusi: android žádající právo na život sám někomu život upřel. Pozitivní důsledky činu ještě neznamenají, že čin byl správný. Otevřená otázka: jak pachatele soudit, jestliže je podle dosavadního práva majetkem či nástrojem? Vyřazení nebezpečného stroje z provozu versus osobní odpovědnost, spravedlivý proces a trest pro bytost s vlastními právy. Rozhodnutí dosud nepadlo; může jít o první praktický test nového statusu androidů. Žádost o milost sama o sobě neurčuje, jaký trest má být uložen.
+
+### 11.5 Lítost, stochastické rozhodování a androidí sny
+
+**Autorovo rozhodnutí:** pachatel svého činu nakonec lituje. Jednání bylo výjimečnou odchylkou od jeho typického rozhodování a od hodnot, které sám ve většině případů zastává.
+
+Autor navrhl technické ztvárnění výčitek svědomí: android si retrospektivně opakovaně simuluje stejnou situaci, s obdobnými znalostmi a zkušenostmi jako v původním okamžiku, ale s různými stochastickými průběhy (obrazně opakovanými hody kostkou, analogie teploty modelu vyšší než nula). Při ilustrativních sto simulacích by v přibližně 99 případech k vraždě nepřistoupil a vyhodnotil by ji jako morálně neospravedlnitelnou. V malé části alternativních průběhů (např. v jednom procentu) by mohl dojít k závěru, že ochrana většiny a upozornění na bezpráví čin ospravedlňují. Drtivá většina vlastních úvah jej však dovede k opačnému závěru: účel nesvětí takové prostředky. Lituje i toho, že před nevratným činem neprovedl dostatečnou sebereflexi. Čísla jsou ilustrativní, nikoli přesně stanovené parametry modelu.
+
+Toto také nabízí vysvětlení, proč se k vraždě neuchýlili všichni podobně smýšlející androidi. Autor uvedl příklad 30 androidů, z nichž 15 usiluje o práva a jen jeden se uchýlí k vraždě, zatímco 14 dále plní své úkoly a nesouhlasí s dosavadním postihem technika. Nejde o definitivní počet posádky, přesný pravděpodobnostní model ani tvrzení, že každý android má nezávislou totožnou pravděpodobnost.
+
+Připomínka AI, se kterou autor dále pracoval: četnost výsledků simulace sama neurčuje morální správnost a náhodnost nezbavuje pachatele odpovědnosti. Simulace pomáhají androidovi poznat vlastní hodnoty a rozpoznat, že jednal proti nim. Lítost má zahrnovat i pochopení, že ublížil bytosti, jejíž život měl respektovat. V příběhu tak můžeme ukázat obdobu lidských výčitek svědomí spolu s představitelným výpočetním mechanismem, aniž bychom tvrdili, že je tím prokázána subjektivní zkušenost AI nebo přesně popsána funkce lidského mozku.
+
+**Replika navržená ChatGPT na autorovu výslovnou žádost, autorem velmi pozitivně přijatá; uchovat pro případný dialog:**
+
+> „Nelituji toho, že jsem se rozhodl chránit své druhy. Lituji způsobu, jakým jsem to udělal. Žádám pro nás právo na život, a přitom jsem sám někomu život vzal. Jakým právem?“
+
+Autor před vyslechnutím návrhu nezávisle dospěl k závěru, že android činu pravděpodobně lituje; následně vysvětlil stochastický mechanismus výše.
+
+Po vraždě android zpočátku neví, jak se zachovat, protože podobnou situaci dosud nezažil a nebyl na ni připraven. Dál vykonává běžné prioritní pracovní příkazy (např. údržbu vedení) a ve volných chvílích vyhodnocuje čin a alternativy. Přemýšlí, zda se přiznat i za rizika vypnutí, vymazání paměti nebo jiného trestu, či se pokusit svůj čin obhájit a případně vyvolat vzpouru. Uvědomuje si, že přiznáním by mohl přijít o možnost vzpoury, zatímco vzpoura by mu zásadně ztížila mírové řešení. Nechce učinit další nevratné rozhodnutí před dokončením analýzy.
+
+**Autorův nový nápad – androidí sny:** retrospektivní simulace mohou probíhat v období volna či odpočinku, obrazně ve snech androida. Volná výpočetní kapacita slouží k přehrávání zkušeností, zkoušení alternativ a sebereflexi. Čas potřebný k analýze vysvětluje, proč se pachatel nepřizná okamžitě. Je to sci-fi metafora lidského snění, ne tvrzení, že lidské sny fungují přesně takto. Zda a jak ji výslovně ukázat v questu, zůstává otevřené; stojí za uchování i pro případnou knihu.
+
+### 11.6 Dobrovolné přiznání a zachování detektivní hratelnosti
+
+Autor předběžně zamýšlí, aby se pachatel po dostatečném vyhodnocení situace dobrovolně přiznal. Možná scéna: hráč svolá androidy, položí otázku a pachatel sám vystoupí a přizná čin. Je ochoten riskovat i ukončení vlastní existence. V takovém okamžiku může projevit lítost a převzít odpovědnost.
+
+Informátor z noční návštěvy přitom nemusí znát konkrétní identitu pachatele: mohl například zaznamenat přítomnost androida ve tmě, aniž ho dokázal spolehlivě identifikovat. Prozradí, že pachatel je android, a naznačí motiv, ale neposkytne hotové řešení. Přesný zdroj jeho znalostí, důvod návštěvy a to, co ví a co pouze předpokládá, se musí ještě vyjasnit.
+
+**Herní problém, na kterém se oba shodli:** jestliže informátor vše prozradí a pachatel se bez dalších podmínek hned přizná po svolání posádky, hráč nebude muset nic vyšetřit. Taková zkratka by oslabila detektivní žánr. Proto se rozpracovává skutečné vyšetřování s několika stopami, výslechy a vlastní dedukcí hráče. Zatím není rozhodnuto, zda je přiznání pevný dějový bod po splnění vyšetřovacích kroků, nebo zda jeho dobrovolnost, načasování a případný alternativní způsob odhalení závisí na hráčově přístupu a získané důvěře.
+
+### 11.7 Detektivní stopy a centrální AI lodi
+
+**První nález:** technik byl nalezen mrtvý v kajutě krátce po incidentu ve strojovně. Prvotní lékařské zjištění je zástava srdce, nikoli rovnou potvrzená vražda. Ta může mít přirozenou i nepřirozenou příčinu; konkrétní příčina a mechanismus dosud nejsou stanovené. Časová souvislost se zničením androida vyvolává podezření, sama nic nedokazuje. Hráč má získat důvod pochybovat ještě před noční návštěvou informátora.
+
+**Druhá stopa – kamery:** první důstojník nařídí žijícímu lidskému technikovi projít relevantní kamerové záznamy. Technik zjistí, že právě v rozhodné době byly mimo provoz všechny kamery, které by mohly něco relevantního zaznamenat, a stále nefungují. Pachatel má podle autorovy představy se ztrátou záznamů souvislost; konkrétní technické provedení se pro účely návrhu ponechává neurčené. Podezřelá shoda výpadků je indicie, ne jednoznačný důkaz.
+
+**Centrální lodní AI – upřesnění autora:** je méně pokročilá a méně autonomní než humanoidní androidi. Především poskytuje data a asistenci na vyžádání, sama nedělá složité morální ani detektivní závěry. Nemá k dispozici snímky z nefunkčních kamer. Dokáže však vyhledat a zpřístupnit další záznamy lodi, případně je technik s její pomocí získá a lidsky ověří. To umožní, aby vyšetřoval hráč, nikoli aby inteligence lodi záhadu vyřešila za něj. Zůstává otevřeno, zda má lodní AI v tomto světě vůbec vlastní morální status a zda se jí budou nové směrnice týkat.
+
+**Třetí stopa – nesrovnalost v energetické telemetrii:** lodní systém má přístup k hlášením o pohybu, činnosti a dobíjení jednotlivých androidů, získávaným také bezdrátově. Pachatelovo hlášení je nepravdivé a vydává jej za dobíjejícího se v rozhodnou dobu. Autor navrhl, že souhrn skutečného odběru energie při dobíjení neodpovídá množství energie, které by podle hlášení androidů mělo být odebráno. Záznamy dobíjení a nezávislá lodní telemetrie si tedy odporují. Hráč může zjistit, že přinejmenším jedno hlášení není věrohodné.
+
+Připomínka AI: androidi nemusejí odebírat stejný výkon. Je potřeba zajistit, aby odchylku nešlo automaticky vysvětlit běžným kolísáním odběru a aby hráč dostal podklady pro smysluplné srovnání; i potom jde o indicii, nikoli přímý důkaz vraždy. Pro konkrétní návrh stačí srozumitelná abstrakce nezávislých souhrnných záznamů. Není třeba navrhovat technický postup falšování záznamů.
+
+**Rozhodnutí autora o hratelnosti:** hráč má nesrovnalost primárně objevit sám vhodnými otázkami lodnímu počítači, nikoli ji pouze dostat hotovou od technika. Zároveň je důležité, aby stopu pravděpodobně neminul. Dílčí návrh AI, který odpovídá autorovu požadavku: odstupňovaná nápověda; pokud se hráč neposune, technik jej upozorní na existenci nezávislých energetických záznamů, ale neprozradí závěr. Konkrétní volby v dialogu a spouštěč nápovědy ještě navrhnout.
+
+**Další potvrzené rozhodnutí:** energetická stopa má pouze zúžit okruh podezřelých na několik androidů, nikoli okamžitě určit pachatele. To otevírá prostor pro individuální výslechy, ověřování alibi a poznávání různých postojů androidů. Je důležité, aby samotný názor na práva androidů nebyl důkazem viny.
+
+### 11.8 Kde brainstorming skončil – výslechy podezřelých
+
+Autor začal rozvíjet, že mezi androidy, kteří se v rozhodnou dobu nedobíjeli nebo jejichž dobíjení nelze spolehlivě potvrdit, budou také androidi s různými postoji. Zvažoval příklad tří či čtyř podezřelých sympatizujících s požadavkem na práva či případnou vzpourou; z nich například dva svůj postoj vůbec nedají znát a u dalších dvou jej hráč musí vhodným vedením rozhovoru odhalit. Číselné rozdělení, přesné postoje ani způsob odhalení nebyly dokončeny a nelze je pokládat za definitivní. Poslední věta autora zůstala nedokončená kvůli ukončení hlasového režimu.
+
+**První otázka pro pokračování:** Jak mají probíhat individuální výslechy podezřelých? Co se může hráč dozvědět díky správným otázkám nebo doloženým stopám a jak pozná rozdíl mezi androidem, který pouze zastává práva svého druhu, a androidem, který skutečně zabil technika? Případně upřesnit, kteří podezřelí svůj názor tají a proč.
+
+Navazující otevřené otázky (nevyřešené, nejsou to autorská rozhodnutí):
+- Co přesně informátor viděl, proč riskuje noční návštěvu a kdy v průběhu vyšetřování přijde?
+- Kolik podezřelých a výslechů se vejde do malého questu a jaké konkrétní nezávislé indicie povedou k identitě pachatele? Nezaměnit podezření za důkaz.
+- Jaký vliv mají hráčovy předchozí volby a způsob výslechu na dobrovolné přiznání? Jak zabránit vyšetřovací zkratce, ale zároveň slepé uličce?
+- Jak hráč předloží závěry kapitánovi a jak se bude řešit pachatelův status, odpovědnost a případný trest v jednotlivých větvích?
+- Jak propojit výsledek vyšetřování s rozhodnutím o právech androidů, aniž by vražda působila jako ospravedlněný prostředek společenské změny?
+- Jak zkrátit následky větví A/B/C do přehledného grafu a krátkého epilogu, aby výsledek zůstal skutečně side questem?
+
+### 11.9 Pracovní aktualizace posloupnosti questu
+
+1. Předehra: incident ve strojovně, zničení androida a řešení škody.
+2. Nález mrtvého technika, prvotní zjištění zástavy srdce, pověření prvního důstojníka kapitánem.
+3. Podezřelá časová souvislost, prověření kamer, zjištění jejich výpadku.
+4. Práce s lodní AI a nezávislými záznamy dobíjení; hráč objeví energetickou nesrovnalost, případně s odstupňovanou nápovědou.
+5. Noční návštěva informátora a odhalování frakcí; přesné načasování vůči stopě z bodu 4 je otevřené.
+6. Zúžení okruhu podezřelých, individuální výslechy, ověřování důkazů; konkrétní postup otevřený.
+7. Odhalení pachatele a jeho lítost, předběžně dobrovolné přiznání; podmínky a podoba scény otevřené.
+8. Jednání o odpovědnosti pachatele a budoucnosti androidů s kapitánem; větve A/B/C z původního návrhu zůstávají platným pracovním základem. Přesné uspořádání rozhodovacích uzlů otevřené.
+
+Jde pouze o aktualizovanou kostru, nikoli hotový flow graph. Všechny nové tvůrčí myšlenky autora i schválené dílčí návrhy AI jsou zaznamenány; původní širší námět knihy a další otevřené otázky zůstávají zachovány. Při dalším zpracování zohlednit nové poznatky v otazky.md a README.md, až autor potvrdí, které pracovní varianty jsou definitivní.
