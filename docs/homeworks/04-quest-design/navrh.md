@@ -287,3 +287,66 @@ Navazující otevřené otázky (nevyřešené, nejsou to autorská rozhodnutí)
 8. Jednání o odpovědnosti pachatele a budoucnosti androidů s kapitánem; větve A/B/C z původního návrhu zůstávají platným pracovním základem. Přesné uspořádání rozhodovacích uzlů otevřené.
 
 Jde pouze o aktualizovanou kostru, nikoli hotový flow graph. Všechny nové tvůrčí myšlenky autora i schválené dílčí návrhy AI jsou zaznamenány; původní širší námět knihy a další otevřené otázky zůstávají zachovány. Při dalším zpracování zohlednit nové poznatky v otazky.md a README.md, až autor potvrdí, které pracovní varianty jsou definitivní.
+
+
+---
+
+## 12. Navazující brainstorming – zjednodušení detektivky a závěr (2026-12-08)
+
+Pracovní zápis hlasové diskuse autora s ChatGPT, doplněný 2026-12-09. Novější potvrzená rozhodnutí mají přednost před rozpornými variantami v předchozích částech. Nejde o finální text k odevzdání.
+
+### 12.1 Reakce na rozbor Claude Code a rozsah
+
+Claude Code upozornil na příliš rozsáhlý námět pro jednu stranu anotace, slabou detektivní páteř (informátor a samovolné přiznání), možný nesoulad impulzivního činu s předem připraveným alibi, žánrové riziko a příliš jednoznačné morální větvení. Autor chce zachovat jádro příběhu, ale nezahlcovat krátký side quest. Orientační představa je kolem deseti dialogových scén/uzlů a čitelný flow graph na jedné straně; nejde o pevný počet ani důvod použít nečitelné písmo. Širší následky patří spíše do stručného epilogu nebo odložených námětů.
+
+### 12.2 Informátor a individuální výslechy
+
+- Autor navrhl vypustit nočního informátora, protože příliš zjednodušuje detektivku; s tím se oba shodli. Pracovní aktualizace: informátor není nutnou součástí aktuálního questu a hráč si musí cestu k pachateli odvodit z důkazů.
+- Hráč navštěvuje jednotlivé podezřelé na jejich pracovištích, v libovolném pořadí. Tím získá svobodu a důvod prozkoumat loď.
+- Důvod, proč první důstojník nesvolá všechny androidy: diskrétní vyšetřování bez vyvolání paniky či prohloubení napětí mezi lidmi a androidy, v kombinaci s tím, že androidi zajišťují běžný provoz lodi. Nejde o to, že technici mají vyšší hodnost než první důstojník; jde o jeho vědomou volbu způsobu vyšetřování. Přesná formulace ještě není hotová.
+- Hráč má sám získávat indicie a porovnávat výpovědi; postoj k právům androidů sám o sobě neprokazuje vinu.
+
+### 12.3 Potvrzené zúžení na tři podezřelé
+
+Autor výslovně schválil společný měřený rozvaděč/energetický okruh. Tři dobíjecí stanice androidů jsou připojené na jeden okruh, jehož nezávislá souhrnná telemetrie je v rozporu s jejich individuálními hlášeními o dobíjení v rozhodnou dobu. Podle hlášení se dobíjeli všichni tři, avšak skutečný odběr naznačuje, že přinejmenším jeden se nedobíjel tak, jak tvrdí. Souhrnný údaj neidentifikuje konkrétního androida. Odchylku je nutné odlišit od běžného kolísání odběru (viz 11.7). Nejde ještě o důkaz vraždy ani nutně o důkaz úmyslné lži všech zúčastněných.
+
+Trojice tedy není vybrána podle politických názorů ani samotné blízkosti místa činu. Vymezuje ji společná energetická stopa a nejisté alibi. Hráč vyslýchá všechny tři; konkrétní alibi, motivy, nezávislé indicie a jejich kombinace zůstávají otevřené.
+
+### 12.4 Obvinění a přiznání
+
+- Hráč může po výslechu navrhnout obvinění konkrétního podezřelého. Formální návrh předkládá kapitánovi soukromě, nikoli veřejně před androidy; nevinní androidi se tedy o mylném podezření nemusejí dozvědět.
+- Kapitán odmítne nepodložené obvinění pro nedostatek důkazů. Hráč se vrací k vyšetřování. Samotné zkoušení jmen nemá nahrazovat dedukci; přesné podmínky úspěchu ještě definovat.
+- Při výslechu skutečného pachatele a vhodné kombinaci již získaných indicií a otázek může hráč dojít ke konfrontaci přímo na místě. Android se svěří se svými sny/retrospektivními simulacemi, vyjádří lítost a přizná čin. Přiznání tedy již není automatická odměna za pouhé svolání androidů.
+- Zachovat původní motiv stochastické sebereflexe (11.5) a skutečnost, že pozitivní společenské důsledky vraždu neospravedlňují. Konkrétní důkazní práh, dostupnost otázek, možnost návratu k výslechu a případná alternativní cesta k odhalení zůstávají nedořešené.
+
+### 12.5 Kapitán a morální rozhodnutí
+
+Autor rozhodl, že hlavní odpovědnost a volba zůstane hráči. Kapitán se nenechá přimět, aby rozhodnutí o budoucnosti androidů učinil za prvního důstojníka. V pracovním dialogu mu připomene, že se androidů zastával, dostal případ a má jej vyřešit a nést odpovědnost. Může jej poslat rozhodnutí promyslet; při návratu se zeptá, k jakému závěru dospěl.
+
+Kapitán je konzervativní, ale jeho dlouholetý postoj je již vnitřně narušen pochybnostmi. Autor navrhl dvě reakce v závěru či epilogu (nikoli hotové repliky):
+- Pokud hráč navrhne vyřadit nespolehlivé androidy a ponechat spolehlivé, kapitán se tomu nebrání, ale naznačí, že třeba jednou bude možné androidům věřit, a požádá hráče, aby za ním přišel, pokud svůj postoj přehodnotí nebo najde dobrý argument pro jejich práva.
+- Pokud hráč navrhne upravit lodní pravidla/smlouvy a přiznat androidům základní práva, kapitán přizná, že je to proti tomu, co celý život zastával, ale sám začíná věřit, že už nastal čas ke změně.
+
+Tím hráč získá pocit, že ve svém rozhodování není sám, aniž by kapitán rozhodnutí převzal. Přesné právní pravomoci na lodi, postih pachatele, konkrétní důsledky jednotlivých větví a možnost pozdější nápravy dosud nejsou finalizovány. Nevytvářet novou rozsáhlou kampaň jen pro zobrazení následků.
+
+### 12.6 Ověření žánru v přednášce
+
+V přepisu Plaud Cloud z přednášky o worldbuildingu (24. 11. 2026, záznam `f_b69aa6ac86914f349764bc9ca72e7534`) byla nalezena konkrétní pasáž:
+- 00:52:53–00:53:50: lektorka se ptá na základní koncept Star Treku.
+- 00:54:29–00:54:35: „A co kdyby, když bych vám řekla, že to je vlastně vesmírnej western, tak vzali byste to“ (automatický přepis).
+- 00:54:37–00:55:41: vysvětluje paralelu Final Frontier s hranicí Divokého západu, zmiňuje Picarda, filozofické závěry a westernové motivy.
+- 00:56:11–00:56:15: shrnuje Star Trek jako kolonizátorskou westernovku.
+- 01:32:00–01:34:30: zadání krátkého papírového questu, větvení, dialogu a výběru prostředí; zmiňuje i vesmírnou loď v daném sci-fi prostředí. Hodnotit má druhá lektorka (v přepisu označená Kat).
+
+To je argument pro zachování průzkumné lodi, kapitána a prvního důstojníka i inspirace Star Trekem. Doporučení ChatGPT: v anotaci výslovně zdůraznit odlehlou hranici prozkoumaného/kolonizovaného vesmíru a lokální odpovědnost za spravedlnost, bez přidávání dalších postav. Nejde o schválení konkrétního questu hodnotící lektorkou. Časy jsou relativní k nahrávce, citace vycházejí z automatického přepisu.
+
+### 12.7 Stav a místo přerušení
+
+Příběhová kostra je téměř kompletní, ale detektivní mechanika ještě není hotová. Před finálním Twee, anotací, dialogem a grafem zbývá:
+1. Dopracovat konkrétní výpovědi a indicie tří podezřelých tak, aby hráč mohl odlišit nevinné od pachatele vlastní dedukcí.
+2. Stanovit podmínky přiznání a návratu k vyšetřování po chybném návrhu obvinění.
+3. Dopracovat krátké, smysluplně rozdílné závěry, odpovědnost pachatele a zachovat hráčovu volbu.
+4. Odstranit rozpor mezi impulzivním činem a dřívějším popisem kamer/alibi; není potvrzeno, kdy přesně stopy zmizely. Nevyžaduje to detailní technický popis.
+
+**Přesné místo pokračování:** autor začal navrhovat výpověď prvního nevinného androida („že v té době…“), ale hovor byl přerušen při změně sítě. Obsah výpovědi se nedochoval, proto jej nedoplňovat domněnkou. Další brainstorming začít otázkou, co tento android v rozhodnou dobu dělal, co může doložit a jak jeho výpověď pomůže skutečnému vyšetřování.
+
