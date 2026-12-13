@@ -2,7 +2,7 @@
 
 - **Zadání:** slajdy zadání a ukázková práce od kurzu, zadaný v úterý 2026-11-24; spolu s textem stránky úkolu v Labaverse uložené lokálně v `docs.local/hw04-quest-design/` mimo git (seznam v tamním `ZDROJE.md`). Doslovné znění sem nedáváme, repo je veřejné.
 - **Deadline:** úterý 2026-12-15 23:59 (stránka úkolu v Labaverse).
-- **Interní cíl (aktualizace 2026-12-13):** v pondělí 2026-12-14 dokončit finální dokument, graf a dialog s předstihem; úterý ponechat pokud možno jako rezervu před odevzdáním. Předchozí cíle 2026-12-11 a 2026-12-13 nebyly splněny.
+- **Interní cíl (aktualizace 2026-12-13):** finální dokument, graf a dialog pokud možno dokončit v pondělí 2026-12-14 přes den. Autor bude dostupný jen omezeně, nejpozději přibližně do 17:30, s možností dalších časových výpadků; neplánovat jeho večerní účast. Úterý 2026-12-15 je rezerva pro nedokončenou práci, kontrolu a odevzdání před závazným termínem 23:59. Předchozí cíle 2026-12-11 a 2026-12-13 nebyly splněny.
 - **Hodnocení:** maximálně 20 bodů.
 - **Stav (2026-12-13):** hlavní tvůrčí brainstorming dokončen, žánr detektivní vyšetřování a prostředí space cowboy sci-fi – vesmírná loď vybrány. Aktuální rozhodnutí a předání pro Claude Code jsou v [navrh.md, kapitoly 12–13](navrh.md#13-dokončení-brainstormingu--detektivní-mechanika-spravedlnost-a-identita-2026-12-13). Finální dokument dosud nevytvořen ani neodevzdán.
 - **Branch:** `student-krato-homeworks`
@@ -87,3 +87,15 @@ Nainstalované 2026-11-29 a ověřené na testovacím questu (Twee → hratelné
 ### Aktuální předání (2026-12-13)
 
 Novější rozhodnutí v kapitolách 12–13 `navrh.md` mají přednost před staršími pracovními variantami. Autor potvrdil, že rozsah již stačí a další rozšiřování námětu před termínem není žádoucí. Pro Claude Code: začít oddílem 13.6, dokončit anotaci, reálie dle potřeby, Twee/Graphviz, lineární dialog a PDF podle AGENTS.md. Zachovat autorova rozhodnutí, kontrolovat originalitu, čitelnost a všechny dosažitelné konce i návraty po chybných volbách. Finální verzi nechat autorem zkontrolovat před odevzdáním; nezávislou oponenturu může provést ChatGPT textově. Starší plánované kroky výše ponechány jako historie.
+
+### Podíl autora a AI (2026-12-13)
+
+Průběžná evidence spolupráce pro přiznání použití AI v odevzdávaném dokumentu; zatím nejde o závěrečné vyúčtování práce.
+
+- **Petr Kratochvíl – autor a game designer:** vlastní námět, filozofické téma práv androidů, koncepce světa, hlavní zápletka a motivace pachatele, zásadní rozhodnutí o hratelnosti a rozsahu, kapitánův postoj, nápad s energetickou anomálií a detailní diagnostikou, větve týkající se práv, odpovědnosti a obnovy osobnosti ze zálohy i závěrečná otázka identity. Autor aktivně rozvíjel, opravoval a vybíral návrhy v hlasové diskusi; například odmítl nevěrohodné chybějící časové značky a rozhodl o opravitelných dialogových volbách a nejistotě až do přiznání.
+- **ChatGPT (hlasový brainstorming):** vedení diskuse otázkami a oponenturou, nabídka variant a konkrétních dílčích nápadů (např. vzájemná alibi, kombinace diagnostiky a svědectví, interpretace časově známého příchodu, morální konfrontace a návrhy replik), rozbor logiky, herního větvení a přiměřeného rozsahu, dohledání žánrového argumentu v podkladech a strukturovaný zápis autorských rozhodnutí do repozitáře. Nešlo jen o přepis; některé dílčí návrhy AI autor přijal nebo společně rozpracoval.
+- **Claude Code:** dosavadní pomoc s evidencí zadání, nástroji a kritickým rozborem návrhu; navazující redakce, Twee, graf a sestavení dokumentu jsou plánované, nikoli již provedené. Případnou další textovou oponenturu ChatGPT uvést až po jejím skutečném provedení.
+
+Orientačně lze pro dosavadní **tvůrčí návrh** vyjádřit převahu autorského přínosu jako zhruba tři čtvrtiny autor a jedna čtvrtina AI (subjektivní odhad ChatGPT pro diskusi s autorem, nikoli měření času, počtu nápadů nebo podílu na celém úkolu; autor jej zatím výslovně nepotvrdil). Pro odevzdání je přesnější slovní popis než procenta. Podíl na samotném psaní a technickém zpracování bude pravděpodobně výrazně odlišný; neodhadovat ho před dokončením. Ve finálním přiznání uvést také skutečně provedené práce Claude Code a autorovu kontrolu, pokud proběhne, bez tvrzení, že AI pouze přepisovala, či že sama vymyslela celý quest.
+
+Pracovní formulace k pozdějšímu schválení autorem: „Námět, hlavní příběhové a filozofické myšlenky a rozhodnutí o designu jsou moje. ChatGPT jsem využil jako partnera pro brainstorming, návrhy dílčích variant, kritickou kontrolu logiky a strukturování poznámek. Při redakčním a technickém zpracování jsem využil AI v rozsahu uvedeném ve finální verzi.“ Poslední větu před odevzdáním nahradit konkrétním popisem skutečně vykonané práce.
