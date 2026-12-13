@@ -99,3 +99,6 @@ docs/homeworks/*/odevzdani/video/
 
 # DÚ č. 4: hratelná verze se sestavuje z quest.twee (tools/build_hw04.sh)
 docs/homeworks/04-quest-design/odevzdani/*-hratelna-verze.html
+
+# Playwright MCP: snímky a logy stránek z ověřování v prohlížeči
+.playwright-mcp/

@@ -4,7 +4,7 @@
 - **Deadline:** úterý 2026-12-15 23:59 (stránka úkolu v Labaverse).
 - **Interní cíl (aktualizace 2026-12-13):** finální dokument, graf a dialog pokud možno dokončit v pondělí 2026-12-14 přes den. Autor bude dostupný jen omezeně, nejpozději přibližně do 17:30, s možností dalších časových výpadků; neplánovat jeho večerní účast. Úterý 2026-12-15 je rezerva pro nedokončenou práci, kontrolu a odevzdání před závazným termínem 23:59. Předchozí cíle 2026-12-11 a 2026-12-13 nebyly splněny.
 - **Hodnocení:** maximálně 20 bodů.
-- **Stav (2026-12-13):** hlavní tvůrčí brainstorming dokončen, žánr detektivní vyšetřování a prostředí space cowboy sci-fi – vesmírná loď vybrány. Aktuální rozhodnutí a předání pro Claude Code jsou v [navrh.md, kapitoly 12–13](navrh.md#13-dokončení-brainstormingu--detektivní-mechanika-spravedlnost-a-identita-2026-12-13). Finální dokument dosud nevytvořen ani neodevzdán.
+- **Stav (2026-12-13):** hlavní tvůrčí brainstorming dokončen, žánr detektivní vyšetřování a prostředí space cowboy sci-fi – vesmírná loď vybrány. Aktuální rozhodnutí a předání pro Claude Code jsou v [navrh.md, kapitoly 12–13](navrh.md#13-dokončení-brainstormingu--detektivní-mechanika-spravedlnost-a-identita-2026-12-13). **2026-12-14:** první úplná verze dokumentu je v [`odevzdani/`](odevzdani/), viz [Zpracování](#zpracování-2026-12-14-claude-code); čeká na autorovu kontrolu, neodevzdáno.
 - **Branch:** `student-krato-homeworks`
 
 ## Co zadání chce
@@ -99,3 +99,35 @@ Průběžná evidence spolupráce pro přiznání použití AI v odevzdávaném 
 Orientačně lze pro dosavadní **tvůrčí návrh** vyjádřit převahu autorského přínosu jako zhruba tři čtvrtiny autor a jedna čtvrtina AI (subjektivní odhad ChatGPT pro diskusi s autorem, nikoli měření času, počtu nápadů nebo podílu na celém úkolu; autor jej zatím výslovně nepotvrdil). Pro odevzdání je přesnější slovní popis než procenta. Podíl na samotném psaní a technickém zpracování bude pravděpodobně výrazně odlišný; neodhadovat ho před dokončením. Ve finálním přiznání uvést také skutečně provedené práce Claude Code a autorovu kontrolu, pokud proběhne, bez tvrzení, že AI pouze přepisovala, či že sama vymyslela celý quest.
 
 Pracovní formulace k pozdějšímu schválení autorem: „Námět, hlavní příběhové a filozofické myšlenky a rozhodnutí o designu jsou moje. ChatGPT jsem využil jako partnera pro brainstorming, návrhy dílčích variant, kritickou kontrolu logiky a strukturování poznámek. Při redakčním a technickém zpracování jsem využil AI v rozsahu uvedeném ve finální verzi.“ Poslední větu před odevzdáním nahradit konkrétním popisem skutečně vykonané práce.
+
+### Zpracování (2026-12-14, Claude Code)
+
+Podle předání výše a `navrh.md` 13.6. Autor text zatím neschválil a nic není odevzdáno.
+
+**Co vzniklo:**
+
+- [`quest.twee`](quest.twee): zdroj questu ve formátu Twee (SugarCube), 15 pasáží. Z něj se kreslí graf i sestavuje hratelná verze, takže si odpovídají.
+- [`odevzdani/Kratochvil-DU4-quest-design.pdf`](odevzdani/Kratochvil-DU4-quest-design.pdf) (zdroj `.html` vedle něj): čtyři strany, na každé jedna část: anotace a postavy, reálie světa, flow graph, ukázka dialogu s přiznáním použití AI.
+- `tools/twee_dot.py` (Twee → Graphviz a kontrola questu) a `tools/build_hw04.sh` (graf, PDF a hratelná verze jedním příkazem z kořene repa: `bash tools/build_hw04.sh`).
+- [`otazky.md`](otazky.md) s rozhodnutími a [`odlozene-napady.md`](odlozene-napady.md) s tím, co se do questu nedostalo.
+
+**Ověřeno:**
+
+- Limity stran na vykresleném PDF: každá ze čtyř částí zabírá právě jednu stranu.
+- `python3 -I tools/twee_dot.py --check quest.twee` prochází quest i se stavem proměnných: konfrontace a přiznání jsou dosažitelné jen se všemi třemi zdroji, rozhodnutí u kapitána jen po přiznání, z každého stavu vede cesta k některému konci a náprava je dosažitelná jen po volbě „nástroj“.
+- Hratelná verze v prohlížeči (2026-12-14): průchod s předčasnou návštěvou kapitána i pachatele, s odmítavou volbou v konfrontaci a s koncem přes nápravu.
+
+**Návrhy zpracovatele, které čekají na schválení autorem** (v `navrh.md` nejsou):
+
+- **Název questu:** „Škoda na majetku“.
+- **Jména:** loď Hraničář, kapitán Viktor Halas, technik Ota Brázda, zničený android Dov, podezřelí Arlo, Bren a Corin (pachatel).
+- **Časy:** smrt mezi 02:00 a 03:00; připojení k okruhu v 01:50 (Arlo) a 01:54 (Bren), druhý pokles v 03:05; pachatelovo hlášení tvrdí dobíjení od 01:45.
+- **Technické detaily stopy:** loď ukládá jen hodinové součty odběru okruhu; z jedné dobíjecí kóje není vidět do druhé.
+- **Místa a postoje:** Arlo ve strojovně a otevřeně pro práva, Bren v nákladovém prostoru a spokojený s rolí nástroje, Corin v servisní šachtě.
+- **Hranice:** nejbližší soud je dva měsíce letu daleko; kapitán vydává místní lodní směrnice, které platí do potvrzení nebo zrušení velením po návratu.
+- **Nápověda:** dává ji kapitán, když hráč přijde s nepodloženým obviněním (původně živý technik).
+- **Náprava:** přichází „o několik týdnů později“.
+- **Ukázka dialogu:** konfrontace v servisní šachtě včetně přiznání.
+- **Přiznání použití AI:** znění na poslední straně; věta „Výsledný text jsem prošel a schválil“ platí až po autorově kontrole.
+
+**Zbývá:** autorova kontrola PDF a schválení nebo změna návrhů; případná textová oponentura ChatGPT; před odevzdáním znovu přečíst kanál úkolu na Discordu; odevzdat v Labaverse do úterý 2026-12-15 23:59.

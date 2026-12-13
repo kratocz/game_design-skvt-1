@@ -1,7 +1,7 @@
 # DÚ č. 4 – otázky k rozhodnutí před psaním
 
 - **Sepsáno:** 2026-11-29
-- **Stav:** otevřené, nic z toho zatím není rozhodnuté
+- **Stav:** rozhodnuto podle `navrh.md`, kapitoly 12–13 (zapsáno 2026-12-14); položky s poznámkou „čeká na schválení“ jsou návrhy zpracovatele, ne rozhodnutí autora
 - **Pořadí:** otázky na sobě závisí shora dolů; rozhodnutí se zapisují do sekce Rozhodnutí v `README.md`.
 
 ## 1. Žánr
@@ -12,7 +12,7 @@ Jeden ze tří. Každý žánr se větví po svém:
 - **Intriky:** hráč volí, ke komu se přidá a komu co prozradí.
 - **Rodinné drama:** konflikt loajalit, kde žádný konec není čistě dobrý.
 
-Rozhodnutí: zatím nerozhodnuto; autor se 2026-11-29 kloní k detektivnímu vyšetřování nebo k intrikám.
+Rozhodnutí: **detektivní vyšetřování** (autor, 2026-12-13); intriky jsou nanejvýš vedlejší složka. Dřív, 2026-11-29: nerozhodnuto, autor se klonil k detektivnímu vyšetřování nebo k intrikám.
 
 ## 2. Prostředí
 
@@ -25,7 +25,7 @@ Jedno ze šesti; je to dvojice settingu (typ hry) a konkrétního místa, které
 - **Dieselpunk – přístaviště vzducholodí:** technika, dělníci, společnosti, pašování, odlety podle jízdního řádu (přirozený časový limit). Svět je nejméně známý, samostatná strana reálií se nejspíš vyplatí.
 - **Space cowboy sci-fi – vesmírná loď:** uzavřená posádka, kterou nejde opustit, napětí mezi lidmi na malém prostoru, zákon daleko. Hodí se na detektivku v uzavřeném prostoru i na rodinné drama posádky.
 
-Rozhodnutí: zatím nerozhodnuto; autor se 2026-11-29 kloní ke space cowboy sci-fi (vesmírná loď).
+Rozhodnutí: **space cowboy sci-fi – vesmírná loď** (autor, 2026-12-13). Žánrový argument z lekce je v `navrh.md` 12.6; dokument hranici ukazuje vzdáleností od nejbližšího soudu a pravomocí kapitána. Dřív, 2026-11-29: nerozhodnuto, autor se klonil k tomuto prostředí.
 
 ## 3. Premisa a spouštěč
 
@@ -41,52 +41,52 @@ Nápady (2026-11-29, nic nerozhodnuto):
 - **Napětí se zadaným žánrem:** Star Trek je flotila s pravidly a velením, kdežto space cowboy sci-fi je spíš okraj vesmíru, pašeráci a zákon daleko. Jde to spojit, třeba lodí na okraji území, kam flotila nedosáhne, ale vědomě, aby prostředí odpovídalo zadání.
 - **Vlastní svět:** jména, rasy, lodě a organizace vlastní, ne převzaté ze Star Treku; inspirace ano, kopie ne.
 
-Rozhodnutí:
+Rozhodnutí: podle `navrh.md` (kapitoly 3 a 11–13). Zničení androida se vede jako škoda na majetku, technik je den nato nalezen mrtvý (zástava srdce), první důstojník vyšetřuje, pachatelem je android a quest končí rozhodnutím o právech androidů. Noční informátor je vypuštěný (12.2), kamery nebyly vypnuté předem (13.1) a jistotu vraždy dá až přiznání (13.1).
 
 ## 4. Kdo je hráčova postava
 
 Pevná postava s vlastní minulostí, nebo neutrální hrdina jako v ukázce. Pevná postava dává silnější vztahy v dialogu, neutrální víc svobody ve volbách.
 
-Rozhodnutí:
+Rozhodnutí: pevná role bez jména, mladý lidský první důstojník v rozporu mezi loajalitou a svědomím (`navrh.md` 11.1). Postoj k androidům určuje hráč.
 
 ## 5. Postavy questu
 
 Kolik jich bude (ukázka má tři), co každá chce, co tají a jaký má vztah k ostatním. Z toho vyrostou větvení i dialog.
 
-Rozhodnutí:
+Rozhodnutí: aktivních je pět: hráč, kapitán a tři androidi ze společného dobíjecího okruhu, z toho dva nevinní a pachatel (`navrh.md` 12.3, 13.2). Mrtvý technik a zničený android v questu nevystupují. Jména postav a lodi navrhl Claude Code 2026-12-14 a čekají na schválení autorem.
 
 ## 6. Konce
 
 Lektorka mluvila o jednom jasném konci, případně o dvou až třech. Co který konec stojí, co hráči odemkne nebo zavře (v ukázce vítězství v duelu znamená žalář, čestný smír odemkne romanci).
 
-Rozhodnutí:
+Rozhodnutí: tři výsledné stavy (`navrh.md` 13.4, 13.5). Práva i odpovědnost: pachatel stane před soudem, rozsudek se neurčuje. Nástroj: pachatel je vypnut, zálohován a přeformátován, kapitán nechává dveře otevřené. Pozdější náprava druhé volby: nové tělo, obnova zálohy, soud a kapitánova otázka identity bez odpovědi.
 
 ## 7. Kde se quest větví
 
 Kolik bude rozhodovacích bodů a jestli některé volby závisí na tom, co hráč dřív zjistil (v Twine proměnné). Tady se ukáže i to, jestli se flow graph vejde přehledně na jednu stranu.
 
-Rozhodnutí:
+Rozhodnutí: volné pořadí výslechů; konfrontace s pachatelem je dostupná až se třemi zdroji (součet okruhu, diagnostika prvního androida, svědectví druhého); v konfrontaci jsou dvě volby a ta odmítavá jen vrací zpět; kapitán nepodložené obvinění odmítne a napoví; hlavní volba je u kapitána (`navrh.md` 12.4, 13.2–13.4). V `quest.twee` je to 15 pasáží a graf se vejde na jednu stranu. Podmínky a slepé uličky ověřuje `python3 -I tools/twee_dot.py --check`.
 
 ## 8. Reálie světa
 
 Jestli bude potřeba samostatná strana o světě, jako historická poznámka v ukázce. Záleží hlavně na prostředí: noirový Chinatown čtenář zná, dieselpunkové přístaviště vzducholodí asi bude potřebovat vysvětlit.
 
-Rozhodnutí:
+Rozhodnutí: ano, samostatná strana (hranice a pravomoc kapitána, androidi a právo, dva názory mezi androidy, lodní počítač, dobíjení, zálohy). Bez ní by premisa „škoda na majetku“ a konce nedávaly smysl.
 
 ## 9. Scéna pro ukázku dialogu
 
 Které setkání nejlíp ukáže atmosféru a vztahy. Dialog má být lineární, takže nejspíš scéna před prvním větvením, nebo klíčová konfrontace.
 
-Rozhodnutí:
+Rozhodnutí: konfrontace s pachatelem v servisní šachtě včetně přiznání a „snů“ (kandidát z `navrh.md` 13.6, bod 4). Scénu vybral Claude Code 2026-12-14, čeká na schválení autorem.
 
 ## 10. Forma odevzdání
 
 Návrh: jako u minulých úkolů HTML převedené do PDF přes weasyprint. Navíc jde přidat hratelné HTML z Twine, pokud ho Labaverse vezme jako přílohu, nebo jako odkaz na Drive.
 
-Rozhodnutí:
+Rozhodnutí: jedno PDF o čtyřech stranách, HTML převedené přes weasyprint (`tools/build_hw04.sh`). Hratelná verze z Tweego se sestaví také, do gitu nejde a je jen bonus.
 
 ## Stranou: kritéria hodnocení
 
 Kritéria zná podle lektorky jen druhá lektorka, která bude úkol hodnotit. Vyplatí se zeptat se jí v kanálu úkolu na Discordu dřív, než se začne psát, na co klade důraz.
 
-Rozhodnutí:
+Rozhodnutí: nezjišťovalo se; kanál úkolu na Discordu se před odevzdáním ještě jednou přečte.
