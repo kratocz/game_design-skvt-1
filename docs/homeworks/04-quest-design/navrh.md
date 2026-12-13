@@ -350,3 +350,75 @@ Příběhová kostra je téměř kompletní, ale detektivní mechanika ještě n
 
 **Přesné místo pokračování:** autor začal navrhovat výpověď prvního nevinného androida („že v té době…“), ale hovor byl přerušen při změně sítě. Obsah výpovědi se nedochoval, proto jej nedoplňovat domněnkou. Další brainstorming začít otázkou, co tento android v rozhodnou dobu dělal, co může doložit a jak jeho výpověď pomůže skutečnému vyšetřování.
 
+
+---
+
+## 13. Dokončení brainstormingu – detektivní mechanika, spravedlnost a identita (2026-12-13)
+
+- **Stav:** autor a ChatGPT dokončili hlavní tvůrčí rozhodnutí v hlasové diskusi. Rozsah je podle autora dostatečný, možná již větší, než úkol potřebuje. Přednost mají novější potvrzená rozhodnutí v této kapitole a kapitole 12 před rozpornými staršími pracovními variantami. Následující práce je především redakční a strukturální, nikoli další rozšiřování námětu.
+- **Cíl:** v pondělí 2026-12-14 připravit finální podobu s předstihem před termínem v úterý 2026-12-15 23:59; úterý pokud možno ponechat jako rezervu. Autor souhlasil s předáním podkladů Claude Code, který má připravené nástroje a lokální projekt. Následnou nezávislou kontrolu může provést ChatGPT textově. Odevzdání ani finalizace zatím neproběhly.
+
+### 13.1 Počáteční nejistota a chybějící kamerové záznamy
+
+Autor výslovně schválil spojení variant B a C z diskuse: skutečnost známá autorovi je, že pachatel jednal impulzivně a relevantní kamerové záznamy odstranil až po činu. Hráč ale zjistí pouze jejich absenci v rozhodnou dobu. Neví, zda záznamy nevznikly následkem poruchy, nebo byly odstraněny; podezřelá časová a místní shoda sama o sobě nic nedokazuje. Kamery nebyly v definitivní variantě předem vypnuty pachatelem. Detailní technické provedení odstranění záznamů není součástí návrhu a není třeba ho rozpracovávat.
+
+Prvotní lékařské zjištění zůstává zástava srdce; neprozrazuje, zda je příčina přirozená či nepřirozená. Časová souvislost se zničením androida a chybějící kamerové záznamy motivují vyšetřování. Autor výslovně zvolil napínavější variantu: až do přiznání pachatele si hráč nemůže být zcela jistý, že vůbec došlo k vraždě. Při přiznání se dozví také skutečný původ absence záznamů. Nevkládat před přiznání další jednoznačný forenzní důkaz vraždy ani scénu s informátorem. Přesný fyzický mechanismus smrti není rozhodnutý; pro papírový quest ho není nutné rozvádět.
+
+### 13.2 Tři podezřelí a kombinace indicií
+
+Platí společný měřený dobíjecí okruh z 12.3. Všichni tři podle individuálních hlášení tvrdí, že se v rozhodnou dobu dobíjeli. Nezávislá souhrnná telemetrie okruhu naznačuje, že nejméně jedno alibi nesedí. Pachatel po činu vydává svůj pobyt za nepřerušené dobíjení. Samotný souhrnný údaj však neříká, čí hlášení je nepravdivé.
+
+Autor přijal myšlenku vzájemného potvrzování alibi dvou nevinných androidů a sám navrhl klíčovou technickou indicii – zakolísání napětí při připojení dalšího androida. Rozpracovaná varianta se dvěma zakolísáními (doporučená ChatGPT, na níž diskuse dále stavěla):
+
+- **První nevinný android (A):** novější model nebo model s podrobněji nastavenou diagnostikou napájení. Připojí se jako první a v odpočinkovém režimu deaktivuje obrazové, případně i zvukové vstupy. Nezávislá interní diagnostika běží dál. Zaznamená dva časově odlišné krátké poklesy napětí: první krátce po začátku vlastního dobíjení a druhý až s odstupem, po době smrti technika. Nevidí, kdo je způsobil, a sám jim nepřikládá zvláštní význam. Na dotaz hráče poskytne záznam včetně časových značek.
+- **Druhý nevinný android (B):** starší model, případně s odlišnými senzory či nastavením, bez stejně detailní telemetrie napětí. Potvrdí vlastní připojení krátce po A a pozdější příchod/připojení třetího androida C. Má funkční smyslové vstupy a nemusí ztrácet přesné časové značky svých vzpomínek. Samotné spatření C při pozdějším připojení mu neříká, zda jde o první připojení, nebo návrat po krátkém odpojení, takže původně událost nepovažuje za podezřelou.
+- **Třetí android (C):** skutečný pachatel, jehož individuální záznam vydává rozhodnou dobu za dobíjení. Jeho pozdější skutečné připojení odpovídá druhému výkyvu zaznamenanému A a svědectví B.
+
+Hráč musí porovnat tři nezávislé zdroje: souhrnnou telemetrii lodi, podrobnou diagnostiku A a svědectví B. První a druhý android přispívají k ověření svých alibi, nikoli automaticky k důkazu viny C. Samotný pokles napětí není jednoznačným důkazem připojení androida; význam získává až korelací se změnou odběru a výpovědí. Pro finální graf stačí srozumitelně ukázat, že nezávislý odběr v rozhodné době odpovídá dvěma, nikoli třem dobíjeným androidům (s uvážením běžného kolísání). Přesné elektrické parametry ani modely nejsou stanovené.
+
+Autor odmítl umělé omezení paměti B jen kvůli zápletce: pokud android ukládá audiovizuální úsek, není dobrý technický důvod, aby k němu neměl časovou značku. Překážkou je proto interpretace pozorování, nikoli zapomenutí času. Původní varianta s chybějící časovou značkou se nepoužije.
+
+Pracovní dramaturgická poznámka ChatGPT: výpovědi A a B mohou být dostupné v libovolném pořadí; pokud hráč získá svědectví B dříve, po získání diagnostiky A je může spojit bez nevratné překážky, případně se doptat. Pro uzavření falešného alibi musí být v grafu potřeba všechny tři zdroje, ne jen mechanické odškrtnutí návštěv. Vzájemné potvrzení alibi nesmí tvrdit, že A při vypnutých vstupech nepřetržitě sledoval B; úplnou přesnou formulaci lze doladit v dialogu. Je vhodné neztotožňovat postoj k právům androidů s vinou: dřívější návrh, aby i nevinný android podporoval práva svého druhu, zůstává vhodným stavebním kamenem, konkrétní rozdělení postojů není pevně určeno.
+
+### 13.3 Konfrontace a přiznání – žádné nevratné slepé uličky
+
+Autor zvolil druhou z nabízených variant: nestačí pouze usvědčit C ze lži, hráč jej vhodným rozhovorem přiměje morálně přijmout odpovědnost. Zároveň má být dialog dostatečně přímočarý a opravitelný. Podmínkou plné konfrontace je získání a spojení relevantních indicií. C může nejprve uznat nepravdivé alibi, ale odmítnout objasnit jeho důvod; lež sama stále neprokazuje vraždu.
+
+Autor schválil mechanismus dvou voleb: jedna vede dál k přiznání, druhá rozhovor rychle ukončí. Hráč se však může kdykoliv vrátit ke stejným možnostem a zvolit jinak. Předčasná návštěva pachatele, chybná volba nebo nepodložené obvinění nesmí navždy znemožnit dokončení questu. Kapitán odmítá nepodložená obvinění a hráče vrací k pátrání (12.4). Nezavádět složitý systém skóre důvěry či další statistiky, pokud nejsou nezbytné.
+
+Pracovní příklady replik ChatGPT, nikoli definitivní autorské znění: správná otázka spojuje požadavek na stejná práva s přijetím stejné odpovědnosti za vlastní jednání; odmítavá alternativa vyjadřuje ztrátu důvěry a ukončí rozhovor. Konkrétní formulaci lze napsat přirozeněji ve finálním dialogu.
+
+C se obává jak vlastního vypnutí či zániku, tak toho, že jeho vina poškodí důvěru lidí v ostatní androidy a jejich šanci získat práva. Autor výslovně souhlasil s kombinací obojího. Přiznání navazuje na jeho výčitky svědomí, retrospektivní simulace („sny“) a rozpor mezi požadavkem na právo na život a vlastním činem (viz 11.5 a přijatá replika o lítosti). Až zde je odhalena skutečná vražda a dodatečné odstranění kamerových záznamů. Hráč se může s pachatelem ztotožnit v jeho snaze o práva, nikoli nutně s jeho činem.
+
+### 13.4 Hlavní volba, odpovědnost pachatele a tři výsledné stavy
+
+Autor souhlasí s tím, že otázka práv všech androidů a individuální vina C mají být morálně propojené, ale přiznání nesmí hráči mechanicky vnutit jeden konec. Kapitán nechá rozhodnutí na prvním důstojníkovi a je v závěru konzervativní, avšak otevřený přehodnocení postoje (12.5).
+
+- **A – přiznání základních práv:** androidi získají práva i odpovědnost. C má stanout před spravedlivým soudem obdobně jako člověk, nikoli být automaticky vypnut ani osvobozen proto, že jeho motiv může budit sympatie. Autor výslovně ocenil filozofické napětí: hráč může C považovat za někoho hodného ochrany a současně jej vystavit riziku odsouzení. Neurčujeme konkrétní rozsudek, právní jurisdikci ani trest; nejde o simulaci soudního procesu.
+- **B – zachování dosavadního statusu nástroje:** pachatel je z pohledu tehdejšího systému nebezpečné zařízení. Autor navrhl deaktivaci, úplnou zálohu jeho aktuálního stavu pro diagnostické účely, přeformátování a opětovné zprovoznění těla s čistým systémem a pracovními instrukcemi. Původní osobnost již neběží, nová postupně získává vlastní zkušenosti a identitu. Záloha zůstává uložená. Kapitán může připomenout, že je otevřen přehodnocení práv androidů. Širší represivní důsledky z kapitoly 5 jsou pracovní námět, ne důvod k další herní kampani.
+- **C – dodatečná změna rozhodnutí B:** hráč má mít možnost později přiznat androidům práva, i když je původně odmítl. Tím se nový android v původním těle stává také bytostí, jejíž život je chráněn. Obnovením původní zálohy přímo do jeho těla by se vymazala nová osobnost – nelze napravovat jednu křivdu druhou. Autor navrhl využít výrobu nového androidního těla v laboratoři/továrně (umístění neurčeno) a místo čistého systému do něj obnovit zálohu původního pachatele. Po vysvětlení situace dostane obnovený android možnost přijmout další existenci; přeje si žít a dobrovolně souhlasí, že se podrobí soudu a přijme možnost odsouzení. Nemá tím být automaticky určeno, zda právně či metafyzicky odpovídá za čin původní osoby. Tato větev nezruší všechny dřívější důsledky; není návratem v čase.
+
+Variantu C znázornit v grafu jako dostupnou nápravu po B a její důsledky stručným epilogem. Není třeba přidávat samostatný výrobní, soudní nebo planetární quest. Možnost pozdějšího přehodnocení je důležitá pro autora; nezaměnit ji za povinnost hráče změnit svůj názor.
+
+### 13.5 Zálohy, osobnost a filozofický epilog
+
+Autor vysvětlil, proč android zničený ve strojovně nemá použitelnou úplnou zálohu, a proč ji pachatel naopak může mít. Loď běžně uchovává čistý operační systém, pracovní instrukce a konfiguraci androidů. Úplný stav naučených sítí, individuální paměti a zkušeností je mnohem objemnější a úložná kapacita lodi stačí pouze pro několik úplných záloh, vyhrazených pro výjimečné servisní/diagnostické případy. Po poruše či zničení se za dosavadních pravidel prostě nasadí čistý systém a původní pracovní instrukce; ztráta individuálních zkušeností se chápe jako hospodářská ztráta, nikoli smrt osoby. Je to záměrný obraz společenského postoje, nikoli tvrzení, že technicky nelze vybudovat větší úložiště. Přesné kapacity ani počet záloh nejsou stanovené.
+
+Pachatel je tedy úplně zálohován výjimečně před přeformátováním, zejména pro diagnostiku. Původní zničený android takovou zálohu nemá. Čistý systém může pracovně nést název „Čistá duše“, spontánní autorský nápad; není závazným názvem a před případným použitím ověřit originalitu. ChatGPT navrhl jako možný krátký důsledek přiznání práv také budování infrastruktury pro zálohy osobností (volitelná drobnost, ne další dějová linie; otázku souhlasu a identity není třeba řešit novým questem).
+
+Autor si přeje zakončit větev C zpochybněním samozřejmého předpokladu, že obnovení ze zálohy znamená obnovení téže osoby. První důstojník může s uspokojením oznámit, že se podařilo situaci napravit, obnovit androida a umožnit mu stanout před soudem. Kapitán mu v soukromí položí otázku, zda jde opravdu o stejného androida, kterého kdysi zazálohovali. Záměrně bez definitivní odpovědi. Autor souhlasil s tímto stylem epilogu. Otázka kontinuity identity a odpovědnosti má zůstat hráči k přemýšlení. Kapitánova otázka současně ukazuje posun jeho postoje od pouhého nástroje k úvahám o osobnosti. Nepřebírat specifické oslovení „číslo jedna“ ani jiné charakteristické výrazy ze Star Treku.
+
+### 13.6 Předání do finálního zpracování (Claude Code)
+
+Autor již nechce před odevzdáním rozšiřovat děj ani pokračovat v širokém brainstormingu. Hlavní obsah je dostatečný; nyní prioritně vytvořit stručný, přehledný a konzistentní papírový quest. Zachovat původní autorské myšlenky a rozlišovat schválená rozhodnutí od ilustrativních příkladů a nepovinných návrhů.
+
+Doporučené pořadí práce:
+
+1. Přečíst README.md, AGENTS.md a novější kapitoly 12–13 tohoto návrhu. Starší konfliktní varianty (informátor, předem vypnuté kamery, automatické přiznání, ztráta časové značky) nepřenášet do finální práce. Pokud je potřeba sjednotit pracovní shrnutí či otazky.md, dělat to bez ztráty historických autorských nápadů.
+2. Připravit stručnou anotaci s popisem aktivních postav do jedné strany a případně samostatnou stranu reálií. Žánr detektivní vyšetřování, prostředí space cowboy sci-fi – vesmírná loď. Opřít se o žánrové zdůvodnění v 12.6, nikoli o tvrzení, že konkrétní quest byl lektorkou schválen.
+3. Vytvořit textový Twee a z něj přes Graphviz čitelný flow graph. Držet orientačně kolem deseti hlavních dialogových scén, podle potřeby; nepodřizovat čitelnost přesnému počtu. Zobrazit volné pořadí výslechů, získání nutných indicií, návraty z chybných voleb a tři výsledné stavy A/B/C včetně nápravy. Zkontrolovat, že hráč nemůže obejít detektivní část a současně že chybná volba nezablokuje postup.
+4. Napsat jeden lineární ukázkový dialog (nejvýš jedna strana), který ukáže atmosféru a vztahy. Vhodným kandidátem je konfrontace pachatele včetně přiznání a snů; výběr a finální repliky zatím nejsou závazně určeny. Kapitánův závěrečný epilog zachovat stručně ve vhodné části.
+5. Připravit jediný výsledný dokument v projektovém formátu HTML → PDF přes WeasyPrint, podle konvencí AGENTS.md v odevzdani/. Dodržet rozsahy zadání, čitelnost grafu a kontrolu originality. Uvést věcně autorův vlastní námět a rozhodnutí a skutečnou míru pomoci AI (brainstorming, oponentura, zápis, redakce, technické zpracování). Hratelné HTML je jen bonus, ne podmínka odevzdání. Nepřidávat implementaci v Unreal Engine.
+6. Zkontrolovat výsledek proti zadání a nechat autora schválit finální text před odevzdáním. Nezávislá oponentura ChatGPT textově je možná po vytvoření výsledku. Nečekat se základními výstupy do úterý.
+
+Zbylé drobné volby pro redakční zpracování: konkrétní jména postav/lodi, přesná formulace otázek a důkazního prahu, volba lineárního dialogu, přesné zachycení krátkých epilogů a lokální pravomoc k přijetí směrnic. Nepovažovat je za důvod k dalšímu rozsáhlému návrhu; pokud je nutné doplnit důležitý autorský fakt, předložit jej jako návrh k potvrzení. Konkrétní mechanismus smrti, technický způsob falšování záznamů, výsledný rozsudek ani metafyzická pravda o identitě nejsou pro tento úkol nezbytné a zůstávají neurčené. Při právním vyjádření neplést spravedlivý proces s předem jistým odsouzením.
