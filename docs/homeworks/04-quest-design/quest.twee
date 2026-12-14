@@ -44,7 +44,7 @@ Lodní počítač odpovídá jen na to, na co se ho zeptáš. Závěry nedělá.
 
 :: Kamerové záznamy [stopa] {"position":"185,170"}
 /* graf: Z rozhodné doby chybí. Porucha, nebo zásah? Nic nedokazují. */\
-„Záznamy z chodby před kajutou technika Brázdy a z přilehlé sekce mezi 01:30 a 03:30 nejsou v archivu.“
+„Záznamy z chodby před kajutou technika Brázdy a z přilehlé sekce mezi 01:30 a 03:30 nejsou v archivu,“ odpoví lodní počítač.
 
 „Proč?“
 
@@ -57,7 +57,7 @@ Divná shoda místa a času. Důkaz to ale není: nevíš ani, jestli se tu vůb
 :: Dobíjecí okruh [stopa] {"position":"185,310"}
 /* graf: Tři hlášení o dobíjení, odběr jen za dva. Čí hlášení nesedí? */\
 <<set $telemetrie to true>>\
-„Mám hlášení androidů o jejich činnosti a hodinové součty odběru energie na jednotlivých okruzích.“
+„Androidi mi sami hlásí, kde byli a co dělali. Vedle toho mám hodinové součty odběru energie na jednotlivých okruzích,“ odpoví lodní počítač.
 
 „Kde byli androidi mezi druhou a třetí?“
 
