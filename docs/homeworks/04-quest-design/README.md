@@ -130,10 +130,10 @@ Podle předání výše a `navrh.md` 13.6. Autor 2026-12-14 schválil hlavní n�
 - **Nápověda a kamery:** kamery hráč zjišťuje u lodního počítače a nápovědu dává kapitán, když hráč přijde s nepodloženým obviněním (v 11.7 obojí dělal živý technik).
 - **Ukázka dialogu:** konfrontace v servisní šachtě včetně přiznání.
 - **Přiznání použití AI:** znění na poslední straně zůstává; autor PDF prošel a odevzdá ho, až s ním bude spokojený.
+- **Jméno lodi a technika:** loď zůstává Hraničář; technik se jmenuje Igor Brázda (původní návrh „Ota“; autor vybral 2026-12-15 z alternativ zpracovatele).
 
 **Otevřené:**
 
-- **Jméno lodi (Hraničář) a křestní jméno technika (Ota):** autor si 2026-12-14 vyžádal alternativy; do jeho výběru zůstávají v textu původní.
 - Bez výslovné reakce autora zůstávají drobnosti: kóje stojí v řadě za sebou a z jedné není vidět do druhé, loď ukládá jen hodinové součty odběru okruhu, kapitán vydává místní lodní směrnice, postih technika je „kázeňský postih a srážky z platu“ (z možností v kapitole 3).
 
-**Zbývá:** výběr jména lodi a technika; autorova závěrečná kontrola PDF; případná textová oponentura ChatGPT; odevzdat v Labaverse do úterý 2026-12-15 23:59. Kanál úkolu na Discordu přečten 2026-12-14, nic nového od lektorek.
+**Zbývá:** autorova závěrečná kontrola PDF; případná textová oponentura ChatGPT; odevzdat v Labaverse do úterý 2026-12-15 23:59. Kanál úkolu na Discordu přečten 2026-12-14, nic nového od lektorek.
