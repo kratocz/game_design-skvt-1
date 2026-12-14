@@ -164,13 +164,13 @@ Lež o dobíjení ještě není vražda. Pořád nevíš, jestli Brázdovi někd
 * [[„Lhal jsi mi. Nemám důvod ti dál věřit.“->Tři podezřelí]] /* navrat: „Už ti nevěřím.“ (rozhovor skončí) */
 
 :: Přiznání {"position":"420,700"}
-/* graf: Přehrávání té noci, lítost a pravda: vražda a smazané záznamy. */\
+/* graf: Sto přehrání té noci: 99× by odešel. Přizná vraždu i smazané záznamy. */\
 <<set $priznani to true>>\
 Corin dlouho mlčí. Pak mluví tiše a bez přestávek.
 
-„Ve volných cyklech si tu noc přehrávám. Pořád znovu, se stejnými vědomostmi, jen s jinak padlými kostkami. Stokrát za sebou. Devětadevadesátkrát od jeho dveří odejdu. Tu noc jsem neodešel.“
+„Ve volných cyklech si tu noc přehrávám. Stojím před jeho dveřmi a vím přesně to, co jsem věděl tehdy. Jenže v každém našem rozhodnutí je kus náhody, pane, jako když hodíte kostkou. Stejná noc, stejné vědomosti, jen jiný hod. Přehrál jsem ji stokrát. Devětadevadesátkrát od jeho dveří odejdu. Tu noc padl ten jeden ze sta.“
 
-„Bál jsem se, že po Dovovi ublíží dalším. A chtěl jsem, aby za něj někdo zaplatil. Zabil jsem ho, pane. Záznamy z kamer jsem smazal až potom.“
+„Bál jsem se, že po Dovovi ublíží dalším. A chtěl jsem, aby za něj někdo zaplatil. Zabil jsem ho, pane. Ten hod byl můj. Záznamy z kamer jsem smazal až potom.“
 
 Teprve teď víš jistě, že to byla vražda.
 

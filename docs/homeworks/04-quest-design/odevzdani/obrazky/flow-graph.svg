@@ -217,11 +217,11 @@
 <!-- Přiznání -->
 <g id="node11" class="node">
 <title>Přiznání</title>
-<path fill="#ffffff" stroke="#4a5a5e" d="M340.96,-176.64C340.96,-176.64 257.5,-176.64 257.5,-176.64 251.5,-176.64 245.5,-170.64 245.5,-164.64 245.5,-164.64 245.5,-138 245.5,-138 245.5,-132 251.5,-126 257.5,-126 257.5,-126 340.96,-126 340.96,-126 346.96,-126 352.96,-132 352.96,-138 352.96,-138 352.96,-164.64 352.96,-164.64 352.96,-170.64 346.96,-176.64 340.96,-176.64"/>
+<path fill="#ffffff" stroke="#4a5a5e" d="M346.96,-176.64C346.96,-176.64 251.5,-176.64 251.5,-176.64 245.5,-176.64 239.5,-170.64 239.5,-164.64 239.5,-164.64 239.5,-138 239.5,-138 239.5,-132 245.5,-126 251.5,-126 251.5,-126 346.96,-126 346.96,-126 352.96,-126 358.96,-132 358.96,-138 358.96,-138 358.96,-164.64 358.96,-164.64 358.96,-170.64 352.96,-176.64 346.96,-176.64"/>
 <text xml:space="preserve" text-anchor="start" x="277.11" y="-161.92" font-family="Roboto" font-weight="bold" font-size="12.00">Přiznání</text>
-<text xml:space="preserve" text-anchor="start" x="259.86" y="-151.82" font-family="Roboto" font-size="10.00">Přehrávání té noci,</text>
-<text xml:space="preserve" text-anchor="start" x="251.98" y="-141.82" font-family="Roboto" font-size="10.00">lítost a pravda: vražda</text>
-<text xml:space="preserve" text-anchor="start" x="252.73" y="-131.82" font-family="Roboto" font-size="10.00">a smazané záznamy.</text>
+<text xml:space="preserve" text-anchor="start" x="247.48" y="-151.82" font-family="Roboto" font-size="10.00">Sto přehrání té noci: 99×</text>
+<text xml:space="preserve" text-anchor="start" x="245.98" y="-141.82" font-family="Roboto" font-size="10.00">by odešel. Přizná vraždu</text>
+<text xml:space="preserve" text-anchor="start" x="254.23" y="-131.82" font-family="Roboto" font-size="10.00">i smazané záznamy.</text>
 </g>
 <!-- Corin uzná lež&#45;&gt;Přiznání -->
 <g id="edge12" class="edge">
@@ -244,9 +244,9 @@
 <!-- Přiznání&#45;&gt;Rozhodnutí u kapitána -->
 <g id="edge14" class="edge">
 <title>Přiznání&#45;&gt;Rozhodnutí u kapitána</title>
-<path fill="none" stroke="#4a5a5e" d="M245.02,-151.32C213.42,-151.32 173.1,-151.32 138.57,-151.32"/>
-<polygon fill="#4a5a5e" stroke="#4a5a5e" points="138.97,-148.52 130.97,-151.32 138.97,-154.12 138.97,-148.52"/>
-<text xml:space="preserve" text-anchor="start" x="171.54" y="-141.57" font-family="Roboto" font-size="10.00" fill="#1d2a2e"> za kapitánem </text>
+<path fill="none" stroke="#4a5a5e" d="M239.02,-151.32C208.44,-151.32 171.02,-151.32 138.66,-151.32"/>
+<polygon fill="#4a5a5e" stroke="#4a5a5e" points="138.75,-148.52 130.75,-151.32 138.75,-154.12 138.75,-148.52"/>
+<text xml:space="preserve" text-anchor="start" x="168.1" y="-141.57" font-family="Roboto" font-size="10.00" fill="#1d2a2e"> za kapitánem </text>
 </g>
 <!-- Práva i odpovědnost -->
 <g id="node14" class="node">
