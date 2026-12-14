@@ -4,7 +4,7 @@
 Použití:
     python3 -I tools/twee_dot.py quest.twee > graf.dot
     python3 -I tools/twee_dot.py --check quest.twee     # kontrola grafu, nic nekreslí
-    dot -Tsvg graf.dot -o graf.svg
+    neato -n -Tsvg graf.dot -o graf.svg     # s pozicemi z Twine; bez nich dot -Tsvg
 
 Zdrojem pravdy je soubor Twee; graf se z něj jen kreslí, takže quest a obrázek
 si vždy odpovídají. Vzhled a popisky grafu řídí značky v Twee:
@@ -27,6 +27,12 @@ Komentáře v těle pasáže (SugarCube je při hraní nezobrazí):
                            s ní do jedné obousměrné šipky
     /* navrat: text */     volba, která hráče vrací zpět; kreslí se jako
                            samostatná čárkovaná hrana s popiskem
+    /* nograf */           odkaz se do grafu nekreslí (druhá volba se stejným
+                           cílem, kterou už zastupuje jiná hrana)
+
+Rozložení: mají-li všechny kreslené pasáže v hlavičce pozici z mapy Twine
+({"position":"x,y"}), graf ji převezme a kreslí se příkazem `neato -n`
+(uzly stojí tam, kde v Twine). Jinak rozložení spočítá `dot`.
 
 Kontrola (--check) prochází quest i se stavem proměnných. Rozumí podmnožině
 SugarCube, kterou quest používá: <<set $x to true|false>>, <<if>>, <<elseif>>,
@@ -37,6 +43,7 @@ pasáž nejde obejít), a ohlásí stav, ze kterého nevede cesta k žádnému k
 Odkazy: [[text->cíl]], [[cíl<-text]], [[text|cíl]], [[cíl]]; setter za odkazem
 ve tvaru [[text|cíl][$x to 1]] se ignoruje.
 """
+import json
 import re
 import sys
 import textwrap
@@ -47,7 +54,7 @@ SKIP_TAGS = {"script", "stylesheet", "nograf"}
 
 HEAD_RE = re.compile(r"^::\s*(.+?)\s*(\[[^\]]*\])?\s*(\{.*\})?\s*$")
 LINK_RE = re.compile(r"\[\[(.+?)\]\](?:\[[^\]]*\])?")
-NOTE_RE = re.compile(r"/\*\s*(graf|hrana|podminka|zpet|navrat)\s*:?\s*(.*?)\s*\*/")
+NOTE_RE = re.compile(r"/\*\s*(graf|hrana|podminka|zpet|navrat|nograf)\s*:?\s*(.*?)\s*\*/")
 TOKEN_RE = re.compile(
     r"<<(?P<kw>if|elseif)\s+(?P<expr>.*?)>>|<<(?P<else>else)>>|<<(?P<endif>/if)>>"
     r"|<<set\s+\$(?P<var>\w+)\s+to\s+(?P<val>true|false)>>"
@@ -62,6 +69,7 @@ STYLE = {
     "konec": 'fillcolor="#1d2a2e", fontcolor="#ffffff", color="#1d2a2e"',
 }
 DEFAULT_STYLE = 'fillcolor="#ffffff", color="#4a5a5e"'
+POS_SCALE = 1.0  # jednotky mapy Twine -> body grafu
 
 
 def parse_link(link):
@@ -86,14 +94,16 @@ def parse(path):
         if m:
             cur = m.group(1).replace("\\[", "[").replace("\\]", "]")
             tags = set((m.group(2) or "[]")[1:-1].split())
-            passages[cur] = {"tags": tags, "note": "", "body": []}
+            meta = json.loads(m.group(3)) if m.group(3) else {}
+            pos = tuple(float(v) for v in meta["position"].split(",")) if "position" in meta else None
+            passages[cur] = {"tags": tags, "note": "", "body": [], "pos": pos}
             continue
         if cur is None:
             continue
         passages[cur]["body"].append(line)
         for lm in LINK_RE.finditer(line):
             dst, text = parse_link(lm.group(1))
-            edge = {"src": cur, "dst": dst, "label": text, "cond": "", "back": False, "ret": False}
+            edge = {"src": cur, "dst": dst, "label": text, "cond": "", "back": False, "ret": False, "skip": False}
             # poznámky mezi tímto odkazem a dalším odkazem na řádku patří k němu
             nxt = LINK_RE.search(line, lm.end())
             tail = line[lm.end(): nxt.start() if nxt else len(line)]
@@ -107,6 +117,8 @@ def parse(path):
                 elif kind == "navrat":
                     edge["ret"] = True
                     edge["label"] = value
+                elif kind == "nograf":
+                    edge["skip"] = True
             edges.append(edge)
         for kind, value in NOTE_RE.findall(line):
             if kind == "graf":
@@ -127,14 +139,17 @@ def q(s):
 
 
 def wrap(s, width, pad=""):
+    # jednopísmenné předložky a spojky nesmí zůstat na konci řádku
+    s = re.sub(r"(?<![^\s„(])([KkSsVvZzOoUuAaIi]) (?=\S)", "\\1\u00a0", s)
     return "<br/>".join(pad + esc(part) + pad for part in textwrap.wrap(s, width) or [""])
 
 
 def to_dot(passages, edges):
     nodes = drawn(passages)
+    pinned = all(passages[n]["pos"] for n in nodes)  # pozice z mapy Twine: kreslí se přes neato -n
     out = [
         "digraph quest {",
-        '  rankdir=TB; nodesep=0.16; ranksep=0.42; bgcolor="transparent";',
+        '  rankdir=TB; nodesep=0.16; ranksep=0.42; bgcolor="transparent"; splines=true;',
         '  node [shape=box, style="rounded,filled", fontname="Roboto", fontsize=12, margin="0.09,0.06"];',
         '  edge [fontname="Roboto", fontsize=10, color="#4a5a5e", fontcolor="#1d2a2e", arrowsize=0.8];',
     ]
@@ -146,9 +161,12 @@ def to_dot(passages, edges):
         label = f"<b>{wrap(name, 20)}</b>"
         if p["note"]:
             label += f'<br/><font point-size="10.5">{wrap(p["note"], 25)}</font>'
+        if pinned:
+            x, y = p["pos"]
+            style += f', pos="{x * POS_SCALE:.0f},{-y * POS_SCALE:.0f}!"'
         out.append(f"  {q(name)} [label=<{label}>, {style}];")
 
-    forward = {(e["src"], e["dst"]) for e in edges if not e["back"]}
+    forward = {(e["src"], e["dst"]) for e in edges if not e["back"] and not e["ret"] and not e["skip"]}
     merged = set()
     for e in edges:
         if e["src"] not in nodes or e["dst"] not in nodes:
@@ -156,7 +174,7 @@ def to_dot(passages, edges):
         if e["back"] and (e["dst"], e["src"]) in forward:
             merged.add((e["dst"], e["src"]))
     for e in edges:
-        if e["src"] not in nodes or e["dst"] not in nodes:
+        if e["src"] not in nodes or e["dst"] not in nodes or e["skip"]:
             continue
         if e["back"] and (e["dst"], e["src"]) in forward:
             continue  # nakreslí se jako obousměrná hrana u dopředného odkazu

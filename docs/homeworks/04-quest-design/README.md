@@ -106,7 +106,7 @@ Podle předání výše a `navrh.md` 13.6. Autor text zatím neschválil a nic n
 
 **Co vzniklo:**
 
-- [`quest.twee`](quest.twee): zdroj questu ve formátu Twee (SugarCube), 15 pasáží. Z něj se kreslí graf i sestavuje hratelná verze, takže si odpovídají.
+- [`quest.twee`](quest.twee): zdroj questu ve formátu Twee (SugarCube), 16 pasáží včetně pozic na mapě Twine. Z něj se kreslí graf i sestavuje hratelná verze, takže si odpovídají.
 - [`odevzdani/Kratochvil-DU4-quest-design.pdf`](odevzdani/Kratochvil-DU4-quest-design.pdf) (zdroj `.html` vedle něj): čtyři strany, na každé jedna část: anotace a postavy, reálie světa, flow graph, ukázka dialogu s přiznáním použití AI.
 - `tools/twee_dot.py` (Twee → Graphviz a kontrola questu) a `tools/build_hw04.sh` (graf, PDF a hratelná verze jedním příkazem z kořene repa: `bash tools/build_hw04.sh`).
 - [`otazky.md`](otazky.md) s rozhodnutími a [`odlozene-napady.md`](odlozene-napady.md) s tím, co se do questu nedostalo.
@@ -114,20 +114,24 @@ Podle předání výše a `navrh.md` 13.6. Autor text zatím neschválil a nic n
 **Ověřeno:**
 
 - Limity stran na vykresleném PDF: každá ze čtyř částí zabírá právě jednu stranu.
-- `python3 -I tools/twee_dot.py --check quest.twee` prochází quest i se stavem proměnných: konfrontace a přiznání jsou dosažitelné jen se všemi třemi zdroji, rozhodnutí u kapitána jen po přiznání, z každého stavu vede cesta k některému konci a náprava je dosažitelná jen po volbě „nástroj“.
-- Hratelná verze v prohlížeči (2026-12-14): průchod s předčasnou návštěvou kapitána i pachatele, s odmítavou volbou v konfrontaci a s koncem přes nápravu.
+- `python3 -I tools/twee_dot.py --check quest.twee` prochází quest i se stavem proměnných: konfrontace a přiznání jsou dosažitelné jen se všemi třemi zdroji, rozhodnutí u kapitána jen po přiznání a z každého stavu vede cesta k některému konci. Náprava má jediný vstup, z konce „nástroj“.
+- Hratelná verze v prohlížeči: první verze prošla 2026-12-14 (předčasná návštěva kapitána i pachatele, odmítavá volba, konec přes nápravu). Verze po oponentuře s volbou argumentu v konfrontaci v prohlížeči proklikaná není, jen zkontrolovaná příkazem výše.
+- Nezávislá oponentura (další instance AI, 2026-12-14) proti zadání a kapitolám 12–13. Zapracováno: tři zdroje dřív neurčovaly pachatele jednoznačně (viz návrh „záznam odpojení“ níže); hráč jen obcházel návštěvy, proto v konfrontaci přibyla volba argumentu; rozpor „z kóje není vidět“ a „Bren viděl Corina“; chybějící motiv odplaty a Corinův postoj v ukázce dialogu; nejasná věta o platnosti směrnic; širší výčet podílu ChatGPT; legenda grafu a větší písmo. Nezapracováno: podezření na lidské členy posádky quest neřeší a mechanismus smrti zůstává podle 13.1 neurčený.
+
+**Rozhodnuto autorem 2026-12-14:** název questu „Jeden ze sta“ (z variant navržených Claude Code; první návrh „Škoda na majetku“ autor odmítl jako úřední).
 
 **Návrhy zpracovatele, které čekají na schválení autorem** (v `navrh.md` nejsou):
 
-- **Název questu:** „Škoda na majetku“.
-- **Jména:** loď Hraničář, kapitán Viktor Halas, technik Ota Brázda, zničený android Dov, podezřelí Arlo, Bren a Corin (pachatel).
-- **Časy:** smrt mezi 02:00 a 03:00; připojení k okruhu v 01:50 (Arlo) a 01:54 (Bren), druhý pokles v 03:05; pachatelovo hlášení tvrdí dobíjení od 01:45.
-- **Technické detaily stopy:** loď ukládá jen hodinové součty odběru okruhu; z jedné dobíjecí kóje není vidět do druhé.
-- **Místa a postoje:** Arlo ve strojovně a otevřeně pro práva, Bren v nákladovém prostoru a spokojený s rolí nástroje, Corin v servisní šachtě.
-- **Hranice:** nejbližší soud je dva měsíce letu daleko; kapitán vydává místní lodní směrnice, které platí do potvrzení nebo zrušení velením po návratu.
-- **Nápověda:** dává ji kapitán, když hráč přijde s nepodloženým obviněním (původně živý technik).
+- **Jména:** loď Hraničář, kapitán Viktor Halas, technik Ota Brázda, zničený android Dov, podezřelí Arlo, Bren a Corin (pachatel). Oponentura upozornila, že „Bren“ český čtenář zná jako zbraň.
+- **Časy:** smrt mezi 02:00 a 03:00; kamerové záznamy chybí mezi 01:30 a 03:30; připojení k okruhu v 01:50 (Arlo) a 01:54 (Bren), druhý pokles v 03:05; pachatelovo hlášení tvrdí dobíjení od 01:45 do páté hodiny bez přerušení.
+- **Technické detaily stopy:** loď ukládá jen hodinové součty odběru okruhu; kóje stojí v řadě za sebou a z jedné není vidět do druhé; **diagnostika novějšího modelu zaznamená i odpojení** (krátký překmit) a žádné tam není. Poslední bod uzavírá díru z oponentury: bez něj by stejně dobře mohl chybět Bren, který by odešel a vrátil se.
+- **Volba argumentu v konfrontaci:** hráč vybírá, čím pachatelův záznam vyvrátí; jen svědek nebo jen součet nestačí a pachatel je odrazí, všechny tři zdroje dohromady ne. Vychází z 12.4 („vhodná kombinace indicií a otázek“) a 13.2 („ne jen mechanické odškrtnutí návštěv“).
+- **Místa a postoje:** Arlo ve strojovně a otevřeně pro práva, Bren v nákladovém prostoru a spokojený s rolí nástroje, Corin v servisní šachtě a mezi těmi, kdo žádají práva.
+- **Hranice:** nejbližší soud a základna jsou dva měsíce letu daleko, náhradní díly nikdo nedoveze; kapitán vydává místní lodní směrnice.
+- **Nápověda a kamery:** kamery hráč zjišťuje u lodního počítače a nápovědu dává kapitán, když hráč přijde s nepodloženým obviněním (v 11.7 obojí dělal živý technik).
+- **Postih technika:** „kázeňský postih a srážky z platu“ (z možností v kapitole 3).
 - **Náprava:** přichází „o několik týdnů později“.
 - **Ukázka dialogu:** konfrontace v servisní šachtě včetně přiznání.
 - **Přiznání použití AI:** znění na poslední straně; věta „Výsledný text jsem prošel a schválil“ platí až po autorově kontrole.
 
-**Zbývá:** autorova kontrola PDF a schválení nebo změna návrhů; případná textová oponentura ChatGPT; před odevzdáním znovu přečíst kanál úkolu na Discordu; odevzdat v Labaverse do úterý 2026-12-15 23:59.
+**Zbývá:** autorova kontrola PDF a schválení nebo změna návrhů; případná textová oponentura ChatGPT; odevzdat v Labaverse do úterý 2026-12-15 23:59. Kanál úkolu na Discordu přečten 2026-12-14, nic nového od lektorek.

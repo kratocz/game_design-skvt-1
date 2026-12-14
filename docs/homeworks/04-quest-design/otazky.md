@@ -65,7 +65,7 @@ Rozhodnutí: tři výsledné stavy (`navrh.md` 13.4, 13.5). Práva i odpovědnos
 
 Kolik bude rozhodovacích bodů a jestli některé volby závisí na tom, co hráč dřív zjistil (v Twine proměnné). Tady se ukáže i to, jestli se flow graph vejde přehledně na jednu stranu.
 
-Rozhodnutí: volné pořadí výslechů; konfrontace s pachatelem je dostupná až se třemi zdroji (součet okruhu, diagnostika prvního androida, svědectví druhého); v konfrontaci jsou dvě volby a ta odmítavá jen vrací zpět; kapitán nepodložené obvinění odmítne a napoví; hlavní volba je u kapitána (`navrh.md` 12.4, 13.2–13.4). V `quest.twee` je to 15 pasáží a graf se vejde na jednu stranu. Podmínky a slepé uličky ověřuje `python3 -I tools/twee_dot.py --check`.
+Rozhodnutí: volné pořadí výslechů; konfrontace s pachatelem je dostupná až se třemi zdroji (součet okruhu, diagnostika prvního androida, svědectví druhého); v konfrontaci jsou dvě volby a ta odmítavá jen vrací zpět; kapitán nepodložené obvinění odmítne a napoví; hlavní volba je u kapitána (`navrh.md` 12.4, 13.2–13.4). V konfrontaci navíc hráč volí argument, kterým pachatelův záznam vyvrátí. V `quest.twee` je to 16 pasáží a graf se vejde na jednu stranu. Podmínky a slepé uličky ověřuje `python3 -I tools/twee_dot.py --check`.
 
 ## 8. Reálie světa
 
