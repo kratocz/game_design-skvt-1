@@ -20,17 +20,18 @@
 <!-- Vyšetřování -->
 <g id="node2" class="node">
 <title>Vyšetřování</title>
-<path fill="#e3eef0" stroke="#0f5c63" stroke-width="1.6" d="M345.46,-631.64C345.46,-631.64 253,-631.64 253,-631.64 247,-631.64 241,-625.64 241,-619.64 241,-619.64 241,-603 241,-603 241,-597 247,-591 253,-591 253,-591 345.46,-591 345.46,-591 351.46,-591 357.46,-597 357.46,-603 357.46,-603 357.46,-619.64 357.46,-619.64 357.46,-625.64 351.46,-631.64 345.46,-631.64"/>
-<text xml:space="preserve" text-anchor="start" x="267.36" y="-616.92" font-family="Roboto" font-weight="bold" font-size="12.00">Vyšetřování</text>
-<text xml:space="preserve" text-anchor="start" x="247.48" y="-606.82" font-family="Roboto" font-size="10.00">Volné pořadí, kdykoli se</text>
-<text xml:space="preserve" text-anchor="start" x="279.73" y="-596.82" font-family="Roboto" font-size="10.00">lze vrátit.</text>
+<path fill="#e3eef0" stroke="#0f5c63" stroke-width="1.6" d="M346.21,-636.64C346.21,-636.64 252.25,-636.64 252.25,-636.64 246.25,-636.64 240.25,-630.64 240.25,-624.64 240.25,-624.64 240.25,-598 240.25,-598 240.25,-592 246.25,-586 252.25,-586 252.25,-586 346.21,-586 346.21,-586 352.21,-586 358.21,-592 358.21,-598 358.21,-598 358.21,-624.64 358.21,-624.64 358.21,-630.64 352.21,-636.64 346.21,-636.64"/>
+<text xml:space="preserve" text-anchor="start" x="267.36" y="-621.92" font-family="Roboto" font-weight="bold" font-size="12.00">Vyšetřování</text>
+<text xml:space="preserve" text-anchor="start" x="247.48" y="-611.82" font-family="Roboto" font-size="10.00">Androidy nesvolává, ptá</text>
+<text xml:space="preserve" text-anchor="start" x="246.73" y="-601.82" font-family="Roboto" font-size="10.00">se potichu a po jednom.</text>
+<text xml:space="preserve" text-anchor="start" x="265.86" y="-591.82" font-family="Roboto" font-size="10.00">Pořadí je volné.</text>
 </g>
 <!-- Nález a pověření&#45;&gt;Vyšetřování -->
 <g id="edge1" class="edge">
 <title>Nález a pověření&#45;&gt;Vyšetřování</title>
-<path fill="none" stroke="#4a5a5e" d="M299.23,-725.64C299.23,-701.95 299.23,-666.74 299.23,-641.67"/>
-<polygon fill="#4a5a5e" stroke="#4a5a5e" points="302.03,-641.78 299.23,-633.78 296.43,-641.78 302.03,-641.78"/>
-<text xml:space="preserve" text-anchor="start" x="226.48" y="-682.28" font-family="Roboto" font-size="10.00" fill="#1d2a2e"> Začít vyšetřovat </text>
+<path fill="none" stroke="#4a5a5e" d="M299.23,-725.64C299.23,-703.48 299.23,-671.25 299.23,-646.66"/>
+<polygon fill="#4a5a5e" stroke="#4a5a5e" points="302.03,-646.82 299.23,-638.82 296.43,-646.82 302.03,-646.82"/>
+<text xml:space="preserve" text-anchor="start" x="226.48" y="-684.19" font-family="Roboto" font-size="10.00" fill="#1d2a2e"> Začít vyšetřovat </text>
 </g>
 <!-- Kamerové záznamy -->
 <g id="node3" class="node">
@@ -44,10 +45,10 @@
 <!-- Vyšetřování&#45;&gt;Kamerové záznamy -->
 <g id="edge2" class="edge">
 <title>Vyšetřování&#45;&gt;Kamerové záznamy</title>
-<path fill="none" stroke="#4a5a5e" d="M231.21,-631.58C201.54,-640.42 166.72,-650.79 136.57,-659.77"/>
-<polygon fill="#4a5a5e" stroke="#4a5a5e" points="231.91,-634.29 238.78,-629.33 230.32,-628.93 231.91,-634.29"/>
-<polygon fill="#4a5a5e" stroke="#4a5a5e" points="136.11,-656.99 129.24,-661.96 137.71,-662.36 136.11,-656.99"/>
-<text xml:space="preserve" text-anchor="start" x="110.2" y="-635.76" font-family="Roboto" font-size="10.00" fill="#1d2a2e"> počítač: kamery </text>
+<path fill="none" stroke="#4a5a5e" d="M230.61,-631.76C200.95,-640.59 166.24,-650.93 136.22,-659.88"/>
+<polygon fill="#4a5a5e" stroke="#4a5a5e" points="231.31,-634.47 238.18,-629.51 229.71,-629.11 231.31,-634.47"/>
+<polygon fill="#4a5a5e" stroke="#4a5a5e" points="135.79,-657.08 128.92,-662.05 137.39,-662.45 135.79,-657.08"/>
+<text xml:space="preserve" text-anchor="start" x="109.68" y="-635.92" font-family="Roboto" font-size="10.00" fill="#1d2a2e"> počítač: kamery </text>
 </g>
 <!-- Dobíjecí okruh -->
 <g id="node4" class="node">
@@ -61,11 +62,11 @@
 <!-- Vyšetřování&#45;&gt;Dobíjecí okruh -->
 <g id="edge3" class="edge">
 <title>Vyšetřování&#45;&gt;Dobíjecí okruh</title>
-<path fill="none" stroke="#4a5a5e" d="M231.19,-591.05C198.03,-581.17 158.44,-569.38 126.14,-559.76"/>
-<polygon fill="#4a5a5e" stroke="#4a5a5e" points="230.32,-593.71 238.78,-593.31 231.91,-588.35 230.32,-593.71"/>
-<polygon fill="#4a5a5e" stroke="#4a5a5e" points="127.15,-557.14 118.68,-557.54 125.55,-562.51 127.15,-557.14"/>
-<text xml:space="preserve" text-anchor="start" x="122.51" y="-591.19" font-family="Roboto" font-size="10.00" fill="#1d2a2e"> počítač: jiné </text>
-<text xml:space="preserve" text-anchor="start" x="128.51" y="-578.44" font-family="Roboto" font-size="10.00" fill="#1d2a2e"> záznamy </text>
+<path fill="none" stroke="#4a5a5e" d="M230.58,-590.87C197.44,-581 157.99,-569.25 125.83,-559.67"/>
+<polygon fill="#4a5a5e" stroke="#4a5a5e" points="229.71,-593.53 238.18,-593.13 231.31,-588.17 229.71,-593.53"/>
+<polygon fill="#4a5a5e" stroke="#4a5a5e" points="126.88,-557.06 118.41,-557.46 125.28,-562.43 126.88,-557.06"/>
+<text xml:space="preserve" text-anchor="start" x="122.01" y="-591.04" font-family="Roboto" font-size="10.00" fill="#1d2a2e"> počítač: jiné </text>
+<text xml:space="preserve" text-anchor="start" x="128.01" y="-578.29" font-family="Roboto" font-size="10.00" fill="#1d2a2e"> záznamy </text>
 </g>
 <!-- Tři podezřelí -->
 <g id="node5" class="node">
@@ -79,13 +80,13 @@
 <!-- Vyšetřování&#45;&gt;Tři podezřelí -->
 <g id="edge4" class="edge">
 <title>Vyšetřování&#45;&gt;Tři podezřelí</title>
-<path fill="none" stroke="#b3261e" stroke-width="1.8" d="M299.23,-579.65C299.23,-558.34 299.23,-530.18 299.23,-507.91"/>
-<polygon fill="#b3261e" stroke="#b3261e" stroke-width="1.8" points="296.43,-579.64 299.23,-587.64 302.03,-579.64 296.43,-579.64"/>
-<polygon fill="#b3261e" stroke="#b3261e" stroke-width="1.8" points="302.03,-507.92 299.23,-499.92 296.43,-507.92 302.03,-507.92"/>
-<text xml:space="preserve" text-anchor="start" x="224.98" y="-575.64" font-family="Roboto" font-size="10.00" fill="#1d2a2e"> obejít podezřelé </text>
-<text xml:space="preserve" text-anchor="start" x="227.98" y="-565.64" font-family="Roboto" font-weight="bold" font-size="10.00" fill="#b3261e"> jen když znám </text>
-<text xml:space="preserve" text-anchor="start" x="230.61" y="-555.64" font-family="Roboto" font-weight="bold" font-size="10.00" fill="#b3261e"> nesrovnalost </text>
-<text xml:space="preserve" text-anchor="start" x="239.98" y="-545.64" font-family="Roboto" font-weight="bold" font-size="10.00" fill="#b3261e"> v odběru </text>
+<path fill="none" stroke="#b3261e" stroke-width="1.8" d="M299.23,-574.68C299.23,-554.04 299.23,-528.35 299.23,-507.74"/>
+<polygon fill="#b3261e" stroke="#b3261e" stroke-width="1.8" points="296.43,-574.59 299.23,-582.59 302.03,-574.59 296.43,-574.59"/>
+<polygon fill="#b3261e" stroke="#b3261e" stroke-width="1.8" points="302.03,-507.91 299.23,-499.91 296.43,-507.91 302.03,-507.91"/>
+<text xml:space="preserve" text-anchor="start" x="224.98" y="-572.97" font-family="Roboto" font-size="10.00" fill="#1d2a2e"> obejít podezřelé </text>
+<text xml:space="preserve" text-anchor="start" x="227.98" y="-562.97" font-family="Roboto" font-weight="bold" font-size="10.00" fill="#b3261e"> jen když znám </text>
+<text xml:space="preserve" text-anchor="start" x="230.61" y="-552.97" font-family="Roboto" font-weight="bold" font-size="10.00" fill="#b3261e"> nesrovnalost </text>
+<text xml:space="preserve" text-anchor="start" x="239.98" y="-542.97" font-family="Roboto" font-weight="bold" font-size="10.00" fill="#b3261e"> v odběru </text>
 </g>
 <!-- Kapitán odmítá obvinění -->
 <g id="node12" class="node">
@@ -100,10 +101,10 @@
 <!-- Vyšetřování&#45;&gt;Kapitán odmítá obvinění -->
 <g id="edge5" class="edge">
 <title>Vyšetřování&#45;&gt;Kapitán odmítá obvinění</title>
-<path fill="none" stroke="#4a5a5e" d="M367.25,-631.58C402.23,-642 444.36,-654.55 477.55,-664.44"/>
-<polygon fill="#4a5a5e" stroke="#4a5a5e" points="368.14,-628.93 359.68,-629.33 366.55,-634.29 368.14,-628.93"/>
-<polygon fill="#4a5a5e" stroke="#4a5a5e" points="476.74,-667.12 485.21,-666.72 478.34,-661.75 476.74,-667.12"/>
-<text xml:space="preserve" text-anchor="start" x="337.04" y="-651.27" font-family="Roboto" font-size="10.00" fill="#1d2a2e"> navrhnout obvinění </text>
+<path fill="none" stroke="#4a5a5e" d="M367.83,-631.75C402.66,-642.13 444.47,-654.58 477.46,-664.41"/>
+<polygon fill="#4a5a5e" stroke="#4a5a5e" points="368.75,-629.11 360.28,-629.51 367.15,-634.47 368.75,-629.11"/>
+<polygon fill="#4a5a5e" stroke="#4a5a5e" points="476.61,-667.08 485.07,-666.68 478.2,-661.71 476.61,-667.08"/>
+<text xml:space="preserve" text-anchor="start" x="337.3" y="-651.35" font-family="Roboto" font-size="10.00" fill="#1d2a2e"> navrhnout obvinění </text>
 </g>
 <!-- Arlo: diagnostika napájení -->
 <g id="node6" class="node">
