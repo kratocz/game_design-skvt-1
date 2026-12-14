@@ -336,7 +336,7 @@ V přepisu Plaud Cloud z přednášky o worldbuildingu (24. 11. 2026, záznam `f
 - 00:54:29–00:54:35: „A co kdyby, když bych vám řekla, že to je vlastně vesmírnej western, tak vzali byste to“ (automatický přepis).
 - 00:54:37–00:55:41: vysvětluje paralelu Final Frontier s hranicí Divokého západu, zmiňuje Picarda, filozofické závěry a westernové motivy.
 - 00:56:11–00:56:15: shrnuje Star Trek jako kolonizátorskou westernovku.
-- 01:32:00–01:34:30: zadání krátkého papírového questu, větvení, dialogu a výběru prostředí; zmiňuje i vesmírnou loď v daném sci-fi prostředí. Hodnotit má druhá lektorka (v přepisu označená Kat).
+- 01:32:00–01:34:30: zadání krátkého papírového questu, větvení, dialogu a výběru prostředí; zmiňuje i vesmírnou loď v daném sci-fi prostředí. Hodnotit má druhá lektorka.
 
 To je argument pro zachování průzkumné lodi, kapitána a prvního důstojníka i inspirace Star Trekem. Doporučení ChatGPT: v anotaci výslovně zdůraznit odlehlou hranici prozkoumaného/kolonizovaného vesmíru a lokální odpovědnost za spravedlnost, bez přidávání dalších postav. Nejde o schválení konkrétního questu hodnotící lektorkou. Časy jsou relativní k nahrávce, citace vycházejí z automatického přepisu.
 
