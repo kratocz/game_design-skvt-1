@@ -67,18 +67,18 @@ Divná shoda místa a času. Důkaz to ale není: nevíš ani, jestli se tu vůb
 
 „U jednoho okruhu ne. Tři dobíjecí kóje u strojovny jsou na společném měřeném okruhu.“
 
-Dobíjení v těch kójích hlásí na celou hodinu tři androidi: Arlo, Bren a Corin. Okruh ale mezi druhou a třetí odebral energii zhruba za dva. Rozdíl je větší než běžné kolísání. Nejméně jedno hlášení nesedí. Které, to z hodinového součtu vyčíst nejde.
+Dobíjení v těch kójích hlásí na celou hodinu tři androidi: Arlo, Beryl a Corin. Okruh ale mezi druhou a třetí odebral energii zhruba za dva. Rozdíl je větší než běžné kolísání. Nejméně jedno hlášení nesedí. Které, to z hodinového součtu vyčíst nejde.
 
 [[Zpět k vyšetřování->Vyšetřování]] /* zpet */
 
 :: Tři podezřelí [rozcestnik] {"position":"420,380"}
-/* graf: Arlo, Bren a Corin u své práce, v libovolném pořadí. */\
+/* graf: Arlo, Beryl a Corin u své práce, v libovolném pořadí. */\
 Tyhle tři nevybraly jejich názory, ale společný okruh. Každého najdeš u jeho práce.
 
 * [[Arlo, strojovna->Arlo: diagnostika napájení]] /* hrana: Arlo */
-* [[Bren, nákladový prostor->Bren: svědectví]] /* hrana: Bren */
+* [[Beryl, nákladový prostor->Beryl: svědectví]] /* hrana: Beryl */
 <<if $telemetrie and $diagA and $svedB>>\
-* [[Corin, servisní šachta->Konfrontace]] /* hrana: Corin */ /* podminka: mám tři zdroje (okruh, Arlo, Bren) */
+* [[Corin, servisní šachta->Konfrontace]] /* hrana: Corin */ /* podminka: mám tři zdroje (okruh, Arlo, Beryl) */
 <<else>>\
 * [[Corin, servisní šachta->Corin trvá na hlášení]] /* hrana: Corin (bez tří zdrojů) */
 <</if>>\
@@ -101,12 +101,12 @@ Arlo je novější model a nic neskrývá. „Dova nikdo nevyšetřuje, pane. By
 
 [[Zpět ke třem podezřelým->Tři podezřelí]] /* zpet */
 
-:: Bren: svědectví [stopa] {"position":"185,575"}
+:: Beryl: svědectví [stopa] {"position":"185,575"}
 /* graf: Připojil se v 01:54. V 03:05 viděl přijít Corina a slyšel ho zapojit se. */\
 <<set $svedB to true>>\
-//Nákladový prostor. Bren rovná kontejnery do řad, jeden jako druhý.//
+//Nákladový prostor. Beryl rovná kontejnery do řad, jeden jako druhý.//
 
-Bren je starší model. „Jsem nástroj, pane. Dobrý nástroj. O nic jiného nestojím.“
+Beryl je starší model. „Jsem nástroj, pane. Dobrý nástroj. O nic jiného nestojím.“
 
 „Kde jsi byl mezi druhou a třetí?“
 
@@ -116,7 +116,7 @@ Bren je starší model. „Jsem nástroj, pane. Dobrý nástroj. O nic jiného n
 
 „V 03:05 mě z klidového režimu vyrušily kroky. Kolem mé kóje prošel Corin a ve třetí cvakla spojka. Jestli přišel poprvé, nebo se jen vracel od práce, nevím. Z jedné kóje do druhé není vidět. Nepřišlo mi to divné.“
 
-Podrobnou diagnostiku napájení jako Arlo Bren nemá. Čas ale zná na minutu.
+Podrobnou diagnostiku napájení jako Arlo Beryl nemá. Čas ale zná na minutu.
 
 [[Zpět ke třem podezřelým->Tři podezřelí]] /* zpet */
 
@@ -127,9 +127,9 @@ Podrobnou diagnostiku napájení jako Arlo Bren nemá. Čas ale zná na minutu.
 „Moje hlášení máte, pane. Dobíjel jsem se ve třetí kóji od 01:45 do páté hodiny, bez přerušení.“
 
 <<if $svedB>>\
-„Bren tě viděl přijít až v 03:05.“
+„Beryl tě viděl přijít až v 03:05.“
 
-„Bren patří mezi nás tři, pane. Je to jeho slovo proti mému záznamu.“
+„Beryl patří mezi nás tři, pane. Je to jeho slovo proti mému záznamu.“
 
 <</if>>\
 „Okruh odebíral jen za dva.“
@@ -146,11 +146,11 @@ Má pravdu. Dokud ty podklady nespojíš tak, aby mu z nich nezbyla žádná ces
 
 „Moje hlášení máte, pane. Dobíjel jsem se ve třetí kóji od 01:45 do páté hodiny, bez přerušení.“
 
-Máš součet okruhu, Arlův záznam i Brenovo svědectví. Čím začneš?
+Máš součet okruhu, Arlův záznam i Berylovo svědectví. Čím začneš?
 
-* [[„Bren tě viděl přijít až v 03:05.“->Corin trvá na hlášení]] /* navrat: jen svědek nebo jen součet */
+* [[„Beryl tě viděl přijít až v 03:05.“->Corin trvá na hlášení]] /* navrat: jen svědek nebo jen součet */
 * [[„Okruh odebíral mezi druhou a třetí jen za dva.“->Corin trvá na hlášení]] /* nograf */
-* [[„Arlův záznam zná od 01:50 dvě připojení a žádné odpojení. Kdybys v kóji stál od 01:45, odebírali byste v tu hodinu tři, ne dva. V 01:54 se připojil Bren. V 03:05 ty.“->Corin uzná lež]] /* hrana: všechny tři zdroje dohromady */
+* [[„Arlův záznam zná od 01:50 dvě připojení a žádné odpojení. Kdybys v kóji stál od 01:45, odebírali byste v tu hodinu tři, ne dva. V 01:54 se připojil Beryl. V 03:05 ty.“->Corin uzná lež]] /* hrana: všechny tři zdroje dohromady */
 
 :: Corin uzná lež [rozhodnuti] {"position":"420,570"}
 /* graf: Hlášení nesedí, důvod Corin neřekne. Lež ještě není vražda. */\
@@ -189,7 +189,7 @@ Navrhneš Arla: o právech androidů mluví ze všech nejhlasitěji.
 
 „Názor není důkaz,“ řekne kapitán. „Máš tři jména a jeden součet. Hádat nebudeme. Zjisti, čí hlášení nesedí, a přines mi k tomu víc než dojem.“
 <<else>>\
-Navrhneš Corina: jeho hlášení nesedí se součtem okruhu, s Arlovým záznamem ani s Brenovým svědectvím.
+Navrhneš Corina: jeho hlášení nesedí se součtem okruhu, s Arlovým záznamem ani s Berylovým svědectvím.
 
 „Lhal o dobíjení. To z něj ještě nedělá vraha a z Brázdy oběť,“ řekne kapitán. „Promluv si s ním.“
 <</if>>

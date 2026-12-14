@@ -70,9 +70,9 @@
 <!-- Tři podezřelí -->
 <g id="node5" class="node">
 <title>Tři podezřelí</title>
-<path fill="#e3eef0" stroke="#0f5c63" stroke-width="1.6" d="M344.34,-496.64C344.34,-496.64 254.13,-496.64 254.13,-496.64 248.13,-496.64 242.13,-490.64 242.13,-484.64 242.13,-484.64 242.13,-458 242.13,-458 242.13,-452 248.13,-446 254.13,-446 254.13,-446 344.34,-446 344.34,-446 350.34,-446 356.34,-452 356.34,-458 356.34,-458 356.34,-484.64 356.34,-484.64 356.34,-490.64 350.34,-496.64 344.34,-496.64"/>
+<path fill="#e3eef0" stroke="#0f5c63" stroke-width="1.6" d="M345.46,-496.64C345.46,-496.64 253,-496.64 253,-496.64 247,-496.64 241,-490.64 241,-484.64 241,-484.64 241,-458 241,-458 241,-452 247,-446 253,-446 253,-446 345.46,-446 345.46,-446 351.46,-446 357.46,-452 357.46,-458 357.46,-458 357.46,-484.64 357.46,-484.64 357.46,-490.64 351.46,-496.64 345.46,-496.64"/>
 <text xml:space="preserve" text-anchor="start" x="265.11" y="-481.92" font-family="Roboto" font-weight="bold" font-size="12.00">Tři podezřelí</text>
-<text xml:space="preserve" text-anchor="start" x="248.61" y="-471.82" font-family="Roboto" font-size="10.00">Arlo, Bren a Corin u své</text>
+<text xml:space="preserve" text-anchor="start" x="247.48" y="-471.82" font-family="Roboto" font-size="10.00">Arlo, Beryl a Corin u své</text>
 <text xml:space="preserve" text-anchor="start" x="257.61" y="-461.82" font-family="Roboto" font-size="10.00">práce, v libovolném</text>
 <text xml:space="preserve" text-anchor="start" x="283.86" y="-451.82" font-family="Roboto" font-size="10.00">pořadí.</text>
 </g>
@@ -119,28 +119,28 @@
 <!-- Tři podezřelí&#45;&gt;Arlo: diagnostika napájení -->
 <g id="edge6" class="edge">
 <title>Tři podezřelí&#45;&gt;Arlo: diagnostika napájení</title>
-<path fill="none" stroke="#4a5a5e" d="M232.62,-451.48C200.3,-441.85 161.6,-430.32 129.46,-420.75"/>
-<polygon fill="#4a5a5e" stroke="#4a5a5e" points="231.52,-454.07 239.99,-453.67 233.12,-448.71 231.52,-454.07"/>
-<polygon fill="#4a5a5e" stroke="#4a5a5e" points="130.49,-418.14 122.03,-418.54 128.9,-423.5 130.49,-418.14"/>
-<text xml:space="preserve" text-anchor="start" x="157.31" y="-438.97" font-family="Roboto" font-size="10.00" fill="#1d2a2e"> Arlo </text>
+<path fill="none" stroke="#4a5a5e" d="M231.45,-451.13C199.28,-441.55 161.01,-430.15 129.21,-420.67"/>
+<polygon fill="#4a5a5e" stroke="#4a5a5e" points="230.32,-453.71 238.78,-453.31 231.91,-448.35 230.32,-453.71"/>
+<polygon fill="#4a5a5e" stroke="#4a5a5e" points="130.33,-418.09 121.87,-418.49 128.74,-423.46 130.33,-418.09"/>
+<text xml:space="preserve" text-anchor="start" x="156.94" y="-438.86" font-family="Roboto" font-size="10.00" fill="#1d2a2e"> Arlo </text>
 </g>
-<!-- Bren: svědectví -->
+<!-- Beryl: svědectví -->
 <g id="node7" class="node">
-<title>Bren: svědectví</title>
-<path fill="#fbeecb" stroke="#b87a06" d="M100.34,-306.64C100.34,-306.64 28.13,-306.64 28.13,-306.64 22.13,-306.64 16.13,-300.64 16.13,-294.64 16.13,-294.64 16.13,-258 16.13,-258 16.13,-252 22.13,-246 28.13,-246 28.13,-246 100.34,-246 100.34,-246 106.34,-246 112.34,-252 112.34,-258 112.34,-258 112.34,-294.64 112.34,-294.64 112.34,-300.64 106.34,-306.64 100.34,-306.64"/>
-<text xml:space="preserve" text-anchor="start" x="22.61" y="-291.92" font-family="Roboto" font-weight="bold" font-size="12.00">Bren: svědectví</text>
+<title>Beryl: svědectví</title>
+<path fill="#fbeecb" stroke="#b87a06" d="M101.46,-306.64C101.46,-306.64 27,-306.64 27,-306.64 21,-306.64 15,-300.64 15,-294.64 15,-294.64 15,-258 15,-258 15,-252 21,-246 27,-246 27,-246 101.46,-246 101.46,-246 107.46,-246 113.46,-252 113.46,-258 113.46,-258 113.46,-294.64 113.46,-294.64 113.46,-300.64 107.46,-306.64 101.46,-306.64"/>
+<text xml:space="preserve" text-anchor="start" x="21.48" y="-291.92" font-family="Roboto" font-weight="bold" font-size="12.00">Beryl: svědectví</text>
 <text xml:space="preserve" text-anchor="start" x="25.23" y="-281.82" font-family="Roboto" font-size="10.00">Připojil se v 01:54.</text>
 <text xml:space="preserve" text-anchor="start" x="26.73" y="-271.82" font-family="Roboto" font-size="10.00">V 03:05 viděl přijít</text>
 <text xml:space="preserve" text-anchor="start" x="25.61" y="-261.82" font-family="Roboto" font-size="10.00">Corina a slyšel ho</text>
 <text xml:space="preserve" text-anchor="start" x="41.73" y="-251.82" font-family="Roboto" font-size="10.00">zapojit se.</text>
 </g>
-<!-- Tři podezřelí&#45;&gt;Bren: svědectví -->
+<!-- Tři podezřelí&#45;&gt;Beryl: svědectví -->
 <g id="edge7" class="edge">
-<title>Tři podezřelí&#45;&gt;Bren: svědectví</title>
+<title>Tři podezřelí&#45;&gt;Beryl: svědectví</title>
 <path fill="none" stroke="#4a5a5e" d="M260.91,-439.52C219.03,-404.77 152.05,-349.2 108.1,-312.72"/>
 <polygon fill="#4a5a5e" stroke="#4a5a5e" points="258.91,-441.51 266.86,-444.46 262.49,-437.2 258.91,-441.51"/>
 <polygon fill="#4a5a5e" stroke="#4a5a5e" points="110.09,-310.74 102.15,-307.78 106.52,-315.05 110.09,-310.74"/>
-<text xml:space="preserve" text-anchor="start" x="160.64" y="-379.23" font-family="Roboto" font-size="10.00" fill="#1d2a2e"> Bren </text>
+<text xml:space="preserve" text-anchor="start" x="158.39" y="-379.23" font-family="Roboto" font-size="10.00" fill="#1d2a2e"> Beryl </text>
 </g>
 <!-- Corin trvá na hlášení -->
 <g id="node8" class="node">
@@ -155,11 +155,11 @@
 <!-- Tři podezřelí&#45;&gt;Corin trvá na hlášení -->
 <g id="edge9" class="edge">
 <title>Tři podezřelí&#45;&gt;Corin trvá na hlášení</title>
-<path fill="none" stroke="#4a5a5e" d="M366.26,-485.58C396.7,-492.06 432.71,-499.72 463.57,-506.29"/>
-<polygon fill="#4a5a5e" stroke="#4a5a5e" points="366.91,-482.86 358.5,-483.93 365.74,-488.33 366.91,-482.86"/>
-<polygon fill="#4a5a5e" stroke="#4a5a5e" points="462.66,-508.96 471.07,-507.88 463.83,-503.48 462.66,-508.96"/>
-<text xml:space="preserve" text-anchor="start" x="398.99" y="-486.07" font-family="Roboto" font-size="10.00" fill="#1d2a2e"> Corin (bez tří </text>
-<text xml:space="preserve" text-anchor="start" x="411.74" y="-473.32" font-family="Roboto" font-size="10.00" fill="#1d2a2e"> zdrojů) </text>
+<path fill="none" stroke="#4a5a5e" d="M367.43,-485.83C397.58,-492.25 433.03,-499.79 463.47,-506.26"/>
+<polygon fill="#4a5a5e" stroke="#4a5a5e" points="368.12,-483.11 359.71,-484.19 366.95,-488.59 368.12,-483.11"/>
+<polygon fill="#4a5a5e" stroke="#4a5a5e" points="462.86,-509 471.27,-507.92 464.02,-503.52 462.86,-509"/>
+<text xml:space="preserve" text-anchor="start" x="400.35" y="-486.36" font-family="Roboto" font-size="10.00" fill="#1d2a2e"> Corin (bez tří </text>
+<text xml:space="preserve" text-anchor="start" x="413.1" y="-473.61" font-family="Roboto" font-size="10.00" fill="#1d2a2e"> zdrojů) </text>
 </g>
 <!-- Konfrontace -->
 <g id="node9" class="node">
@@ -173,12 +173,12 @@
 <!-- Tři podezřelí&#45;&gt;Konfrontace -->
 <g id="edge8" class="edge">
 <title>Tři podezřelí&#45;&gt;Konfrontace</title>
-<path fill="none" stroke="#b3261e" stroke-width="1.8" d="M357.02,-446.73C390.31,-432.56 432.31,-414.69 467.07,-399.9"/>
-<polygon fill="#b3261e" stroke="#b3261e" stroke-width="1.8" points="467.89,-402.59 474.16,-396.88 465.7,-397.44 467.89,-402.59"/>
-<text xml:space="preserve" text-anchor="start" x="357.22" y="-412.77" font-family="Roboto" font-size="10.00" fill="#1d2a2e"> Corin </text>
-<text xml:space="preserve" text-anchor="start" x="331.72" y="-402.77" font-family="Roboto" font-weight="bold" font-size="10.00" fill="#b3261e"> jen když mám tři </text>
-<text xml:space="preserve" text-anchor="start" x="326.09" y="-392.77" font-family="Roboto" font-weight="bold" font-size="10.00" fill="#b3261e"> zdroje (okruh, Arlo, </text>
-<text xml:space="preserve" text-anchor="start" x="356.84" y="-382.77" font-family="Roboto" font-weight="bold" font-size="10.00" fill="#b3261e"> Bren) </text>
+<path fill="none" stroke="#b3261e" stroke-width="1.8" d="M358.23,-446.21C391.28,-432.15 432.64,-414.55 466.95,-399.95"/>
+<polygon fill="#b3261e" stroke="#b3261e" stroke-width="1.8" points="467.66,-402.69 473.92,-396.98 465.46,-397.54 467.66,-402.69"/>
+<text xml:space="preserve" text-anchor="start" x="357.77" y="-412.54" font-family="Roboto" font-size="10.00" fill="#1d2a2e"> Corin </text>
+<text xml:space="preserve" text-anchor="start" x="332.27" y="-402.54" font-family="Roboto" font-weight="bold" font-size="10.00" fill="#b3261e"> jen když mám tři </text>
+<text xml:space="preserve" text-anchor="start" x="326.65" y="-392.54" font-family="Roboto" font-weight="bold" font-size="10.00" fill="#b3261e"> zdroje (okruh, Arlo, </text>
+<text xml:space="preserve" text-anchor="start" x="355.9" y="-382.54" font-family="Roboto" font-weight="bold" font-size="10.00" fill="#b3261e"> Beryl) </text>
 </g>
 <!-- Konfrontace&#45;&gt;Corin trvá na hlášení -->
 <g id="edge10" class="edge">

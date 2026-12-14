@@ -102,7 +102,7 @@ Pracovní formulace k pozdějšímu schválení autorem: „Námět, hlavní př
 
 ### Zpracování (2026-12-14, Claude Code)
 
-Podle předání výše a `navrh.md` 13.6. Autor text zatím neschválil a nic není odevzdáno.
+Podle předání výše a `navrh.md` 13.6. Autor 2026-12-14 schválil hlavní návrhy zpracovatele (viz níže); závěrečná kontrola PDF a odevzdání zbývají.
 
 **Co vzniklo:**
 
@@ -116,22 +116,24 @@ Podle předání výše a `navrh.md` 13.6. Autor text zatím neschválil a nic n
 - Limity stran na vykresleném PDF: každá ze čtyř částí zabírá právě jednu stranu.
 - `python3 -I tools/twee_dot.py --check quest.twee` prochází quest i se stavem proměnných: konfrontace a přiznání jsou dosažitelné jen se všemi třemi zdroji, rozhodnutí u kapitána jen po přiznání a z každého stavu vede cesta k některému konci. Náprava má jediný vstup, z konce „nástroj“.
 - Hratelná verze v prohlížeči: první verze prošla 2026-12-14 (předčasná návštěva kapitána i pachatele, odmítavá volba, konec přes nápravu). Verze po oponentuře s volbou argumentu v konfrontaci v prohlížeči proklikaná není, jen zkontrolovaná příkazem výše.
-- Nezávislá oponentura (další instance AI, 2026-12-14) proti zadání a kapitolám 12–13. Zapracováno: tři zdroje dřív neurčovaly pachatele jednoznačně (viz návrh „záznam odpojení“ níže); hráč jen obcházel návštěvy, proto v konfrontaci přibyla volba argumentu; rozpor „z kóje není vidět“ a „Bren viděl Corina“; chybějící motiv odplaty a Corinův postoj v ukázce dialogu; nejasná věta o platnosti směrnic; širší výčet podílu ChatGPT; legenda grafu a větší písmo. Nezapracováno: podezření na lidské členy posádky quest neřeší a mechanismus smrti zůstává podle 13.1 neurčený.
+- Nezávislá oponentura (další instance AI, 2026-12-14) proti zadání a kapitolám 12–13. Zapracováno: tři zdroje dřív neurčovaly pachatele jednoznačně (viz návrh „záznam odpojení“ níže); hráč jen obcházel návštěvy, proto v konfrontaci přibyla volba argumentu; rozpor „z kóje není vidět“ a „svědek viděl pachatele“; chybějící motiv odplaty a Corinův postoj v ukázce dialogu; nejasná věta o platnosti směrnic; širší výčet podílu ChatGPT; legenda grafu a větší písmo. Nezapracováno: podezření na lidské členy posádky quest neřeší a mechanismus smrti zůstává podle 13.1 neurčený.
 
-**Rozhodnuto autorem 2026-12-14:** název questu „Jeden ze sta“ (z variant navržených Claude Code; první návrh „Škoda na majetku“ autor odmítl jako úřední).
+**Rozhodnuto autorem 2026-12-14:**
 
-**Návrhy zpracovatele, které čekají na schválení autorem** (v `navrh.md` nejsou):
-
-- **Jména:** loď Hraničář, kapitán Viktor Halas, technik Ota Brázda, zničený android Dov, podezřelí Arlo, Bren a Corin (pachatel). Oponentura upozornila, že „Bren“ český čtenář zná jako zbraň.
-- **Časy:** smrt mezi 02:00 a 03:00; kamerové záznamy chybí mezi 01:30 a 03:30; připojení k okruhu v 01:50 (Arlo) a 01:54 (Bren), druhý pokles v 03:05; pachatelovo hlášení tvrdí dobíjení od 01:45 do páté hodiny bez přerušení.
-- **Technické detaily stopy:** loď ukládá jen hodinové součty odběru okruhu; kóje stojí v řadě za sebou a z jedné není vidět do druhé; **diagnostika novějšího modelu zaznamená i odpojení** (krátký překmit) a žádné tam není. Poslední bod uzavírá díru z oponentury: bez něj by stejně dobře mohl chybět Bren, který by odešel a vrátil se.
+- Název questu „Jeden ze sta“ (z variant navržených Claude Code; první návrh „Škoda na majetku“ autor odmítl jako úřední).
+- Úvod říká výslovně „průzkumná vesmírná loď“ a „poslední lidská kolonie“ („průzkumná loď“ a „osada“ zněly pozemsky).
+- **Záznam odpojení:** diagnostika novějšího modelu zaznamená i odpojení (krátký překmit) a žádné tam není. Uzavírá díru z oponentury: bez něj by stejně dobře mohl chybět druhý svědek, který by odešel a vrátil se.
 - **Volba argumentu v konfrontaci:** hráč vybírá, čím pachatelův záznam vyvrátí; jen svědek nebo jen součet nestačí a pachatel je odrazí, všechny tři zdroje dohromady ne. Vychází z 12.4 („vhodná kombinace indicií a otázek“) a 13.2 („ne jen mechanické odškrtnutí návštěv“).
-- **Místa a postoje:** Arlo ve strojovně a otevřeně pro práva, Bren v nákladovém prostoru a spokojený s rolí nástroje, Corin v servisní šachtě a mezi těmi, kdo žádají práva.
-- **Hranice:** nejbližší soud a základna jsou dva měsíce letu daleko, náhradní díly nikdo nedoveze; kapitán vydává místní lodní směrnice.
+- **Jméno Beryl** místo původního návrhu „Bren“, který český čtenář zná jako zbraň. Jména kapitána (Viktor Halas), androidů Arlo, Corin a Dov a příjmení technika (Brázda) zůstávají.
+- **Časy a vzdálenost:** smrt mezi 02:00 a 03:00; kamerové záznamy chybí mezi 01:30 a 03:30; připojení k okruhu v 01:50 (Arlo) a 01:54 (Beryl), druhý pokles v 03:05; pachatelovo hlášení tvrdí dobíjení od 01:45 do páté hodiny bez přerušení; nejbližší soud a základna jsou dva měsíce letu daleko; náprava přichází „o několik týdnů později“.
+- **Místa a postoje:** Arlo ve strojovně a otevřeně pro práva, Beryl v nákladovém prostoru a spokojený s rolí nástroje, Corin v servisní šachtě a mezi těmi, kdo žádají práva.
 - **Nápověda a kamery:** kamery hráč zjišťuje u lodního počítače a nápovědu dává kapitán, když hráč přijde s nepodloženým obviněním (v 11.7 obojí dělal živý technik).
-- **Postih technika:** „kázeňský postih a srážky z platu“ (z možností v kapitole 3).
-- **Náprava:** přichází „o několik týdnů později“.
 - **Ukázka dialogu:** konfrontace v servisní šachtě včetně přiznání.
-- **Přiznání použití AI:** znění na poslední straně; věta „Výsledný text jsem prošel a schválil“ platí až po autorově kontrole.
+- **Přiznání použití AI:** znění na poslední straně zůstává; autor PDF prošel a odevzdá ho, až s ním bude spokojený.
 
-**Zbývá:** autorova kontrola PDF a schválení nebo změna návrhů; případná textová oponentura ChatGPT; odevzdat v Labaverse do úterý 2026-12-15 23:59. Kanál úkolu na Discordu přečten 2026-12-14, nic nového od lektorek.
+**Otevřené:**
+
+- **Jméno lodi (Hraničář) a křestní jméno technika (Ota):** autor si 2026-12-14 vyžádal alternativy; do jeho výběru zůstávají v textu původní.
+- Bez výslovné reakce autora zůstávají drobnosti: kóje stojí v řadě za sebou a z jedné není vidět do druhé, loď ukládá jen hodinové součty odběru okruhu, kapitán vydává místní lodní směrnice, postih technika je „kázeňský postih a srážky z platu“ (z možností v kapitole 3).
+
+**Zbývá:** výběr jména lodi a technika; autorova závěrečná kontrola PDF; případná textová oponentura ChatGPT; odevzdat v Labaverse do úterý 2026-12-15 23:59. Kanál úkolu na Discordu přečten 2026-12-14, nic nového od lektorek.
