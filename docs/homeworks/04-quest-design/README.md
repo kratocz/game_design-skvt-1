@@ -115,7 +115,7 @@ Podle předání výše a `navrh.md` 13.6. Autor 2026-12-14 schválil hlavní n�
 
 - Limity stran na vykresleném PDF: každá ze čtyř částí zabírá právě jednu stranu.
 - `python3 -I tools/twee_dot.py --check quest.twee` prochází quest i se stavem proměnných: konfrontace a přiznání jsou dosažitelné jen se všemi třemi zdroji, rozhodnutí u kapitána jen po přiznání a z každého stavu vede cesta k některému konci. Náprava má jediný vstup, z konce „nástroj“.
-- Hratelná verze v prohlížeči: první verze prošla 2026-12-14 (předčasná návštěva kapitána i pachatele, odmítavá volba, konec přes nápravu). Verze po oponentuře s volbou argumentu v konfrontaci v prohlížeči proklikaná není, jen zkontrolovaná příkazem výše.
+- Hratelná verze v prohlížeči: první verze prošla 2026-12-14 (předčasná návštěva kapitána i pachatele, odmítavá volba, konec přes nápravu). Finální verzi (volba argumentu v konfrontaci, Beryl, Igor Brázda) prošel 2026-12-15 skript v prohlížeči: všech 16 pasáží, kapitán ve třech stavech, Corin před třemi zdroji, oba slabé argumenty, odmítavá volba s návratem, přiznání a všechny tři konce; žádná chyba makra ani zbytek značek ve vykresleném textu.
 - Nezávislá oponentura (další instance AI, 2026-12-14) proti zadání a kapitolám 12–13. Zapracováno: tři zdroje dřív neurčovaly pachatele jednoznačně (viz návrh „záznam odpojení“ níže); hráč jen obcházel návštěvy, proto v konfrontaci přibyla volba argumentu; rozpor „z kóje není vidět“ a „svědek viděl pachatele“; chybějící motiv odplaty a Corinův postoj v ukázce dialogu; nejasná věta o platnosti směrnic; širší výčet podílu ChatGPT; legenda grafu a větší písmo. Nezapracováno: podezření na lidské členy posádky quest neřeší a mechanismus smrti zůstává podle 13.1 neurčený.
 
 **Rozhodnuto autorem 2026-12-14:**
