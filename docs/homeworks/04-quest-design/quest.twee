@@ -19,6 +19,8 @@ Jeden ze sta
 /* graf: Technik Brázda mrtvý v kajutě: zástava srdce. Kapitán svěřuje případ. */\
 //Průzkumná vesmírná loď Hraničář, dva měsíce letu za poslední lidskou kolonií. Kapitánova pracovna.//
 
+Jsi první důstojník. Kapitán Halas si tě zavolal k sobě a zavřel dveře.
+
 Technik Igor Brázda ráno nepřišel k nástupu. Našli ho v kajutě mrtvého. Lodní lékařka zapsala zástavu srdce a čas smrti mezi druhou a třetí hodinou ráno. Jestli srdce selhalo samo, z nálezu nepozná.
 
 Den předtím Brázda ve strojovně v hádce srazil přes zábradlí ochozu androida Dova. Dov se už neprobral. V lodních záznamech je to vedené jako škoda na majetku: kázeňský postih a srážky z platu.
@@ -185,7 +187,7 @@ Teprve teď víš jistě, že to byla vražda.
 <<if not $telemetrie>>\
 „Zástava srdce den po té hádce. To je shoda okolností, ne případ,“ řekne kapitán. „Tahle loď si zapisuje víc věcí než obraz z kamer. Ptej se jí.“
 <<elseif not ($diagA and $svedB)>>\
-Navrhneš Arla: o právech androidů mluví ze všech nejhlasitěji.
+Navrhneš Arla. Na celé lodi se ví, že o právech androidů mluví ze všech nejhlasitěji.
 
 „Názor není důkaz,“ řekne kapitán. „Máš tři jména a jeden součet. Hádat nebudeme. Zjisti, čí hlášení nesedí, a přines mi k tomu víc než dojem.“
 <<else>>\
@@ -233,7 +235,7 @@ Kapitán se nebrání. „Třeba jim jednou budeme moct věřit,“ řekne u dve
 
 :: Náprava [konec] {"position":"655,820"}
 /* graf: Práva dodatečně. Záloha do nového těla, soud. Je to tentýž android? */\
-Směrnice o základních právech začne platit i teď. Chrání ovšem také androida, který mezitím vyrostl v Corinově těle. Přehrát přes něj starou zálohu by znamenalo napravovat jednu křivdu druhou.
+Kapitán nový návrh podepíše a směrnice o základních právech začne platit. Chrání ovšem také androida, který mezitím vyrostl v Corinově těle. Přehrát přes něj starou zálohu by znamenalo napravovat jednu křivdu druhou.
 
 Necháš proto vyrobit nové tělo a zálohu obnovíš do něj. Obnovený android si vyslechne, co se stalo. Chce žít. Sám souhlasí, že předstoupí před soud a přijme, co soud rozhodne.
 
