@@ -136,7 +136,7 @@ Podle předání výše a `navrh.md` 13.6. Autor 2026-12-14 schválil hlavní n�
 
 **Otevřené:**
 
-- **Návrhy z druhé oponentury, které nechávám na autorovi:** sladit „Svého činu lituje“ na Corinově kartě s replikou „Nelituji toho, že jsem se rozhodl chránit své druhy“; věta „Chtěl jsi ho chránit“ v konci A předpokládá postoj, který hráč nevyslovil (nese ale napětí z 13.4); tón „space cowboy“ je v dialogu znát jen z motivu hranice; způsob smrti postrádali oba oponenti.
+- **Návrhy z druhé oponentury, které nechávám na autorovi:** věta „Chtěl jsi ho chránit“ v konci A předpokládá postoj, který hráč nevyslovil (nese ale napětí z 13.4); tón „space cowboy“ je v dialogu znát jen z motivu hranice; způsob smrti postrádali oba oponenti. Rozhodnuto 2026-12-15: Corinova karta říká „Lituje způsobu, ne pohnutky“ místo „Svého činu lituje“, aby seděla s replikou „Nelituji toho, že jsem se rozhodl chránit své druhy“.
 - **Vysvětlení názvu (náhoda v rozhodování, 11.5):** autor si 2026-12-15 vyžádal, aby „hody kostkou“ byly srozumitelné ve všech výskytech. Zpracovatel doplnil pravidlo do reálií (tentýž android se ve stejné situaci nemusí rozhodnout stejně; odpovědnosti ho to nezbavuje), přepsal Corinovu kartu, repliky v ukázce dialogu, pasáž Přiznání a poznámku v grafu; slova „jeden ze sta“ teď v dialogu zazní doslova. Věta „Ten hod byl můj“ je návrh zpracovatele podle připomínky v 11.5, že náhoda pachatele neomlouvá. Znění čeká na autorovo přečtení.
 - Bez výslovné reakce autora zůstávají drobnosti: kóje stojí v řadě za sebou a z jedné není vidět do druhé, loď ukládá jen hodinové součty odběru okruhu, kapitán vydává místní lodní směrnice, postih technika je „kázeňský postih a srážky z platu“ (z možností v kapitole 3).
 
