@@ -23,10 +23,10 @@ Komentáře v těle pasáže (SugarCube je při hraní nezobrazí):
                            stejný řádek hned za odkaz
     /* podminka: text */   odkaz je dostupný jen po splnění podmínky; hrana se
                            kreslí zvýrazněně a text se přidá do popisku
-    /* zpet */             odkaz je návrat; má-li protisměrnou hranu, sloučí se
-                           s ní do jedné obousměrné šipky
-    /* navrat: text */     volba, která hráče vrací zpět; kreslí se jako
-                           samostatná čárkovaná hrana s popiskem
+    /* zpet */             odkaz je návrat; má-li protisměrnou hranu (i čárkovanou
+                           z navrat), sloučí se s ní do jedné obousměrné šipky
+    /* navrat: text */     volba, po které se hráč vrací; kreslí se jako
+                           čárkovaná hrana s popiskem
     /* nograf */           odkaz se do grafu nekreslí (druhá volba se stejným
                            cílem, kterou už zastupuje jiná hrana)
 
@@ -166,7 +166,8 @@ def to_dot(passages, edges):
             style += f', pos="{x * POS_SCALE:.0f},{-y * POS_SCALE:.0f}!"'
         out.append(f"  {q(name)} [label=<{label}>, {style}];")
 
-    forward = {(e["src"], e["dst"]) for e in edges if not e["back"] and not e["ret"] and not e["skip"]}
+    # návrat (zpet) se sloučí s protisměrnou hranou: s dopřednou i s čárkovanou volbou (navrat)
+    forward = {(e["src"], e["dst"]) for e in edges if not e["back"] and not e["skip"]}
     merged = set()
     for e in edges:
         if e["src"] not in nodes or e["dst"] not in nodes:
@@ -177,18 +178,22 @@ def to_dot(passages, edges):
         if e["src"] not in nodes or e["dst"] not in nodes or e["skip"]:
             continue
         if e["back"] and (e["dst"], e["src"]) in forward:
-            continue  # nakreslí se jako obousměrná hrana u dopředného odkazu
+            continue  # nakreslí se jako obousměrná hrana u protisměrného odkazu
         attrs = []
-        label = wrap(e["label"], 18, "&#160;") if e["label"] else ""
+        label = wrap(e["label"], 18) if e["label"] else ""
         if e["cond"]:
-            cond = f'<font color="#b3261e"><b>{wrap("jen když " + e["cond"], 20, "&#160;")}</b></font>'
+            cond = f'<font color="#b3261e"><b>{wrap("jen když " + e["cond"], 20)}</b></font>'
             label = f"{label}<br/>{cond}" if label else cond
             attrs.append('color="#b3261e", penwidth=1.8')
         if label:
-            attrs.append(f"label=<{label}>")
+            # bílý podklad, aby čára pod popiskem nerušila čtení
+            attrs.append(
+                'label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="1" bgcolor="white">'
+                f"<tr><td>{label}</td></tr></table>>"
+            )
         if (e["src"], e["dst"]) in merged:
             attrs.append("dir=both, arrowtail=normal")
-        elif e["back"] or e["ret"]:
+        if e["back"] or e["ret"]:
             attrs.append('style=dashed, constraint=false')
         out.append(f"  {q(e['src'])} -> {q(e['dst'])} [{', '.join(attrs)}];")
     out.append("}")
