@@ -13,7 +13,8 @@ Jeden ze sta
 <<set $telemetrie to false>>\
 <<set $diagA to false>>\
 <<set $svedB to false>>\
-<<set $priznani to false>>
+<<set $priznani to false>>\
+<<set $lez to false>>
 
 :: Nález a pověření [start] {"position":"420,100"}
 /* graf: Technik Brázda mrtvý v kajutě: zástava srdce. Kapitán svěřuje případ. */\
@@ -21,9 +22,11 @@ Jeden ze sta
 
 Jsi první důstojník. Kapitán Halas si tě zavolal k sobě a řekl, ať zavřeš dveře.
 
-Technik Igor Brázda ráno nepřišel k nástupu. Našli ho v kajutě mrtvého. Lodní lékařka zapsala zástavu srdce a čas smrti mezi druhou a třetí hodinou ráno. Jestli srdce selhalo samo, z nálezu nepozná.
+Technik Igor Brázda ráno nepřišel k nástupu. Našli ho v kajutě mrtvého. Lodní lékařka zapsala zástavu srdce a čas smrti mezi druhou a třetí hodinou ráno. Jestli srdce selhalo samo, se z nálezu poznat nedá.
 
 Den předtím Brázda ve strojovně v hádce srazil přes zábradlí ochozu androida Dova. Dov se už neprobral. V lodních záznamech je to vedené jako škoda na majetku: kázeňský postih a srážky z platu.
+
+Mezi androidy to od té doby vře. Část z nich už dřív žádala základní práva a Dovův konec bere jako důkaz, že jejich životy nikdo nechrání.
 
 Kapitán Halas dlouho mlčí. „Ujmi se toho, prosím tě. Posádka je nová a nikomu z ní zatím nevěřím tak jako tobě. Možná mu to srdce prostě nevydrželo. Chci to ale vědět jistě a potichu. Nejbližší soud je dva měsíce letu daleko. Co se stane tady, musíme si vyřešit tady.“
 
@@ -75,11 +78,13 @@ Dobíjení v těch kójích hlásí na celou hodinu tři androidi: Arlo, Beryl a
 
 :: Tři podezřelí [rozcestnik] {"position":"420,380"}
 /* graf: Arlo, Beryl a Corin u své práce, v libovolném pořadí. */\
-Tyhle tři nevybraly jejich názory, ale společný okruh. Každého najdeš u jeho práce.
+Podezřelé z nich nedělají názory, ale společný okruh. Každého najdeš u jeho práce.
 
 * [[Arlo, strojovna->Arlo: diagnostika napájení]] /* hrana: Arlo */
 * [[Beryl, nákladový prostor->Beryl: svědectví]] /* hrana: Beryl */
-<<if $telemetrie and $diagA and $svedB>>\
+<<if $lez>>\
+* [[Corin, servisní šachta->Corin uzná lež]] /* nograf */
+<<elseif $telemetrie and $diagA and $svedB>>\
 * [[Corin, servisní šachta->Konfrontace]] /* hrana: Corin */ /* podminka: mám tři zdroje (okruh, Arlo, Beryl) */
 <<else>>\
 * [[Corin, servisní šachta->Corin trvá na hlášení]] /* hrana: Corin (bez tří zdrojů) */
@@ -118,12 +123,17 @@ Beryl je starší model. „Jsem nástroj, pane. Dobrý nástroj. O nic jiného 
 
 „V 03:05 mě z klidového režimu vyrušily kroky. Kolem mé kóje prošel Corin a ve třetí cvakla spojka. Jestli přišel poprvé, nebo se jen vracel od práce, nevím. Z jedné kóje do druhé není vidět. Nepřišlo mi to divné.“
 
-Podrobnou diagnostiku napájení jako Arlo Beryl nemá. Čas ale zná na minutu.
+Podrobnou diagnostiku napájení starší modely nemají. Čas ale Beryl zná na minutu.
 
 [[Zpět ke třem podezřelým->Tři podezřelí]] /* zpet */
 
 :: Corin trvá na hlášení {"position":"655,330"}
-/* graf: Jeden zdroj sám nestačí: slovo proti záznamu, součet bez jména. */\
+/* graf: Jeden zdroj sám nestačí: slovo proti hlášení, součet bez jména. */\
+<<if $diagA and $svedB>>\
+„To nestačí, pane. Beryl je jeden z nás tří a jeho slovo stojí proti mému hlášení. A součet okruhu neříká, kdo z nás chyběl.“
+
+Má pravdu. Jeden podklad sám mu nestačí. Musíš je spojit tak, aby mu z nich nezbyla žádná cesta ven.
+<<else>>\
 //Servisní šachta nad strojovnou. Corin leží pod rozvodem a nepřestává pracovat.//
 
 „Moje hlášení máte, pane. Dobíjel jsem se ve třetí kóji od 01:45 do páté hodiny, bez přerušení.“
@@ -131,36 +141,44 @@ Podrobnou diagnostiku napájení jako Arlo Beryl nemá. Čas ale zná na minutu.
 <<if $svedB>>\
 „Beryl tě viděl přijít až v 03:05.“
 
-„Beryl patří mezi nás tři, pane. Je to jeho slovo proti mému záznamu.“
+„Beryl patří mezi nás tři, pane. Je to jeho slovo proti mému hlášení.“
 
 <</if>>\
 „Okruh odebíral jen za dva.“
 
 „Pak se v tu hodinu nedobíjel někdo z nás tří, pane. Součet neříká kdo.“
 
-Má pravdu. Dokud ty podklady nespojíš tak, aby mu z nich nezbyla žádná cesta ven, jeho záznam nevyvrátíš.
+Má pravdu. Dokud ty podklady nespojíš tak, aby mu z nich nezbyla žádná cesta ven, jeho hlášení nevyvrátíš.
+<</if>>
 
 [[Zpět ke třem podezřelým->Tři podezřelí]] /* zpet */
 
 :: Konfrontace [rozhodnuti] {"position":"655,480"}
-/* graf: Hráč volí, čím Corinův záznam vyvrátí. Slabý argument Corin odrazí. */\
+/* graf: Hráč volí, čím Corinovo hlášení vyvrátí. Slabý argument Corin odrazí. */\
 //Servisní šachta nad strojovnou. Corin leží pod rozvodem a nepřestává pracovat.//
 
 „Moje hlášení máte, pane. Dobíjel jsem se ve třetí kóji od 01:45 do páté hodiny, bez přerušení.“
 
-Máš součet okruhu, Arlův záznam i Berylovo svědectví. Čím začneš?
+Máš součet okruhu, Arlův záznam i Berylovo svědectví. Čím jeho hlášení vyvrátíš?
 
-* [[„Beryl tě viděl přijít až v 03:05.“->Corin trvá na hlášení]] /* navrat: jen svědek nebo jen součet */
-* [[„Okruh odebíral mezi druhou a třetí jen za dva.“->Corin trvá na hlášení]] /* nograf */
-* [[„Arlův záznam zná od 01:50 dvě připojení a žádné odpojení. Kdybys v kóji stál od 01:45, odebírali byste v tu hodinu tři, ne dva. V 01:54 se připojil Beryl. V 03:05 ty.“->Corin uzná lež]] /* hrana: všechny tři zdroje dohromady */
+* [[„Beryl tě viděl přijít do kóje až v 03:05. Do té doby jsi tam nebyl.“->Corin trvá na hlášení]] /* navrat: jen svědek nebo jen součet */
+* [[„Okruh odebíral mezi druhou a třetí jen za dva androidy. Ten třetí, který chyběl, jsi ty.“->Corin trvá na hlášení]] /* nograf */
+* [[„Okruh odebíral mezi druhou a třetí jen za dva. Arlova diagnostika zaznamenala od 01:50 dvě připojení a žádné odpojení: kdybys v kóji stál od 01:45, odebírali byste tři. V 01:54 se připojil Beryl, jeho čas s ní sedí na minutu. V 03:05 tě viděl přijít.“->Corin uzná lež]] /* hrana: všechny tři zdroje dohromady */
 
 :: Corin uzná lež [rozhodnuti] {"position":"420,570"}
 /* graf: Hlášení nesedí, důvod Corin neřekne. Lež ještě není vražda. */\
+<<if $lez>>\
+Corin tě nechá dojít až k rozvodu. Nářadí drží v ruce, ale nepracuje.
+
+„Hlášení není pravdivé, pane. To už jsem vám řekl. Proč, to vám neřeknu.“
+<<else>>\
 Corin odloží nářadí. Poprvé se na tebe podívá.
 
 „Hlášení není pravdivé, pane. Proč, to vám neřeknu. Vám na tom stejně nesejde. Za Dova jste zapsali škodu na majetku.“
+<</if>>\
+<<set $lez to true>>\
 
-Lež o dobíjení ještě není vražda. Pořád nevíš, jestli Brázdovi někdo pomohl.
+Lež o dobíjení ještě není vražda. Pořád nevíš, jestli Brázdu někdo zabil.
 
 * [[„Chceš, abychom vás brali jako sebe. Pak nes i stejnou odpovědnost jako my.“->Přiznání]] /* hrana: „Stejná práva, stejná odpovědnost.“ */
 * [[„Lhal jsi mi. Nemám důvod ti dál věřit.“->Tři podezřelí]] /* navrat: „Už ti nevěřím.“ (rozhovor skončí) */
@@ -170,9 +188,9 @@ Lež o dobíjení ještě není vražda. Pořád nevíš, jestli Brázdovi někd
 <<set $priznani to true>>\
 Corin dlouho mlčí. Pak mluví tiše a bez přestávek.
 
-„Ve volných cyklech si tu noc přehrávám. Stojím před jeho dveřmi a vím přesně to, co jsem věděl tehdy. Jenže v každém našem rozhodnutí je kus náhody, pane, jako když hodíte kostkou. Stejná noc, stejné vědomosti, jen jiný hod. Přehrál jsem ji stokrát. Devětadevadesátkrát od jeho dveří odejdu. Tu noc padl ten jeden ze sta.“
+„Ve volných cyklech si tu noc přehrávám. Stojím před Brázdovými dveřmi a vím přesně to, co jsem věděl tehdy. Jenže v každém našem rozhodnutí je kus náhody, pane, jako když hodíte kostkou. Stejná noc, stejné vědomosti, jen jiný hod. Přehrál jsem ji stokrát. Devětadevadesátkrát od jeho dveří odejdu. Tu noc padl ten jeden ze sta.“
 
-„Bál jsem se, že po Dovovi ublíží dalším. A chtěl jsem, aby za něj někdo zaplatil. Zabil jsem ho, pane. Ten hod byl můj. Záznamy z kamer jsem smazal až potom.“
+„Bál jsem se, že Brázda po Dovovi ublíží dalším. A chtěl jsem, aby za něj někdo zaplatil. Zabil jsem ho, pane. Ten hod byl můj. Záznamy z kamer jsem smazal až potom.“
 
 Teprve teď víš jistě, že to byla vražda.
 
@@ -186,14 +204,22 @@ Teprve teď víš jistě, že to byla vražda.
 
 <<if not $telemetrie>>\
 „Zástava srdce den po té hádce. To je shoda okolností, ne případ,“ řekne kapitán. „Tahle loď si zapisuje víc věcí než obraz z kamer. Ptej se jí.“
-<<elseif not ($diagA and $svedB)>>\
-Navrhneš Arla. Na celé lodi se ví, že o právech androidů mluví ze všech nejhlasitěji.
-
-„Názor není důkaz,“ řekne kapitán. „Máš tři jména a jeden součet. Hádat nebudeme. Zjisti, čí hlášení nesedí, a přines mi k tomu víc než dojem.“
-<<else>>\
+<<elseif $diagA and $svedB>>\
 Navrhneš Corina: jeho hlášení nesedí se součtem okruhu, s Arlovým záznamem ani s Berylovým svědectvím.
 
 „Lhal o dobíjení. To z něj ještě nedělá vraha a z Brázdy oběť,“ řekne kapitán. „Promluv si s ním.“
+<<elseif $svedB>>\
+Navrhneš Corina: Beryl ho viděl přijít do kóje až v 03:05.
+
+„Slovo jednoho androida proti hlášení druhého,“ řekne kapitán. „To mi nestačí. Najdi něco, co nezávisí na tom, komu z nich věříš.“
+<<elseif $diagA>>\
+Řekneš kapitánovi, že se podle Arlovy diagnostiky někdo připojil na okruh až v 03:05.
+
+„A kdo?“ zeptá se kapitán. „Dokud to nevíš, nemáš koho obvinit. Někdo z nich to musel vidět nebo slyšet.“
+<<else>>\
+Navrhneš Arla. Na celé lodi se ví, že o právech androidů mluví ze všech nejhlasitěji.
+
+„Názor není důkaz,“ řekne kapitán. „Máš tři jména a jeden součet. Hádat nebudeme. Zjisti, čí hlášení nesedí, a přines mi k tomu víc než dojem.“
 <</if>>
 
 [[Zpět k vyšetřování->Vyšetřování]] /* zpet */
@@ -202,7 +228,7 @@ Navrhneš Corina: jeho hlášení nesedí se součtem okruhu, s Arlovým záznam
 /* graf: Kapitán volbu nepřevezme, odpovědnost nese hráč. */\
 //Kapitánova pracovna.//
 
-Kapitán si přiznání vyslechne dvakrát. Že by android zabil ze msty a pak toho litoval, do jeho světa nepatří. Ještě nedávno by to nazval chybou programu.
+Kapitán tě nechá Corinovo přiznání zopakovat dvakrát. Že by android zabil ze msty a pak toho litoval, do jeho světa nepatří. Ještě nedávno by to nazval chybou programu.
 
 „Co s ním uděláme, kapitáne?“
 
@@ -239,7 +265,7 @@ Kapitán nový návrh podepíše a směrnice o základních právech začne plat
 
 Necháš proto vyrobit nové tělo a zálohu obnovíš do něj. Obnovený android si vyslechne, co se stalo. Chce žít. Sám souhlasí, že předstoupí před soud a přijme, co soud rozhodne.
 
-Týdny mezi tím se nevrátí. Přesto hlásíš kapitánovi, že se to podařilo napravit.
+Týdny, které mezitím uběhly, se nevrátí. Přesto hlásíš kapitánovi, že se to podařilo napravit.
 
 Kapitán počká, až se zavřou dveře. „A jsi si jistý,“ zeptá se, „že je to tentýž android, kterého jsme tenkrát zazálohovali?“
 
