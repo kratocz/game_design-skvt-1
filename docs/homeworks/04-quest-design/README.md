@@ -5,7 +5,7 @@
 - **Odevzdáno:** v Labaverse v úterý 2026-12-15 ve 23:55 (čas uvedl autor), čeká na hodnocení. Odevzdané PDF je verze s ilustrací na straně 2 z commitu `1a2e5f3`.
 - **Interní cíl (aktualizace 2026-12-13):** finální dokument, graf a dialog pokud možno dokončit v pondělí 2026-12-14 přes den. Autor bude dostupný jen omezeně, nejpozději přibližně do 17:30, s možností dalších časových výpadků; neplánovat jeho večerní účast. Úterý 2026-12-15 je rezerva pro nedokončenou práci, kontrolu a odevzdání před závazným termínem 23:59. Předchozí cíle 2026-12-11 a 2026-12-13 nebyly splněny.
 - **Hodnocení:** maximálně 20 bodů.
-- **Stav (2026-12-13):** hlavní tvůrčí brainstorming dokončen, žánr detektivní vyšetřování a prostředí space cowboy sci-fi – vesmírná loď vybrány. Aktuální rozhodnutí a předání pro Claude Code jsou v [navrh.md, kapitoly 12–13](navrh.md#13-dokončení-brainstormingu--detektivní-mechanika-spravedlnost-a-identita-2026-12-13). **2026-12-14:** první úplná verze dokumentu je v [`odevzdani/`](odevzdani/), viz [Zpracování](#zpracování-2026-12-14-claude-code); čeká na autorovu kontrolu, neodevzdáno.
+- **Stav (2026-12-13):** hlavní tvůrčí brainstorming dokončen, žánr detektivní vyšetřování a prostředí space cowboy sci-fi – vesmírná loď vybrány. Aktuální rozhodnutí a předání pro Claude Code jsou v [navrh.md, kapitoly 12–13](navrh.md#13-dokončení-brainstormingu--detektivní-mechanika-spravedlnost-a-identita-2026-12-13). **2026-12-14:** první úplná verze dokumentu je v [`odevzdani/`](odevzdani/), viz [Zpracování](#zpracování-2026-12-14-claude-code); odevzdáno 2026-12-15 ve 23:55, čeká na hodnocení.
 - **Branch:** `student-krato-homeworks`
 
 ## Co zadání chce
@@ -79,11 +79,13 @@ Nainstalované 2026-11-29 a ověřené na testovacím questu (Twee → hratelné
 
 ## Další kroky
 
+Stav k 2026-12-13, ponecháno jako záznam. Všechny kroky i předání níže jsou splněné: zpracování proběhlo 2026-12-14 až 15 a úkol je odevzdaný (viz [Zpracování](#zpracování-2026-12-14-claude-code)).
+
 - [x] Přečíst kanál úkolu na Discordu kurzu a přepis lekce z út 2026-11-24 (Plaud), jestli lektorka něco upřesnila (2026-11-29).
-- [ ] Projít otázky k rozhodnutí v [`otazky.md`](otazky.md), počínaje žánrem a prostředím.
+- [x] Projít otázky k rozhodnutí v [`otazky.md`](otazky.md), počínaje žánrem a prostředím (rozhodnuto 2026-12-13 až 15).
 - [x] Potvrdit interní cíl a zapsat ho do tabulky Termíny v `AGENTS.md` (2026-11-29).
 - [x] Vybrat nástroj na flow graph: Twee + Graphviz, Twine na prohlížení (2026-11-29).
-- [ ] Projít látku lekce o worldbuildingu z 2026-11-24 (nahrávka v Plaudu), kdyby quest potřeboval samostatnou stránku reálií světa.
+- [x] Projít látku lekce o worldbuildingu z 2026-11-24 (nahrávka v Plaudu), kdyby quest potřeboval samostatnou stránku reálií světa (2026-12-13, `navrh.md` 12.6; PDF má reálie na straně 2).
 
 ### Aktuální předání (2026-12-13)
 
@@ -91,7 +93,7 @@ Novější rozhodnutí v kapitolách 12–13 `navrh.md` mají přednost před st
 
 ### Podíl autora a AI (2026-12-13)
 
-Průběžná evidence spolupráce pro přiznání použití AI v odevzdávaném dokumentu; zatím nejde o závěrečné vyúčtování práce.
+Průběžná evidence spolupráce pro přiznání použití AI v odevzdávaném dokumentu; zatím nejde o závěrečné vyúčtování práce. Je to stav k 2026-12-13: skutečný podíl popisuje zápatí „Použití AI“ na straně 4 PDF a sekce Zpracování níže.
 
 - **Petr Kratochvíl – autor a game designer:** vlastní námět, filozofické téma práv androidů, koncepce světa, hlavní zápletka a motivace pachatele, zásadní rozhodnutí o hratelnosti a rozsahu, kapitánův postoj, nápad s energetickou anomálií a detailní diagnostikou, větve týkající se práv, odpovědnosti a obnovy osobnosti ze zálohy i závěrečná otázka identity. Autor aktivně rozvíjel, opravoval a vybíral návrhy v hlasové diskusi; například odmítl nevěrohodné chybějící časové značky a rozhodl o opravitelných dialogových volbách a nejistotě až do přiznání.
 - **ChatGPT (hlasový brainstorming):** vedení diskuse otázkami a oponenturou, nabídka variant a konkrétních dílčích nápadů (např. vzájemná alibi, kombinace diagnostiky a svědectví, interpretace časově známého příchodu, morální konfrontace a návrhy replik), rozbor logiky, herního větvení a přiměřeného rozsahu, dohledání žánrového argumentu v podkladech a strukturovaný zápis autorských rozhodnutí do repozitáře. Nešlo jen o přepis; některé dílčí návrhy AI autor přijal nebo společně rozpracoval.
@@ -103,13 +105,14 @@ Pracovní formulace k pozdějšímu schválení autorem: „Námět, hlavní př
 
 ### Zpracování (2026-12-14, Claude Code)
 
-Podle předání výše a `navrh.md` 13.6. Autor 2026-12-14 schválil hlavní návrhy zpracovatele (viz níže); závěrečná kontrola PDF a odevzdání zbývají.
+Podle předání výše a `navrh.md` 13.6. Autor 2026-12-14 schválil hlavní návrhy zpracovatele (viz níže); PDF pak průběžně četl a 2026-12-15 ve 23:55 úkol odevzdal.
 
 **Co vzniklo:**
 
 - [`quest.twee`](quest.twee): zdroj questu ve formátu Twee (SugarCube), 16 pasáží včetně pozic na mapě Twine. Z něj se kreslí graf i sestavuje hratelná verze, takže si odpovídají.
 - [`odevzdani/Kratochvil-DU4-quest-design.pdf`](odevzdani/Kratochvil-DU4-quest-design.pdf) (zdroj `.html` vedle něj): čtyři strany, na každé jedna část: anotace a postavy, reálie světa, flow graph, ukázka dialogu s přiznáním použití AI.
 - `tools/twee_dot.py` (Twee → Graphviz a kontrola questu) a `tools/build_hw04.sh` (graf, PDF a hratelná verze jedním příkazem z kořene repa: `bash tools/build_hw04.sh`).
+- `tools/hw04_walkthrough.js`: průchod hratelnou verzí v prohlížeči (kliká na skutečné odkazy a po každém kroku kontroluje pasáž, stav proměnných a text; nakonec vykreslí každou pasáž ve všech 32 kombinacích stavu). Spuštění přes Playwright MCP: v kořeni repa pustit `python3 -m http.server 8123 --bind 127.0.0.1`, otevřít `http://127.0.0.1:8123/docs/homeworks/04-quest-design/odevzdani/Kratochvil-DU4-quest-design-hratelna-verze.html` a nástroji `browser_evaluate` předat `async () => { const src = await (await fetch('/tools/hw04_walkthrough.js')).text(); return (0, eval)('(' + src + ')')(); }`. Takto ze souboru prošel 2026-12-16 nad odevzdanou verzí: 16 pasáží, 29 kontrol, 512 vykreslení bez nálezu. Hra si pamatuje rozehraný stav v prohlížeči, proto se před opakováním smaže `sessionStorage` a stránka se načte znovu. Texty v kontrolách odpovídají finální verzi questu; po změně textu pasáže je potřeba upravit i je.
 - [`otazky.md`](otazky.md) s rozhodnutími a [`odlozene-napady.md`](odlozene-napady.md) s tím, co se do questu nedostalo.
 
 **Ověřeno:**
@@ -149,4 +152,4 @@ Podle předání výše a `navrh.md` 13.6. Autor 2026-12-14 schválil hlavní n�
 - Věta „Zastával ses jich“ v hratelné verzi předpokládá postoj, který hráč nevyslovil; vychází z autorova návrhu (12), zůstává.
 - Bez výslovné reakce autora zůstávají drobnosti: kóje stojí v řadě za sebou a z jedné není vidět do druhé, loď ukládá jen hodinové součty odběru okruhu, kapitán vydává místní lodní směrnice, postih technika je „kázeňský postih a srážky z platu“ (z možností v kapitole 3).
 
-**Odevzdáno:** v Labaverse v úterý 2026-12-15 ve 23:55, čtyři minuty před termínem (čas uvedl autor); čeká na hodnocení. PDF odpovídá commitu `1a2e5f3` (306 306 bajtů, čtyři strany, ilustrace na straně 2), text je v [`odevzdani/text-odevzdani.md`](odevzdani/text-odevzdani.md). Totéž PDF a hratelná verze jsou ve složce na Google Drive (odkaz v textu odevzdání, sdílení „kdokoli s odkazem může komentovat“ podle autora); velikosti obou souborů na Drive ověřil zpracovatel proti místním ve 23:57 (306 306 a 626 978 bajtů, nahrané ve 23:54). Kanál úkolu na Discordu přečten naposledy 2026-12-15 ve 22:23, nic nového od lektorek.
+**Odevzdáno:** v Labaverse v úterý 2026-12-15 ve 23:55, čtyři minuty před termínem (čas uvedl autor); čeká na hodnocení. Přílohy podle autora: PDF a ZIP s hratelnou verzí. PDF odpovídá commitu `1a2e5f3` (306 306 bajtů, čtyři strany, ilustrace na straně 2), text je v [`odevzdani/text-odevzdani.md`](odevzdani/text-odevzdani.md). Totéž PDF a hratelná verze jsou ve složce na Google Drive (odkaz v textu odevzdání, sdílení „kdokoli s odkazem může komentovat“ podle autora); velikosti obou souborů na Drive ověřil zpracovatel proti místním ve 23:57 (306 306 a 626 978 bajtů, nahrané ve 23:54). Kanál úkolu na Discordu přečten naposledy 2026-12-15 ve 22:23, nic nového od lektorek.

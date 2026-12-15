@@ -2,9 +2,9 @@
 
 - **Úkol:** DÚ č. 4 – quest design
 - **Termín:** úterý 2026-12-15 23:59
-- **Příloha:** `Kratochvil-DU4-quest-design.pdf` (4 strany)
+- **Přílohy v Labaverse:** `Kratochvil-DU4-quest-design.pdf` (4 strany) a ZIP s hratelnou verzí (podle autora)
 - **Google Drive:** složka s PDF a hratelnou verzí (odkaz v textu); sdílení „kdokoli s odkazem může komentovat“
-- **Stav:** návrh zpracovatele, 2026-12-15 srovnaný s finální verzí PDF a hratelné verze; autor ho před odevzdáním projde a upraví
+- **Stav:** odevzdáno v Labaverse 2026-12-15 ve 23:55. Text níže je poslední návrh zpracovatele; jestli ho autor před vložením upravil, tady zapsané není.
 
 ## Text
 

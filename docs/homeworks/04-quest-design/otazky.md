@@ -1,7 +1,7 @@
 # DÚ č. 4 – otázky k rozhodnutí před psaním
 
 - **Sepsáno:** 2026-11-29
-- **Stav:** rozhodnuto podle `navrh.md`, kapitoly 12–13 (zapsáno 2026-12-14); položky s poznámkou „čeká na schválení“ jsou návrhy zpracovatele, ne rozhodnutí autora
+- **Stav:** rozhodnuto podle `navrh.md`, kapitoly 12–13 (zapsáno 2026-12-14); návrhy zpracovatele autor schválil 2026-12-14 a 15 (přehled v README úkolu, sekce Zpracování)
 - **Pořadí:** otázky na sobě závisí shora dolů; rozhodnutí se zapisují do sekce Rozhodnutí v `README.md`.
 
 ## 1. Žánr
@@ -53,7 +53,7 @@ Rozhodnutí: pevná role bez jména, mladý lidský první důstojník v rozporu
 
 Kolik jich bude (ukázka má tři), co každá chce, co tají a jaký má vztah k ostatním. Z toho vyrostou větvení i dialog.
 
-Rozhodnutí: aktivních je pět: hráč, kapitán a tři androidi ze společného dobíjecího okruhu, z toho dva nevinní a pachatel (`navrh.md` 12.3, 13.2). Mrtvý technik a zničený android v questu nevystupují. Jména postav a lodi navrhl Claude Code 2026-12-14 a čekají na schválení autorem.
+Rozhodnutí: aktivních je pět: hráč, kapitán a tři androidi ze společného dobíjecího okruhu, z toho dva nevinní a pachatel (`navrh.md` 12.3, 13.2). Mrtvý technik a zničený android v questu nevystupují. Jména postav a lodi navrhl Claude Code 2026-12-14; autor je 2026-12-14 a 15 schválil a dvě změnil (Beryl místo Brena, Igor místo Oty).
 
 ## 6. Konce
 
@@ -77,7 +77,7 @@ Rozhodnutí: ano, samostatná strana (hranice a pravomoc kapitána, androidi a p
 
 Které setkání nejlíp ukáže atmosféru a vztahy. Dialog má být lineární, takže nejspíš scéna před prvním větvením, nebo klíčová konfrontace.
 
-Rozhodnutí: konfrontace s pachatelem v servisní šachtě včetně přiznání a „snů“ (kandidát z `navrh.md` 13.6, bod 4). Scénu vybral Claude Code 2026-12-14, čeká na schválení autorem.
+Rozhodnutí: konfrontace s pachatelem v servisní šachtě včetně přiznání a „snů“ (kandidát z `navrh.md` 13.6, bod 4). Scénu vybral Claude Code 2026-12-14, autor ji týž den schválil.
 
 ## 10. Forma odevzdání
 
@@ -89,4 +89,4 @@ Rozhodnutí: jedno PDF o čtyřech stranách, HTML převedené přes weasyprint 
 
 Kritéria zná podle lektorky jen druhá lektorka, která bude úkol hodnotit. Vyplatí se zeptat se jí v kanálu úkolu na Discordu dřív, než se začne psát, na co klade důraz.
 
-Rozhodnutí: nezjišťovalo se; kanál úkolu na Discordu se před odevzdáním ještě jednou přečte.
+Rozhodnutí: nezjišťovalo se. Kanál úkolu na Discordu byl před odevzdáním přečten 2026-12-15 ve 22:23, nic nového od lektorek.
