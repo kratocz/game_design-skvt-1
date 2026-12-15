@@ -140,6 +140,8 @@ Podle předání výše a `navrh.md` 13.6. Autor 2026-12-14 schválil hlavní n�
 - **Jméno lodi a technika:** loď zůstává Hraničář; technik se jmenuje Igor Brázda (původní návrh „Ota“; autor vybral 2026-12-15 z alternativ zpracovatele).
 - **Způsob smrti (rozhodnuto 2026-12-15, mění 13.1):** elektrický výboj. Corin v přiznání říká: „Vešel jsem dovnitř, položil mu dlaň na hrudník a pustil do něj proud z vlastních článků. Jeden výboj. Srdce se zastavilo dřív, než se stačil probudit.“ Větu navrhl zpracovatel, autor ji vybral ze tří možností (výboj, udušení, přívod vzduchu); stojí v ukázce dialogu i v pasáži Přiznání. Plyne z ní, že Brázda spal a že se android z údržby do kajuty dostane.
 
+- **Ilustrace na straně 2 (rozhodnuto autorem 2026-12-15 večer):** kresba scény v servisní šachtě, vygenerovaná v ChatGPT podle zadání, které navrhl zpracovatel a autor upravoval (třetí pokus). Zpracovatel upozornil, že helma androida vzdáleně připomíná známý filmový oblek; autor ilustraci přesto chtěl, i kvůli reakci lektorky. Popisek pod obrázkem i zápatí o AI uvádějí, že ji vygeneroval ChatGPT. Do PDF jde zmenšená `obrazky/realie-corin.jpg`; původní PNG a nepoužitá kresba lodi zůstaly mimo git.
+
 **Otevřené (vědomě ponechané):**
 
 - Tón „space cowboy“ je podle dvou oponentů v dialogu znát jen z motivu hranice; autor ho neměnil.
