@@ -41,7 +41,7 @@ Lodní počítač odpovídá jen na to, na co se ho zeptáš. Závěry nedělá.
 * [[Zeptat se lodního počítače na kamery->Kamerové záznamy]] /* hrana: počítač: kamery */
 * [[Zeptat se lodního počítače, co dalšího loď tu noc zaznamenala->Dobíjecí okruh]] /* hrana: počítač: jiné záznamy */
 <<if $telemetrie>>\
-* [[Obejít tři androidy z dobíjecího okruhu->Tři podezřelí]] /* hrana: obejít podezřelé */ /* podminka: znám nesrovnalost v odběru */
+* [[Obejít tři androidy z dobíjecího okruhu->Tři podezřelí]] /* hrana: obejít podezřelé */ /* podminka: znám odběr okruhu */
 <</if>>\
 <<if not $priznani>>\
 * [[Navrhnout kapitánovi obvinění->Kapitán odmítá obvinění]] /* hrana: navrhnout obvinění */
