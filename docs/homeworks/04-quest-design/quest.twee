@@ -87,7 +87,7 @@ Podezřelé z nich nedělají názory, ale společný okruh. Každého najdeš u
 * [[Arlo, strojovna->Arlo: diagnostika napájení]] /* hrana: Arlo */
 * [[Beryl, nákladový prostor->Beryl: svědectví]] /* hrana: Beryl */
 <<if $lez>>\
-* [[Corin, servisní šachta->Corin uzná lež]] /* zpet */
+* [[Corin, servisní šachta->Corin uzná lež]] /* nograf */
 <<elseif $telemetrie and $diagA and $svedB>>\
 * [[Corin, servisní šachta->Konfrontace]] /* hrana: Corin */ /* podminka: mám tři zdroje (okruh, Arlo, Beryl) */
 <<else>>\
@@ -138,7 +138,7 @@ Podrobnou diagnostiku napájení starší modely nemají. Čas ale Beryl zná na
 
 Má pravdu. Jeden podklad sám mu nestačí. Musíš je spojit tak, aby mu z nich nezbyla žádná cesta ven.
 
-[[Zkusit to jinak->Konfrontace]] /* zpet */
+[[Zkusit to jinak->Konfrontace]] /* nograf */
 <<else>>\
 //Servisní šachta nad strojovnou. Corin leží pod rozvodem a nepřestává pracovat.//
 
@@ -261,7 +261,9 @@ Kapitán tě nechá Corinovo přiznání zopakovat dvakrát. Že by android zabi
 /* graf: Nová směrnice. Corin stane před soudem jako člen posádky. */\
 Na Hraničáři platí nová směrnice: každý android má základní práva včetně ochrany života a s nimi i odpovědnost za to, co udělá.
 
-Corina nikdo nevypne. Nikdo mu ale ani neodpustí jen proto, že jeho motivu rozumíš. Stane před soudem jako kterýkoli člen posádky. Jak soud dopadne, nevíš. Chtěl jsi ho chránit, a právě jsi ho vystavil možnosti odsouzení.
+Ostatní androidi teď mohou nebezpečný úkol odmítnout jako kdokoli z posádky. Někteří poprvé sami navrhnou, co by loď potřebovala.
+
+Corina nikdo nevypne. Nikdo mu ale ani neodpustí jen proto, že jeho motiv znáš. Stane před soudem jako kterýkoli člen posádky. Jak soud dopadne, nevíš. Ušetřil jsi ho vypnutí, a právě tím jsi ho vystavil možnosti odsouzení.
 
 Kapitán směrnici podepíše. „Je to proti všemu, co jsem celý život zastával,“ řekne. „Jenže sám začínám věřit, že už na to přišel čas.“
 
@@ -272,6 +274,8 @@ Kapitán směrnici podepíše. „Je to proti všemu, co jsem celý život zast�
 Podle platných pravidel je Corin nebezpečné zařízení. Technici ho vypnou, pro diagnostiku uloží úplnou zálohu a tělo vrátí do služby s čistým systémem a pracovními instrukcemi.
 
 V servisní šachtě teď pod rozvodem leží někdo, kdo o té noci nic neví. Každý den si přidá vlastní zkušenost.
+
+Ostatní androidi dál plní rozkazy. Nic navíc už ale žádný z nich neudělá.
 
 Kapitán nic nenamítá. „Třeba jim jednou budeme moct věřit,“ řekne u dveří. „Kdybys změnil názor nebo našel dobrý argument, přijď za mnou.“
 

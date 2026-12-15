@@ -193,12 +193,11 @@
 <!-- Konfrontace&#45;&gt;Corin trvá na hlášení -->
 <g id="edge10" class="edge">
 <title>Konfrontace&#45;&gt;Corin trvá na hlášení</title>
-<path fill="none" stroke="#4a5a5e" stroke-dasharray="5,2" d="M534.23,-406.69C534.23,-427.1 534.23,-453.02 534.23,-475.04"/>
-<polygon fill="#4a5a5e" stroke="#4a5a5e" points="537.03,-406.96 534.23,-398.96 531.43,-406.96 537.03,-406.96"/>
+<path fill="none" stroke="#4a5a5e" stroke-dasharray="5,2" d="M534.23,-397.45C534.23,-418.81 534.23,-449.54 534.23,-475.05"/>
 <polygon fill="#4a5a5e" stroke="#4a5a5e" points="531.43,-475.02 534.23,-483.02 537.03,-475.02 531.43,-475.02"/>
-<polygon fill="white" stroke="none" points="457.73,-444.82 457.73,-472.32 530.23,-472.32 530.23,-444.82 457.73,-444.82"/>
-<text xml:space="preserve" text-anchor="start" x="458.73" y="-461.57" font-family="Roboto" font-size="10.00" fill="#1d2a2e">jen svědek nebo</text>
-<text xml:space="preserve" text-anchor="start" x="471.48" y="-448.82" font-family="Roboto" font-size="10.00" fill="#1d2a2e">jen součet</text>
+<polygon fill="white" stroke="none" points="457.73,-445.07 457.73,-472.57 530.23,-472.57 530.23,-445.07 457.73,-445.07"/>
+<text xml:space="preserve" text-anchor="start" x="458.73" y="-461.82" font-family="Roboto" font-size="10.00" fill="#1d2a2e">jen svědek nebo</text>
+<text xml:space="preserve" text-anchor="start" x="471.48" y="-449.07" font-family="Roboto" font-size="10.00" fill="#1d2a2e">jen součet</text>
 </g>
 <!-- Corin uzná lež -->
 <g id="node10" class="node">
@@ -221,11 +220,10 @@
 <!-- Corin uzná lež&#45;&gt;Tři podezřelí -->
 <g id="edge13" class="edge">
 <title>Corin uzná lež&#45;&gt;Tři podezřelí</title>
-<path fill="none" stroke="#4a5a5e" stroke-dasharray="5,2" d="M299.23,-317.25C299.23,-351.28 299.23,-402.08 299.23,-435.93"/>
-<polygon fill="#4a5a5e" stroke="#4a5a5e" points="302.03,-317.25 299.23,-309.25 296.43,-317.25 302.03,-317.25"/>
+<path fill="none" stroke="#4a5a5e" stroke-dasharray="5,2" d="M299.23,-307.74C299.23,-341.15 299.23,-398.81 299.23,-435.99"/>
 <polygon fill="#4a5a5e" stroke="#4a5a5e" points="296.43,-435.92 299.23,-443.92 302.03,-435.92 296.43,-435.92"/>
-<polygon fill="white" stroke="none" points="237.73,-380.16 237.73,-394.91 295.23,-394.91 295.23,-380.16 237.73,-380.16"/>
-<text xml:space="preserve" text-anchor="start" x="238.73" y="-384.16" font-family="Roboto" font-size="10.00" fill="#1d2a2e">už mu nevěří</text>
+<polygon fill="white" stroke="none" points="237.73,-380.45 237.73,-395.2 295.23,-395.2 295.23,-380.45 237.73,-380.45"/>
+<text xml:space="preserve" text-anchor="start" x="238.73" y="-384.45" font-family="Roboto" font-size="10.00" fill="#1d2a2e">už mu nevěří</text>
 </g>
 <!-- Přiznání -->
 <g id="node11" class="node">
