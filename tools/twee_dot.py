@@ -138,10 +138,10 @@ def q(s):
     return '"' + s.replace("\\", "\\\\").replace('"', '\\"') + '"'
 
 
-def wrap(s, width, pad=""):
+def wrap(s, width):
     # jednopísmenné předložky a spojky nesmí zůstat na konci řádku
     s = re.sub(r"(?<![^\s„(])([KkSsVvZzOoUuAaIi]) (?=\S)", "\\1\u00a0", s)
-    return "<br/>".join(pad + esc(part) + pad for part in textwrap.wrap(s, width) or [""])
+    return "<br/>".join(esc(part) for part in textwrap.wrap(s, width) or [""])
 
 
 def to_dot(passages, edges):
@@ -186,10 +186,12 @@ def to_dot(passages, edges):
             label = f"{label}<br/>{cond}" if label else cond
             attrs.append('color="#b3261e", penwidth=1.8')
         if label:
-            # bílý podklad, aby čára pod popiskem nerušila čtení
+            # Bílý podklad skryje čáru, která vede pod popiskem. Vnější průhledný
+            # okraj drží podklad i text dál od sousední čáry a hrotu šipky.
             attrs.append(
-                'label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="1" bgcolor="white">'
-                f"<tr><td>{label}</td></tr></table>>"
+                'label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4"><tr><td>'
+                '<table border="0" cellborder="0" cellspacing="0" cellpadding="1" bgcolor="white">'
+                f"<tr><td>{label}</td></tr></table></td></tr></table>>"
             )
         if (e["src"], e["dst"]) in merged:
             attrs.append("dir=both, arrowtail=normal")
